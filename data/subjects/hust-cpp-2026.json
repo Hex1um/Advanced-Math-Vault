@@ -1,0 +1,1597 @@
+{
+  "id": "hust-cpp-2026",
+  "school": "华中科技大学",
+  "schoolShort": "华科",
+  "subject": "C++ 程序设计",
+  "subjectShort": "C++",
+  "year": "2026",
+  "term": "秋季学期",
+  "updatedAt": "2026-11-28",
+  "intro": "按华科《C++ 程序设计》课程大纲（40 学时 / 2.5 学分）整理：引用与函数、类与对象、继承多态、运算符重载与模板、STL、异常与文件。题目以按考点自编为主，另收录少量联网核实的华科课程试卷 / 题库题并逐题标注来源；未经核实的往年卷不冒充真题。题型对齐期末常见卷的单项选择、填空、程序分析、改错与编程五类。",
+  "exam": {
+    "durationMin": 150,
+    "totalPoints": 100,
+    "sections": [
+      {
+        "type": "single",
+        "name": "单项选择题",
+        "count": 10,
+        "per": 2,
+        "points": 20,
+        "note": "语法辨析、概念判断"
+      },
+      {
+        "type": "fill",
+        "name": "填空题",
+        "count": 10,
+        "per": 2,
+        "points": 20,
+        "note": "补代码、写结果、填关键字"
+      },
+      {
+        "type": "code",
+        "name": "程序分析题",
+        "count": 5,
+        "per": 4,
+        "points": 20,
+        "note": "写出程序运行结果"
+      },
+      {
+        "type": "code",
+        "name": "程序改错题",
+        "count": 5,
+        "per": 2,
+        "points": 10,
+        "note": "指出错误并改正"
+      },
+      {
+        "type": "code",
+        "name": "编程题",
+        "count": 3,
+        "per": 10,
+        "points": 30,
+        "note": "类设计 / 标准库应用"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "kind": "教学大纲",
+      "title": "华中科技大学《C++ 程序设计》课程教学大纲（2021 版，40 学时 / 2.5 学分）",
+      "note": "考点范围以此为准：类、构造析构、继承、多态、运算符重载、模板、异常、流"
+    },
+    {
+      "kind": "教学大纲",
+      "title": "华中科技大学《面向对象程序设计》教学大纲（计算机学院）",
+      "note": "继承、重用、消息机制；C++ 变量、类、静态成员、友元、运算符重载、模板、异常、C++ 流"
+    },
+    {
+      "kind": "自编",
+      "title": "按上述大纲整理的考点笔记与自编题",
+      "note": "本包不含未核实的往年试卷题目，source 统一标注自编"
+    },
+    {
+      "kind": "网络题源",
+      "title": "华中科技大学研究生课程《面向对象程序设计》试卷（2025-01-09，网络转载）",
+      "note": "填空题与问答题；代码 OCR 有残缺处已剔除，保留可核实题目"
+    },
+    {
+      "kind": "网络题源",
+      "title": "华中科技大学《C++ 程序设计基础》中国大学 MOOC 章节测试题库（网络整理）",
+      "note": "虚函数与继承相关题目；程序输出已用 g++ 逐题验证"
+    },
+    {
+      "kind": "网络题源",
+      "title": "华科 C++（非计类）期末复习题整理（网络版）",
+      "note": "静态变量、字符串反转、值传递等；原文 OCR 错漏处已重写代码并编译验证"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "c1",
+      "no": "第1章",
+      "title": "C++ 基础与引用",
+      "weight": 4,
+      "summary": "从 C 过渡到 C++ 的第一关：引用、const、命名空间与输入输出。"
+    },
+    {
+      "id": "c2",
+      "no": "第2章",
+      "title": "函数与重载",
+      "weight": 4,
+      "summary": "参数传递方式、函数重载、默认参数与内联函数。"
+    },
+    {
+      "id": "c3",
+      "no": "第3章",
+      "title": "类与对象",
+      "weight": 6,
+      "summary": "访问控制、构造析构、拷贝控制、静态成员与友元，整张卷子的主干。"
+    },
+    {
+      "id": "c4",
+      "no": "第4章",
+      "title": "继承与组合",
+      "weight": 5,
+      "summary": "继承方式、构造析构顺序、组合与多继承。"
+    },
+    {
+      "id": "c5",
+      "no": "第5章",
+      "title": "多态与虚函数",
+      "weight": 6,
+      "summary": "虚函数、动态绑定、抽象类与虚析构，最容易被追问的一章。"
+    },
+    {
+      "id": "c6",
+      "no": "第6章",
+      "title": "运算符重载与模板",
+      "weight": 6,
+      "summary": "运算符重载规则、函数/类模板与移动语义。"
+    },
+    {
+      "id": "c7",
+      "no": "第7章",
+      "title": "STL 与标准库",
+      "weight": 5,
+      "summary": "vector/string/map、迭代器、算法与 lambda。"
+    },
+    {
+      "id": "c8",
+      "no": "第8章",
+      "title": "异常、文件与现代特性",
+      "weight": 4,
+      "summary": "异常处理、文件流、RAII、智能指针与范围 for。"
+    }
+  ],
+  "points": [
+    {
+      "id": "cpp1-1",
+      "chapter": "c1",
+      "title": "引用：别名、初始化与不可改绑",
+      "core": "引用是变量的别名，声明时必须绑定对象，此后不能改绑，也不存在『空引用』。",
+      "detail": "声明形式 `int& r = x;`；对 r 的读写等同于对 x 的读写。引用不是对象，不占独立存储空间；不存在指向引用的指针，也不能定义引用数组。函数参数用 `T&` 可以修改实参，用 `const T&` 可避免复制又防止修改。",
+      "keys": [
+        "引用",
+        "别名",
+        "必须初始化",
+        "不可改绑",
+        "const 引用"
+      ],
+      "examTypes": [
+        "single",
+        "fill",
+        "code"
+      ],
+      "frequency": 5,
+      "traps": [
+        "『引用可以为空』是错的，指针才可以为空",
+        "引用一旦绑定不能重新赋值到另一个对象；`r = y;` 是把 y 的值赋给 r 引用的那个对象"
+      ]
+    },
+    {
+      "id": "cpp1-2",
+      "chapter": "c1",
+      "title": "const、指针与类型修饰",
+      "core": "`const int* p` 限制通过 p 改内容；`int* const p` 限制 p 改指向；`const int* const p` 两者都限制。",
+      "detail": "看 `const` 在 `*` 的哪一侧：左侧修饰被指对象，右侧修饰指针本身。`const` 成员函数承诺不修改对象状态（mutable 成员除外）。`constexpr` 要求编译期可求值，`const` 只要求运行时不改。",
+      "keys": [
+        "const",
+        "常量指针",
+        "指向常量的指针",
+        "constexpr",
+        "const 成员函数"
+      ],
+      "examTypes": [
+        "single",
+        "judge",
+        "fill"
+      ],
+      "frequency": 5,
+      "traps": [
+        "`const int* p` 不是『p 不能改』，而是『不能通过 p 改 *p』",
+        "const 引用可以绑定到临时对象，但非 const 左值引用不行"
+      ]
+    },
+    {
+      "id": "cpp1-3",
+      "chapter": "c1",
+      "title": "命名空间与输入输出",
+      "core": "C++ 用 `std::cin` / `std::cout` 做输入输出，`using namespace std;` 后可省前缀；名字冲突时用 `::` 指定全局作用域。",
+      "detail": "`<iostream>` 提供cin/cout/cerr，`<<` 是插入运算符，`>>` 是提取运算符，`endl` 换行并刷新缓冲区。同名局部变量遮蔽全局变量，`::x` 强制访问全局 x。",
+      "keys": [
+        "iostream",
+        "std",
+        "cin",
+        "cout",
+        "作用域"
+      ],
+      "examTypes": [
+        "single",
+        "code"
+      ],
+      "frequency": 3,
+      "traps": [
+        "`cout <<` 可以连续串联；`cin >>` 遇空白停止",
+        "局部同名变量会遮蔽全局，而不是覆盖全局"
+      ]
+    },
+    {
+      "id": "cpp2-1",
+      "chapter": "c2",
+      "title": "函数重载与默认参数",
+      "core": "重载依据参数表（类型、个数、顺序），仅返回类型不同不能重载；默认参数必须从右往左连续给出。",
+      "detail": "重载决议优先参数完全匹配的候选，使用默认实参的候选优先级更低。默认实参一般在声明中给出，同一作用域不能重复定义同一个默认实参；默认实参不能是局部变量。",
+      "keys": [
+        "重载",
+        "默认参数",
+        "重载决议",
+        "函数签名"
+      ],
+      "examTypes": [
+        "single",
+        "code"
+      ],
+      "frequency": 5,
+      "traps": [
+        "`int f(int)` 与 `double f(int)` 不能重载",
+        "调用 `f(1)` 时精确匹配优先于带默认值的版本"
+      ]
+    },
+    {
+      "id": "cpp2-2",
+      "chapter": "c2",
+      "title": "参数传递：值、引用与 const 引用",
+      "core": "值传递复制实参，函数内修改不影响调用方；引用传递直接操作实参；只读大对象优先 `const T&`。",
+      "detail": "指针参数传递的是地址副本，函数内可通过 `*p` 改实参。数组作为形参退化为指针，函数内 `sizeof(arr)` 得到指针大小。返回引用时不能返回局部变量。",
+      "keys": [
+        "值传递",
+        "引用传递",
+        "指针传递",
+        "const 引用"
+      ],
+      "examTypes": [
+        "fill",
+        "code",
+        "judge"
+      ],
+      "frequency": 5,
+      "traps": [
+        "返回局部变量的引用是悬空引用",
+        "数组形参退化为指针，长度信息丢失"
+      ]
+    },
+    {
+      "id": "cpp2-3",
+      "chapter": "c2",
+      "title": "内联函数、函数指针与 lambda",
+      "core": "`inline` 只是对编译器的建议；函数指针写作 `int (*fp)(int)`；lambda 写作 `[](int x){ return x + 1; }`。",
+      "detail": "inline 函数适合短小、频繁调用的函数，定义通常放头文件。lambda 的捕获列表 `[]` 可捕获外部变量：`[=]` 值捕获、`[&]` 引用捕获。函数指针与 lambda（无捕获时）可相互转换。",
+      "keys": [
+        "inline",
+        "函数指针",
+        "lambda",
+        "捕获列表"
+      ],
+      "examTypes": [
+        "single",
+        "code"
+      ],
+      "frequency": 3,
+      "traps": [
+        "`int* fp(int)` 是返回指针的函数，不是函数指针",
+        "lambda 有捕获时不能转换成普通函数指针"
+      ]
+    },
+    {
+      "id": "cpp3-1",
+      "chapter": "c3",
+      "title": "类、对象、访问控制与 this",
+      "core": "class 中成员默认 private，struct 中默认 public；this 是指向当前对象的指针，只能在非静态成员函数中使用。",
+      "detail": "public 对外可见，private 仅本类可见，protected 对本类和派生类可见。对象大小为各非静态数据成员之和（考虑对齐），成员函数不占对象空间。`this->x` 用于区分同名形参与成员。",
+      "keys": [
+        "class",
+        "struct",
+        "访问控制",
+        "this",
+        "对象大小"
+      ],
+      "examTypes": [
+        "single",
+        "judge"
+      ],
+      "frequency": 4,
+      "traps": [
+        "class 默认 private，struct 默认 public",
+        "static 成员函数里没有 this"
+      ]
+    },
+    {
+      "id": "cpp3-2",
+      "chapter": "c3",
+      "title": "构造、析构与拷贝控制",
+      "core": "构造在对象创建时自动调用，析构在销毁时调用；未自定义拷贝构造时编译器生成浅拷贝，持有裸指针资源时必须自己实现深拷贝（Rule of Three）。",
+      "detail": "构造函数可重载，无参构造也叫默认构造；析构函数无返回值、无参数、不能重载。拷贝构造形如 `A(const A& other)`，在用一个对象初始化另一个对象时调用。Rule of Three：若自定义了析构、拷贝构造或拷贝赋值，通常三者都要自定义。",
+      "keys": [
+        "构造函数",
+        "析构函数",
+        "拷贝构造",
+        "浅拷贝",
+        "Rule of Three"
+      ],
+      "examTypes": [
+        "single",
+        "code",
+        "short"
+      ],
+      "frequency": 6,
+      "traps": [
+        "浅拷贝导致两个对象共享同一块动态内存，析构时 double free",
+        "析构顺序与构造顺序相反"
+      ]
+    },
+    {
+      "id": "cpp3-3",
+      "chapter": "c3",
+      "title": "静态成员、友元与 const 成员",
+      "core": "static 数据成员属于类、需在类外定义一次；static 成员函数没有 this；friend 可访问私有成员；const 成员函数不能修改非 mutable 数据成员。",
+      "detail": "static 成员被所有对象共享，可通过类名或对象访问。友元关系是单向且不传递的。`const` 放在成员函数参数表后，如 `int get() const;`。",
+      "keys": [
+        "static",
+        "友元",
+        "const 成员函数",
+        "mutable"
+      ],
+      "examTypes": [
+        "single",
+        "short",
+        "judge"
+      ],
+      "frequency": 5,
+      "traps": [
+        "static 数据成员声明时给初值（C++11 后仅 certain cases）仍需类外定义以保证链接",
+        "友元不是成员函数，不受访问控制限制"
+      ]
+    },
+    {
+      "id": "cpp4-1",
+      "chapter": "c4",
+      "title": "继承方式与成员可见性",
+      "core": "public 继承时基类 public 成员在派生类仍是 public、protected 仍是 protected、private 成员不可直接访问。",
+      "detail": "private 继承会使基类 public/protected 成员在派生类中降为 private；protected 继承降为 protected。派生类可通过基类的 public/protected 成员函数间接访问基类 private 数据。",
+      "keys": [
+        "继承",
+        "public",
+        "protected",
+        "private",
+        "可见性"
+      ],
+      "examTypes": [
+        "single",
+        "short"
+      ],
+      "frequency": 5,
+      "traps": [
+        "无论哪种继承方式，基类 private 成员都不能被派生类直接访问",
+        "派生类对象不能通过点号访问基类 private 成员"
+      ]
+    },
+    {
+      "id": "cpp4-2",
+      "chapter": "c4",
+      "title": "派生类构造与析构顺序",
+      "core": "构造顺序：基类 → 成员对象 → 派生类；析构顺序完全相反：派生类 → 成员对象 → 基类。",
+      "detail": "派生类构造函数初始化列表可以显式调用基类构造：`D(int x) : B(x), m(x) {}`；若不写则调用基类默认构造。析构时自动调用基类析构，不需要也不应该在派生类析构里显式调用。",
+      "keys": [
+        "构造顺序",
+        "析构顺序",
+        "初始化列表",
+        "基类构造"
+      ],
+      "examTypes": [
+        "code",
+        "fill"
+      ],
+      "frequency": 5,
+      "traps": [
+        "成员对象按声明顺序构造，与初始化列表书写顺序无关",
+        "析构顺序与构造顺序严格相反"
+      ]
+    },
+    {
+      "id": "cpp4-3",
+      "chapter": "c4",
+      "title": "组合、多继承与虚基类",
+      "core": "is-a 关系用继承，has-a 关系用组合；菱形继承用 virtual 继承保证公共基类只有一份子对象。",
+      "detail": "组合通过成员对象复用实现，封装性更好、耦合更低。多继承会带来命名冲突和菱形结构；`class D : virtual public B` 使最底层派生类只保留一份 B 子对象。",
+      "keys": [
+        "组合",
+        "多继承",
+        "虚基类",
+        "菱形继承"
+      ],
+      "examTypes": [
+        "single",
+        "fill"
+      ],
+      "frequency": 3,
+      "traps": [
+        "能组合就别继承：继承破坏封装，是强耦合",
+        "虚基类的构造由最底层派生类负责"
+      ]
+    },
+    {
+      "id": "cpp5-1",
+      "chapter": "c5",
+      "title": "虚函数与动态绑定",
+      "core": "基类函数声明 virtual 后，只有通过基类指针或引用调用才会运行时绑定到派生类的重写版本；直接通过对象调用是静态绑定。",
+      "detail": "派生类重写函数应与基类函数同名、同参数表、同返回类型（协变返回除外）。建议写 `override` 让编译器检查。构造函数不能是虚函数，析构函数可以是虚函数。",
+      "keys": [
+        "virtual",
+        "重写",
+        "动态绑定",
+        "override"
+      ],
+      "examTypes": [
+        "single",
+        "code"
+      ],
+      "frequency": 6,
+      "traps": [
+        "用对象名调用虚函数仍按对象静态类型绑定",
+        "虚函数通过基类指针调用才体现多态"
+      ]
+    },
+    {
+      "id": "cpp5-2",
+      "chapter": "c5",
+      "title": "纯虚函数与抽象类",
+      "core": "`virtual void f() = 0;` 是纯虚函数；含纯虚函数的类是抽象类，不能实例化，派生类必须实现全部纯虚函数才能实例化。",
+      "detail": "抽象类用于定义接口规范。纯虚函数可以有函数体，但仍需在派生类中重写。派生类若未重写全部纯虚函数，它自己也是抽象类。",
+      "keys": [
+        "纯虚函数",
+        "抽象类",
+        "接口",
+        "= 0"
+      ],
+      "examTypes": [
+        "single",
+        "judge"
+      ],
+      "frequency": 5,
+      "traps": [
+        "抽象类不能创建对象，但可以定义指向它的指针或引用",
+        "忘记重写全部纯虚函数会导致派生类也无法实例化"
+      ]
+    },
+    {
+      "id": "cpp5-3",
+      "chapter": "c5",
+      "title": "虚析构、final 与对象切片",
+      "core": "通过基类指针删除派生类对象时，基类析构必须是 virtual；final 禁止继续派生或重写；按值传参会发生对象切片。",
+      "detail": "虚析构保证 delete 基类指针时先调用派生类析构再调用基类析构。`Base b = derived;` 只复制基类部分，派生类特有成员丢失，这就是切片。",
+      "keys": [
+        "虚析构",
+        "final",
+        "对象切片",
+        "override"
+      ],
+      "examTypes": [
+        "single",
+        "short",
+        "judge"
+      ],
+      "frequency": 6,
+      "traps": [
+        "作为多态基类却没有虚析构 = 资源泄漏隐患",
+        "想保留多态必须传指针或引用，不能按值传"
+      ]
+    },
+    {
+      "id": "cpp6-1",
+      "chapter": "c6",
+      "title": "运算符重载规则",
+      "core": "重载不能改变运算符的优先级、结合性和操作数个数；`.`、`::`、`?:`、`sizeof` 不能重载；前置 ++ 返回引用，后置 ++ 返回值。",
+      "detail": "运算符可作为成员函数或友元/普通函数重载。作为成员函数时隐含 this 作左操作数。`operator+` 常返回新对象；赋值运算符返回 `*this` 的引用以支持链式赋值。",
+      "keys": [
+        "运算符重载",
+        "operator",
+        "前置后置",
+        "友元"
+      ],
+      "examTypes": [
+        "single",
+        "code"
+      ],
+      "frequency": 5,
+      "traps": [
+        "不能发明新运算符，也不能重载内置类型之间的运算",
+        "后置 ++ 的参数 `int` 只是占位，没有实际意义"
+      ]
+    },
+    {
+      "id": "cpp6-2",
+      "chapter": "c6",
+      "title": "函数模板与类模板",
+      "core": "函数模板 `template<class T> T add(T a, T b)` 在调用时按实参推导 T 并实例化；类模板必须显式指定类型，如 `vector<int>`。",
+      "detail": "模板是编译期生成代码，不是运行时通用函数。模板定义通常放头文件。可写全特化或偏特化处理特殊类型。",
+      "keys": [
+        "模板",
+        "template",
+        "类型推导",
+        "实例化",
+        "特化"
+      ],
+      "examTypes": [
+        "fill",
+        "single",
+        "judge"
+      ],
+      "frequency": 5,
+      "traps": [
+        "模板不是函数，调用时才生成具体版本",
+        "模板定义放在 .cpp 里容易导致链接错误"
+      ]
+    },
+    {
+      "id": "cpp6-3",
+      "chapter": "c6",
+      "title": "移动语义与 Rule of Five",
+      "core": "右值引用 `T&&` 配合 `std::move` 启用移动构造/赋值，把资源从一个对象转移到另一个对象，避免深拷贝。",
+      "detail": "移动构造形如 `A(A&& other) noexcept`，移动后 other 处于可析构但内容不确定的状态。Rule of Five：自定义析构、拷贝构造、拷贝赋值、移动构造、移动赋值这五个中的任一个，通常要全部定义。",
+      "keys": [
+        "右值引用",
+        "std::move",
+        "移动构造",
+        "Rule of Five",
+        "noexcept"
+      ],
+      "examTypes": [
+        "single",
+        "short"
+      ],
+      "frequency": 4,
+      "traps": [
+        "std::move 不移动任何东西，只是把左值转成右值引用",
+        "移动后不能继续依赖被移动对象的值"
+      ]
+    },
+    {
+      "id": "cpp7-1",
+      "chapter": "c7",
+      "title": "string 与常用容器",
+      "core": "vector 是动态数组、尾部增删快；map 按键有序且键唯一；unordered_map 基于哈希表、平均 O(1) 查找；string 是可变字符序列。",
+      "detail": "vector 支持随机访问；list 是双向链表，任意位置插入删除快但不能随机访问；set 去重且有序；`string::size()` 返回字符数，`c_str()` 得到 C 风格字符串。",
+      "keys": [
+        "vector",
+        "map",
+        "unordered_map",
+        "string",
+        "set"
+      ],
+      "examTypes": [
+        "single",
+        "code"
+      ],
+      "frequency": 5,
+      "traps": [
+        "map 的 `[]` 在键不存在时会插入新元素",
+        "unordered_map 不保证遍历顺序"
+      ]
+    },
+    {
+      "id": "cpp7-2",
+      "chapter": "c7",
+      "title": "迭代器与标准算法",
+      "core": "算法作用于左闭右开区间 `[begin, end)`；vector 插入或删除元素可能使迭代器全部失效。",
+      "detail": "`<algorithm>` 提供 sort、find、count、reverse 等；`std::accumulate` 在 `<numeric>`。erase 返回下一个有效迭代器，遍历删除应写 `it = v.erase(it);`。",
+      "keys": [
+        "迭代器",
+        "begin",
+        "end",
+        "sort",
+        "迭代器失效"
+      ],
+      "examTypes": [
+        "single",
+        "code",
+        "fill"
+      ],
+      "frequency": 5,
+      "traps": [
+        "vector::push_back 可能触发扩容，之前保存的迭代器全部失效",
+        "区间是左闭右开，end() 指向尾后元素"
+      ]
+    },
+    {
+      "id": "cpp7-3",
+      "chapter": "c7",
+      "title": "lambda 与比较器",
+      "core": "lambda 形式为 `[捕获](参数列表){函数体}`；给 sort 传 lambda 可自定义排序规则，如 `[](int a,int b){ return a > b; }` 得到降序。",
+      "detail": "比较器应满足严格弱序：a<b 与 b<a 不能同时为真。`[&]` 引用捕获外部变量，`[=]` 值捕获；按值捕获默认不能在 lambda 内修改，需要 `mutable`。",
+      "keys": [
+        "lambda",
+        "比较器",
+        "sort",
+        "严格弱序",
+        "捕获"
+      ],
+      "examTypes": [
+        "fill",
+        "code"
+      ],
+      "frequency": 4,
+      "traps": [
+        "降序比较器返回 `a > b`，不是 `a >= b`",
+        "引用捕获外部变量时要注意生命周期"
+      ]
+    },
+    {
+      "id": "cpp8-1",
+      "chapter": "c8",
+      "title": "异常处理机制",
+      "core": "throw 抛出异常，try 包裹可能出错的代码，catch 按顺序匹配；未匹配的异常继续向外传播，栈展开时局部对象会被析构。",
+      "detail": "catch 匹配不允许隐式转换（派生类异常可被基类引用捕获）。`catch(...)` 捕获所有异常但应放在最后。析构函数默认 noexcept，抛异常会 terminate。",
+      "keys": [
+        "try",
+        "catch",
+        "throw",
+        "栈展开",
+        "异常匹配"
+      ],
+      "examTypes": [
+        "single",
+        "code"
+      ],
+      "frequency": 4,
+      "traps": [
+        "catch 按书写顺序匹配，更具体的类型要写在前面",
+        "throw 整型 10 不会被 `catch(double)` 捕获"
+      ]
+    },
+    {
+      "id": "cpp8-2",
+      "chapter": "c8",
+      "title": "文件流与 RAII",
+      "core": "ifstream/ofstream 用于文件读写，析构时自动关闭文件；RAII 把资源绑定到对象生存期，构造时获取、析构时释放。",
+      "detail": "打开模式：`ios::in`、`ios::out`、`ios::app`、`ios::binary`。用 `is_open()` 检查是否成功。RAII 让异常或提前 return 路径也能正确释放资源。",
+      "keys": [
+        "ifstream",
+        "ofstream",
+        "ios::app",
+        "RAII"
+      ],
+      "examTypes": [
+        "single",
+        "short"
+      ],
+      "frequency": 4,
+      "traps": [
+        "ofstream 默认截断文件，追加要加 `ios::app`",
+        "RAII 的核心是资源的释放不依赖手工调用"
+      ]
+    },
+    {
+      "id": "cpp8-3",
+      "chapter": "c8",
+      "title": "智能指针与现代特性",
+      "core": "unique_ptr 独占所有权、不能复制只能移动；shared_ptr 用引用计数共享；auto 自动推导类型，范围 for 遍历容器。",
+      "detail": "`std::make_unique<T>()` / `std::make_shared<T>()` 是推荐创建方式。范围 for 写 `for (auto& x : v)`，要修改元素用引用。 weak_ptr 用来打破 shared_ptr 的循环引用。",
+      "keys": [
+        "unique_ptr",
+        "shared_ptr",
+        "auto",
+        "范围 for",
+        "make_shared"
+      ],
+      "examTypes": [
+        "single",
+        "judge"
+      ],
+      "frequency": 4,
+      "traps": [
+        "unique_ptr 只能通过 std::move 转移所有权",
+        "范围 for 里不用引用拿到的是副本，修改不影响原容器"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "qcpp-101",
+      "type": "single",
+      "chapter": "c1",
+      "points": [
+        "cpp1-1"
+      ],
+      "stem": "关于 C++ 引用，下列说法正确的是（　）。",
+      "answer": "C",
+      "explain": "引用必须在声明时绑定到一个已有对象，之后不能改绑，也不存在空引用；指针可以改指向、可以为空。",
+      "source": "自编·按考点",
+      "difficulty": 2,
+      "options": [
+        "A. 引用可以先声明、以后再初始化",
+        "B. 引用可以在运行中改绑到另一个对象",
+        "C. 引用是对象的别名，必须初始化且不能改绑",
+        "D. 引用可以等于 nullptr"
+      ]
+    },
+    {
+      "id": "qcpp-102",
+      "type": "single",
+      "chapter": "c1",
+      "points": [
+        "cpp1-2"
+      ],
+      "stem": "声明 `const int* p = &x;` 的含义是（　）。",
+      "answer": "B",
+      "explain": "const 在星号左侧修饰被指对象：不能通过 p 修改 x；p 本身仍可指向别处。`int* const p` 才是 p 不能改指向。",
+      "source": "自编·按考点",
+      "difficulty": 2,
+      "options": [
+        "A. p 本身不能被修改",
+        "B. 不能通过 p 修改 x",
+        "C. x 被声明成常量，任何其他途径也不能改",
+        "D. p 只能指向常量对象"
+      ]
+    },
+    {
+      "id": "qcpp-103",
+      "type": "fill",
+      "chapter": "c1",
+      "points": [
+        "cpp1-1"
+      ],
+      "stem": "写出下列代码的输出（两个数之间用一个空格）：\n`int x = 3; int& r = x; r = 5; cout << x << \" \" << r;`",
+      "answer": "5 5",
+      "explain": "r 是 x 的别名，给 r 赋值就是给 x 赋值，所以两者都是 5。",
+      "source": "自编·按考点",
+      "difficulty": 1
+    },
+    {
+      "id": "qcpp-104",
+      "type": "code",
+      "chapter": "c1",
+      "points": [
+        "cpp1-1",
+        "cpp2-2"
+      ],
+      "stem": "写出程序输出：\n`void f(int a, int& b) { a++; b++; }`\n`int main() { int x=1, y=2; f(x,y); cout << x << \",\" << y << endl; }`",
+      "answer": "1,3",
+      "explain": "a 是值传递，a++ 只改副本，x 仍是 1；b 是引用，b++ 直接把 y 改成 3。",
+      "source": "自编·按考点",
+      "difficulty": 3
+    },
+    {
+      "id": "qcpp-105",
+      "type": "single",
+      "chapter": "c2",
+      "points": [
+        "cpp2-1"
+      ],
+      "stem": "下列哪组函数声明可以构成合法的重载？",
+      "answer": "C",
+      "explain": "A 仅返回类型不同，不能重载；B 调用 f(1) 时对两个候选无法抉择；D 非成员函数的顶层 const 不参与函数签名。只有 C 的参数类型不同。",
+      "source": "自编·按考点",
+      "difficulty": 3,
+      "options": [
+        "A. int f(int);  double f(int);",
+        "B. int f(int);  int f(int, int = 0);",
+        "C. int f(int);  int f(double);",
+        "D. int f(int);  int f(int) const;"
+      ]
+    },
+    {
+      "id": "qcpp-106",
+      "type": "single",
+      "chapter": "c2",
+      "points": [
+        "cpp2-1"
+      ],
+      "stem": "关于默认参数，下列说法正确的是（　）。",
+      "answer": "C",
+      "explain": "默认实参必须从右往左连续给出，调用时从左往右匹配；不能依赖局部变量，也通常只在声明中写一次。",
+      "source": "自编·按考点",
+      "difficulty": 2,
+      "options": [
+        "A. 默认参数只能写在函数定义处，不能写在声明处",
+        "B. 默认参数必须从最左边参数开始连续给出",
+        "C. 默认参数应从右往左依次给出",
+        "D. 默认参数可以是函数内的局部变量"
+      ]
+    },
+    {
+      "id": "qcpp-107",
+      "type": "fill",
+      "chapter": "c2",
+      "points": [
+        "cpp2-2"
+      ],
+      "stem": "执行 `void g(int a, int& b) { a = 10; b = 20; }`，再执行 `int x=1, y=2; g(x,y);` 后，x 和 y 的值分别是？\n(1) x = ___　(2) y = ___",
+      "answer": "(1) 1　(2) 20",
+      "explain": "a 是值传递，改动不影响 x；b 是引用，改动直接作用于 y。",
+      "source": "自编·按考点",
+      "difficulty": 2
+    },
+    {
+      "id": "qcpp-108",
+      "type": "code",
+      "chapter": "c2",
+      "points": [
+        "cpp2-1"
+      ],
+      "stem": "写出程序输出：\n`int add(int a, int b = 2) { return a + b; }`\n`cout << add(1) << \" \" << add(1, 5);`",
+      "answer": "3 6",
+      "explain": "add(1) 使用默认实参 b=2，得 3；add(1,5) 用显式实参覆盖默认值，得 6。注意：如果再写一个 `int add(int a)`，调用 add(1) 会与带默认值的版本产生二义性，编译报错。",
+      "source": "自编·按考点",
+      "difficulty": 3
+    },
+    {
+      "id": "qcpp-109",
+      "type": "single",
+      "chapter": "c3",
+      "points": [
+        "cpp3-1"
+      ],
+      "stem": "在 C++ 中，class 里未写访问控制符的成员默认是（　）。",
+      "answer": "A",
+      "explain": "class 默认 private，struct 默认 public，这是两者最关键的区别。",
+      "source": "自编·按考点",
+      "difficulty": 1,
+      "options": [
+        "A. private",
+        "B. protected",
+        "C. public",
+        "D. 取决于编译器"
+      ]
+    },
+    {
+      "id": "qcpp-110",
+      "type": "single",
+      "chapter": "c3",
+      "points": [
+        "cpp3-2"
+      ],
+      "stem": "下列语句中，会调用拷贝构造函数的是（　）。",
+      "answer": "B",
+      "explain": "用一个对象初始化同类的新对象时调用拷贝构造；A、C 调用默认构造，D 只是绑定引用，不创建新对象。",
+      "source": "自编·按考点",
+      "difficulty": 2,
+      "options": [
+        "A. A a;",
+        "B. A b(a);",
+        "C. A* p = new A;",
+        "D. A& r = a;"
+      ]
+    },
+    {
+      "id": "qcpp-111",
+      "type": "code",
+      "chapter": "c3",
+      "points": [
+        "cpp3-2"
+      ],
+      "stem": "写出程序输出（字符之间不加空格）：\n`struct A { A(){cout<<\"A\";} ~A(){cout<<\"~A\";} };`\n`int main(){ A a; A b; }`",
+      "answer": "AA~A~A",
+      "explain": "构造顺序是 a、b；析构顺序与构造相反，先 b 后 a，输出 AA~A~A。",
+      "source": "自编·按考点",
+      "difficulty": 3
+    },
+    {
+      "id": "qcpp-112",
+      "type": "short",
+      "chapter": "c3",
+      "points": [
+        "cpp3-3"
+      ],
+      "stem": "为什么 static 成员函数不能直接访问非 static 数据成员？",
+      "answer": "因为 static 成员函数属于类而不属于某个具体对象，调用时没有 this 指针；非 static 数据成员必须依赖具体对象才能定位，所以无法直接访问。",
+      "explain": "若确实需要访问，应通过参数传入对象，如 `static int get(const A& a) { return a.x; }`。",
+      "source": "自编·按考点",
+      "difficulty": 3
+    },
+    {
+      "id": "qcpp-113",
+      "type": "single",
+      "chapter": "c4",
+      "points": [
+        "cpp4-1"
+      ],
+      "stem": "对于 `class D : public B`，下列说法正确的是（　）。",
+      "answer": "B",
+      "explain": "public 继承保持基类 public/protected 成员的权限，但基类 private 成员对派生类不可见，只能通过基类提供的公有接口间接访问。",
+      "source": "自编·按考点",
+      "difficulty": 3,
+      "options": [
+        "A. B 的 private 成员在 D 中变成 public",
+        "B. B 的 private 成员在 D 中不可直接访问",
+        "C. B 的所有成员在 D 中都变成 private",
+        "D. D 可以直接修改 B 的 private 数据"
+      ]
+    },
+    {
+      "id": "qcpp-114",
+      "type": "single",
+      "chapter": "c4",
+      "points": [
+        "cpp4-2"
+      ],
+      "stem": "创建对象 `Derived d;`（Derived 继承 Base 且含成员对象 m）时，构造顺序是（　）。",
+      "answer": "B",
+      "explain": "先构造基类 Base，再按声明顺序构造成员对象 m，最后执行 Derived 构造函数体。析构顺序完全相反。",
+      "source": "自编·按考点",
+      "difficulty": 3,
+      "options": [
+        "A. 派生类 → 基类 → 成员对象",
+        "B. 基类 → 成员对象 → 派生类",
+        "C. 成员对象 → 基类 → 派生类",
+        "D. 成员对象 → 派生类 → 基类"
+      ]
+    },
+    {
+      "id": "qcpp-115",
+      "type": "code",
+      "chapter": "c4",
+      "points": [
+        "cpp4-2"
+      ],
+      "stem": "写出程序输出（不加空格）：\n`struct Base { Base(){cout<<\"B\";} ~Base(){cout<<\"~B\";} };`\n`struct D : Base { D(){cout<<\"D\";} ~D(){cout<<\"~D\";} };`\n`int main(){ D d; }`",
+      "answer": "BD~D~B",
+      "explain": "构造先基类后派生类，得到 BD；析构顺序相反，先派生类后基类，得到 ~D~B。",
+      "source": "自编·按考点",
+      "difficulty": 3
+    },
+    {
+      "id": "qcpp-116",
+      "type": "fill",
+      "chapter": "c4",
+      "points": [
+        "cpp4-3"
+      ],
+      "stem": "类 A 中有一个 B 类型的成员对象，这种复用关系叫（1）；类 Dog 继承 Animal，这种关系叫（2）。",
+      "answer": "(1) 组合　(2) 继承",
+      "explain": "has-a 用组合，is-a 用继承；组合的封装性更好、耦合更低。",
+      "source": "自编·按考点",
+      "difficulty": 2
+    },
+    {
+      "id": "qcpp-117",
+      "type": "single",
+      "chapter": "c5",
+      "points": [
+        "cpp5-1"
+      ],
+      "stem": "要实现运行时多态，函数调用必须满足（　）。",
+      "answer": "B",
+      "explain": "虚函数只有通过基类指针或基类引用调用时才在运行时绑定到派生类重写版本；用对象名调用是静态绑定。",
+      "source": "自编·按考点",
+      "difficulty": 3,
+      "options": [
+        "A. 用对象名调用普通成员函数",
+        "B. 通过基类指针或引用调用虚函数",
+        "C. 通过派生类对象调用基类函数",
+        "D. 调用 static 成员函数"
+      ]
+    },
+    {
+      "id": "qcpp-118",
+      "type": "single",
+      "chapter": "c5",
+      "points": [
+        "cpp5-2"
+      ],
+      "stem": "含有纯虚函数的类（　）。",
+      "answer": "C",
+      "explain": "含纯虚函数的类是抽象类，不能实例化；派生类必须重写全部纯虚函数后才能创建对象。",
+      "source": "自编·按考点",
+      "difficulty": 2,
+      "options": [
+        "A. 可以直接创建对象",
+        "B. 不能作为基类使用",
+        "C. 是抽象类，不能实例化",
+        "D. 其纯虚函数不能带函数体"
+      ]
+    },
+    {
+      "id": "qcpp-119",
+      "type": "code",
+      "chapter": "c5",
+      "points": [
+        "cpp5-1"
+      ],
+      "stem": "写出程序输出：\n`struct B { virtual void f(){cout<<\"B\";} virtual ~B(){} };`\n`struct D : B { void f() override {cout<<\"D\";} };`\n`int main(){ B* p = new D; p->f(); delete p; }`",
+      "answer": "D",
+      "explain": "p 的静态类型是 B*，但 f 是虚函数，运行时绑定到 D::f，输出 D。基类虚析构保证 delete 时正确调用派生类析构。",
+      "source": "自编·按考点",
+      "difficulty": 3
+    },
+    {
+      "id": "qcpp-120",
+      "type": "short",
+      "chapter": "c5",
+      "points": [
+        "cpp5-3"
+      ],
+      "stem": "为什么用作多态基类的类通常要把析构函数声明为 virtual？",
+      "answer": "因为通过基类指针 delete 派生类对象时，若析构不是虚函数，只会调用基类析构，派生类独有的资源不会被释放；虚析构能保证先调用派生类析构、再调用基类析构。",
+      "explain": "只要类可能被当作多态基类使用，就应声明虚析构；反之，虚析构会带来虚表开销。",
+      "source": "自编·按考点",
+      "difficulty": 4
+    },
+    {
+      "id": "qcpp-121",
+      "type": "single",
+      "chapter": "c6",
+      "points": [
+        "cpp6-1"
+      ],
+      "stem": "下列运算符中，不能被 C++ 重载的是（　）。",
+      "answer": "C",
+      "explain": "成员访问 `.`、作用域 `::`、条件 `?:` 和 `sizeof` 不能重载；`+`、`[]`、`<<` 都可以重载。",
+      "source": "自编·按考点",
+      "difficulty": 2,
+      "options": [
+        "A. +",
+        "B. []",
+        "C. .",
+        "D. <<"
+      ]
+    },
+    {
+      "id": "qcpp-122",
+      "type": "single",
+      "chapter": "c6",
+      "points": [
+        "cpp6-1"
+      ],
+      "stem": "重载自增运算符时，区分前置与后置的正确做法是（　）。",
+      "answer": "A",
+      "explain": "前置 `operator++()` 无参数并返回引用；后置 `operator++(int)` 带一个 int 占位参数并返回自增前的副本。",
+      "source": "自编·按考点",
+      "difficulty": 3,
+      "options": [
+        "A. 前置无参，后置带一个 int 占位参数",
+        "B. 前置带 int，后置无参",
+        "C. 靠返回类型不同来区分",
+        "D. C++ 无法区分，只能写两个不同名字的函数"
+      ]
+    },
+    {
+      "id": "qcpp-123",
+      "type": "code",
+      "chapter": "c6",
+      "points": [
+        "cpp6-1"
+      ],
+      "stem": "写出程序输出：\n`struct P { int v; P(int x):v(x){} P operator+(const P& o) const { return P(v+o.v); } };`\n`int main(){ P a(1), b(2); cout << (a+b).v; }`",
+      "answer": "3",
+      "explain": "a+b 调用成员 operator+，返回新对象 P(3)，再输出其成员 v，得到 3。",
+      "source": "自编·按考点",
+      "difficulty": 3
+    },
+    {
+      "id": "qcpp-124",
+      "type": "fill",
+      "chapter": "c6",
+      "points": [
+        "cpp6-2"
+      ],
+      "stem": "对函数模板 `template<class T> T add(T a, T b){ return a+b; }`，调用 `add(2,3)` 时 T 推导为（1），调用 `add(2.0,3.0)` 时 T 推导为（2）。",
+      "answer": "(1) int　(2) double",
+      "explain": "函数模板在调用点根据实参类型推导 T，并生成对应版本的函数。",
+      "source": "自编·按考点",
+      "difficulty": 2
+    },
+    {
+      "id": "qcpp-125",
+      "type": "single",
+      "chapter": "c7",
+      "points": [
+        "cpp7-2"
+      ],
+      "stem": "对 vector 执行 push_back 后，下列说法正确的是（　）。",
+      "answer": "B",
+      "explain": "push_back 可能触发底层数组重新分配，此前保存的所有迭代器与引用都会失效；删除操作也会使插入点之后的迭代器失效。",
+      "source": "自编·按考点",
+      "difficulty": 3,
+      "options": [
+        "A. 所有迭代器仍然有效",
+        "B. 若发生扩容，之前取得的迭代器全部失效",
+        "C. 只有 end() 失效",
+        "D. 只有 begin() 失效"
+      ]
+    },
+    {
+      "id": "qcpp-126",
+      "type": "single",
+      "chapter": "c7",
+      "points": [
+        "cpp7-1"
+      ],
+      "stem": "map 与 unordered_map 的主要区别是（　）。",
+      "answer": "A",
+      "explain": "map 基于红黑树、按键有序、查找 O(log n)；unordered_map 基于哈希表、遍历无序、平均查找 O(1)。",
+      "source": "自编·按考点",
+      "difficulty": 2,
+      "options": [
+        "A. map 按键有序，unordered_map 不保证顺序",
+        "B. map 的键可以重复，unordered_map 不行",
+        "C. map 只能存整数键",
+        "D. 两者完全等价"
+      ]
+    },
+    {
+      "id": "qcpp-127",
+      "type": "code",
+      "chapter": "c7",
+      "points": [
+        "cpp7-1",
+        "cpp7-2"
+      ],
+      "stem": "写出程序输出：\n`vector<int> v = {3,1,2};`\n`sort(v.begin(), v.end());`\n`for (int x : v) cout << x;`",
+      "answer": "123",
+      "explain": "sort 默认升序排列为 1,2,3，范围 for 依次输出，得到 123。",
+      "source": "自编·按考点",
+      "difficulty": 2
+    },
+    {
+      "id": "qcpp-128",
+      "type": "fill",
+      "chapter": "c7",
+      "points": [
+        "cpp7-3"
+      ],
+      "stem": "把 `vector<int> v` 按降序排序，补全代码：\n`sort(v.begin(), v.end(), [](int a, int b){ return ___; });`",
+      "answer": "a > b",
+      "explain": "比较器返回 true 表示 a 应排在 b 前面；降序即较大的数在前，写 a > b。不能写 a >= b，那不满足严格弱序。",
+      "source": "自编·按考点",
+      "difficulty": 3
+    },
+    {
+      "id": "qcpp-129",
+      "type": "single",
+      "chapter": "c8",
+      "points": [
+        "cpp8-1"
+      ],
+      "stem": "关于 C++ 异常处理，下列说法正确的是（　）。",
+      "answer": "A",
+      "explain": "catch 按书写顺序匹配，更具体的类型要写在前面；throw 不会直接终止程序；`catch(...)` 应放最后。",
+      "source": "自编·按考点",
+      "difficulty": 2,
+      "options": [
+        "A. catch 块按书写顺序匹配异常类型",
+        "B. 所有异常都必须用 catch(...) 捕获",
+        "C. throw 之后程序立即终止",
+        "D. catch 之间按类型大小自动排序"
+      ]
+    },
+    {
+      "id": "qcpp-130",
+      "type": "single",
+      "chapter": "c8",
+      "points": [
+        "cpp8-3"
+      ],
+      "stem": "关于 unique_ptr 和 shared_ptr，说法正确的是（　）。",
+      "answer": "B",
+      "explain": "unique_ptr 独占所有权，不能复制、只能 std::move 转移；shared_ptr 用引用计数共享所有权。",
+      "source": "自编·按考点",
+      "difficulty": 2,
+      "options": [
+        "A. unique_ptr 可以被复制",
+        "B. unique_ptr 独占对象所有权，只能通过移动转移",
+        "C. shared_ptr 不能共享同一个对象",
+        "D. 两者都不需要包含头文件 <memory>"
+      ]
+    },
+    {
+      "id": "qcpp-131",
+      "type": "code",
+      "chapter": "c8",
+      "points": [
+        "cpp8-1"
+      ],
+      "stem": "写出程序输出：\n`try { throw 10; } catch (double e) { cout << \"d\"; } catch (int e) { cout << \"i\"; }`",
+      "answer": "i",
+      "explain": "抛出的异常类型是 int，不会匹配 catch(double)，按书写顺序继续匹配到 catch(int)，输出 i。",
+      "source": "自编·按考点",
+      "difficulty": 2
+    },
+    {
+      "id": "qcpp-132",
+      "type": "short",
+      "chapter": "c8",
+      "points": [
+        "cpp8-2"
+      ],
+      "stem": "简述 RAII 的核心思想及其在异常场景下的好处。",
+      "answer": "RAII 把资源的获取绑定到对象的构造、释放绑定到对象的析构：资源在构造函数中申请，在析构函数中释放。这样即使函数提前返回或抛出异常，栈展开时局部对象析构也会自动释放资源，避免泄漏。",
+      "explain": "C++ 标准库中的 vector、string、ifstream、智能指针都是 RAII 的典型应用。",
+      "source": "自编·按考点",
+      "difficulty": 4
+    },
+    {
+      "id": "qcpp-133",
+      "type": "judge",
+      "chapter": "c1",
+      "points": [
+        "cpp1-1"
+      ],
+      "stem": "C++ 引用可以不初始化，也可以为空。",
+      "answer": "错",
+      "explain": "引用必须在声明时绑定到对象，且不存在空引用；这些是引用与指针的关键区别。",
+      "source": "自编·按考点",
+      "difficulty": 1
+    },
+    {
+      "id": "qcpp-134",
+      "type": "judge",
+      "chapter": "c3",
+      "points": [
+        "cpp3-3"
+      ],
+      "stem": "const 成员函数不能修改对象的非 mutable 数据成员。",
+      "answer": "对",
+      "explain": "const 成员函数中的 this 是 const T*，因此不能修改普通数据成员；被 mutable 修饰的成员是例外。",
+      "source": "自编·按考点",
+      "difficulty": 2
+    },
+    {
+      "id": "qcpp-135",
+      "type": "judge",
+      "chapter": "c5",
+      "points": [
+        "cpp5-3"
+      ],
+      "stem": "若一个类会被当作多态基类通过基类指针删除派生类对象，其析构函数应声明为 virtual。",
+      "answer": "对",
+      "explain": "虚析构确保 delete 基类指针时先调用派生类析构，避免派生类资源泄漏。",
+      "source": "自编·按考点",
+      "difficulty": 2
+    },
+    {
+      "id": "qcpp-136",
+      "type": "judge",
+      "chapter": "c6",
+      "points": [
+        "cpp6-2"
+      ],
+      "stem": "函数模板在程序运行时根据实参动态生成代码。",
+      "answer": "错",
+      "explain": "模板实例化发生在编译期：编译器按实参类型推导出具体版本并生成对应函数，不是运行时机制。",
+      "source": "自编·按考点",
+      "difficulty": 2
+    },
+    {
+      "id": "qcpp-137",
+      "type": "code",
+      "chapter": "c3",
+      "points": [
+        "cpp3-2"
+      ],
+      "stem": "指出下面代码的问题并改正：\n`class A { int* p; public: A(int v):p(new int(v)){} ~A(){delete p;} };`\n`int main(){ A a(1); A b = a; }`",
+      "answer": "问题：编译器生成的拷贝构造函数只复制指针值（浅拷贝），a.p 与 b.p 指向同一块内存，程序结束时两个对象各 delete 一次，导致重复释放。\n改正：自定义拷贝构造做深拷贝 `A(const A& o) : p(new int(*o.p)) {}`，并同时定义拷贝赋值（Rule of Three）；更简单的做法是用 `std::unique_ptr<int>` 代替裸指针。",
+      "explain": "凡是在构造函数里 new、析构函数里 delete 的类，几乎都必须自定义拷贝控制，否则浅拷贝迟早出问题。",
+      "source": "自编·按考点",
+      "difficulty": 4
+    },
+    {
+      "id": "qcpp-138",
+      "type": "code",
+      "chapter": "c2",
+      "points": [
+        "cpp2-2"
+      ],
+      "stem": "指出下面函数的错误并改正：\n`int& bad() { int x = 5; return x; }`",
+      "answer": "错误：x 是局部自动变量，函数返回后已被销毁，返回它的引用是悬空引用，使用会导致未定义行为。\n改正：改为按值返回 `int good() { int x = 5; return x; }`；若确实需要返回引用，应返回静态变量、堆对象或由调用方传入的对象。",
+      "explain": "判断原则：函数返回引用时，被引用的对象必须在函数返回后仍然存在。",
+      "source": "自编·按考点",
+      "difficulty": 3
+    },
+    {
+      "id": "qcpp-139",
+      "type": "code",
+      "chapter": "c6",
+      "points": [
+        "cpp6-1"
+      ],
+      "stem": "定义 Point 类：私有成员 int x, y；提供构造函数 Point(int,int)；重载 `+` 使两个 Point 对应坐标相加；重载 `<<` 以 `(x,y)` 形式输出。写出关键代码。",
+      "answer": "参考实现：\n`class Point { int x, y; public: Point(int a,int b):x(a),y(b){}`\n`  Point operator+(const Point& o) const { return Point(x+o.x, y+o.y); }`\n`  friend ostream& operator<<(ostream& os, const Point& p) { return os << \"(\" << p.x << \",\" << p.y << \")\"; }`\n`};`",
+      "explain": "operator+ 作为成员通过 this 取得左操作数；operator<< 的左操作数是 ostream，不能作为成员，需写成非成员并声明为友元以访问私有成员。",
+      "source": "自编·按考点",
+      "difficulty": 4
+    },
+    {
+      "id": "qcpp-140",
+      "type": "code",
+      "chapter": "c7",
+      "points": [
+        "cpp7-1",
+        "cpp7-2"
+      ],
+      "stem": "读入 n 个整数，用 vector 保存，升序排序后每行输出一个数。要求使用范围 for 遍历。写出完整可编译代码。",
+      "answer": "参考实现：\n`#include <iostream>`\n`#include <vector>`\n`#include <algorithm>`\n`using namespace std;`\n`int main(){ int n; cin >> n; vector<int> v(n);`\n`  for (auto& x : v) cin >> x;`\n`  sort(v.begin(), v.end());`\n`  for (const auto& x : v) cout << x << '\\n';`\n`  return 0; }`",
+      "explain": "范围 for 中要修改元素用 `auto&`，只读用 `const auto&`；sort 作用于 [begin, end) 区间，默认升序。",
+      "source": "自编·按考点",
+      "difficulty": 3
+    },
+    {
+      "id": "qcpp-201",
+      "type": "fill",
+      "chapter": "c2",
+      "points": [
+        "cpp2-1"
+      ],
+      "stem": "编译时的多态性通过（　）函数实现。",
+      "answer": "重载",
+      "explain": "函数重载与运算符重载在编译期就确定调用哪个版本，属于静态（编译期）多态；运行期多态靠虚函数。",
+      "source": "华科研究生《面向对象程序设计》2025-01 期末试卷（网络转载）",
+      "difficulty": 2
+    },
+    {
+      "id": "qcpp-202",
+      "type": "fill",
+      "chapter": "c3",
+      "points": [
+        "cpp3-1"
+      ],
+      "stem": "面向对象的四个基本特性是（　）、（　）、（　）和（　）。",
+      "answer": "抽象、多态、继承、封装",
+      "explain": "四个特性常作为填空直接默写；抽象强调抽取共性，封装强调隐藏实现，继承支持重用，多态支持同一接口不同实现。",
+      "source": "华科研究生《面向对象程序设计》2025-01 期末试卷（网络转载）",
+      "difficulty": 2
+    },
+    {
+      "id": "qcpp-203",
+      "type": "fill",
+      "chapter": "c3",
+      "points": [
+        "cpp3-3"
+      ],
+      "stem": "非成员函数应声明为类的（　）函数才能访问该类的 private 成员。",
+      "answer": "友元",
+      "explain": "friend 声明授予非成员函数访问私有成员的权限；友元关系单向、不传递，也不是成员函数。",
+      "source": "华科研究生《面向对象程序设计》2025-01 期末试卷（网络转载）",
+      "difficulty": 2
+    },
+    {
+      "id": "qcpp-204",
+      "type": "fill",
+      "chapter": "c5",
+      "points": [
+        "cpp5-1"
+      ],
+      "stem": "要实现动态联编，必须通过对象（　）或（　）来调用虚函数。",
+      "answer": "指针、引用",
+      "explain": "按值传递会发生对象切片，静态类型确定调用版本；只有通过基类指针或引用调用虚函数才在运行时绑定。",
+      "source": "华科研究生《面向对象程序设计》2025-01 期末试卷（网络转载）",
+      "difficulty": 3
+    },
+    {
+      "id": "qcpp-205",
+      "type": "fill",
+      "chapter": "c4",
+      "points": [
+        "cpp4-1"
+      ],
+      "stem": "类 B 由类 A 以保护方式派生，则类 A 中 private 数据成员在类 B 中的访问属性为（　）。",
+      "answer": "不可访问",
+      "explain": "无论公有、保护还是私有继承，基类 private 成员对派生类都不可直接访问；基类 protected 成员在保护派生后仍是 protected。",
+      "source": "华科研究生《面向对象程序设计》2025-01 期末试卷（网络转载）",
+      "difficulty": 3
+    },
+    {
+      "id": "qcpp-206",
+      "type": "fill",
+      "chapter": "c6",
+      "points": [
+        "cpp6-1"
+      ],
+      "stem": "在 `+`、`=`、`[]`、`->` 四种运算符中，可采用友元函数重载的是（　）。",
+      "answer": "+",
+      "explain": "`=`、`[]`、`->` 必须是成员函数；`+` 既可作成员也可作非成员（友元）重载，友元写法能让左操作数也参与隐式转换。",
+      "source": "华科研究生《面向对象程序设计》2025-01 期末试卷（网络转载）",
+      "difficulty": 3
+    },
+    {
+      "id": "qcpp-207",
+      "type": "fill",
+      "chapter": "c5",
+      "points": [
+        "cpp5-2"
+      ],
+      "stem": "抽象类是指具有（　）的类，它只能作为（　）来使用。",
+      "answer": "纯虚函数、基类",
+      "explain": "含纯虚函数的类不能实例化，通常作为接口基类；派生类重写全部纯虚函数后才能创建对象。",
+      "source": "华科研究生《面向对象程序设计》2025-01 期末试卷（网络转载）",
+      "difficulty": 2
+    },
+    {
+      "id": "qcpp-208",
+      "type": "short",
+      "chapter": "c6",
+      "points": [
+        "cpp6-1"
+      ],
+      "stem": "简述 C++ 运算符重载的两种实现方式，并写出对应的声明形式。",
+      "answer": "① 成员函数形式：`返回类型 类名::operator 运算符(参数表) { … }`，隐含 this 作左操作数。\n② 非成员（通常声明为友元）形式：`friend 返回类型 operator 运算符(参数1, 参数2) { … }`，两个操作数都写在参数表里。",
+      "explain": "`=`、`[]`、`->` 只能用成员形式；流插入 `<<` 的左操作数是 ostream，只能用非成员（友元）形式。",
+      "source": "华科研究生《面向对象程序设计》2025-01 期末试卷（网络转载）",
+      "difficulty": 4
+    },
+    {
+      "id": "qcpp-209",
+      "type": "code",
+      "chapter": "c5",
+      "points": [
+        "cpp5-1",
+        "cpp5-3"
+      ],
+      "stem": "写出程序输出：\n`class B { public: virtual void show(){ cout<<\"b\"; } };`\n`class D : public B { public: void show(){ cout<<\"d\"; } };`\n`void fun1(B* ptr){ ptr->show(); }`\n`void fun2(B& ref){ ref.show(); }`\n`void fun3(B b){ b.show(); }`\n`int main(){ B b; D d; B* p = new D; fun1(p); fun2(b); fun3(d); delete p; }`",
+      "answer": "dbb",
+      "explain": "fun1(p)：p 指向 D，虚函数通过基类指针动态绑定，输出 d。fun2(b)：传入的是 B 对象，输出 b。fun3(d)：按值传参发生对象切片，形参是 B，输出 b。",
+      "source": "华科 C++ 程序设计基础 MOOC 题库（网络整理）",
+      "difficulty": 4
+    },
+    {
+      "id": "qcpp-210",
+      "type": "code",
+      "chapter": "c5",
+      "points": [
+        "cpp5-1"
+      ],
+      "stem": "写出程序输出：\n`class Base { public: void output(){ cout<<\"1\"; } virtual void Print(){ cout<<\"b\"; } };`\n`class Derived : public Base { public: void output(){ cout<<\"2\"; } void Print(){ cout<<\"d\"; } };`\n`int main(){ Base* ptr = new Derived; ptr->output(); ptr->Print(); delete ptr; }`",
+      "answer": "1d",
+      "explain": "output 不是虚函数，通过 Base* 调用按静态类型绑定 Base::output，输出 1；Print 是虚函数，动态绑定 Derived::Print，输出 d。",
+      "source": "华科 C++ 程序设计基础 MOOC 题库（网络整理）",
+      "difficulty": 4
+    },
+    {
+      "id": "qcpp-211",
+      "type": "single",
+      "chapter": "c4",
+      "points": [
+        "cpp4-1"
+      ],
+      "stem": "已有声明 `class Person{}; class Student:public Person{}; class Undergraduate:Student{};`，下列描述错误的是（　）。",
+      "answer": "B",
+      "explain": "class 未写继承方式时默认为 private 继承，所以 Undergraduate 是从 Student 私有继承，不是公有继承。",
+      "source": "华科 C++ 程序设计基础 MOOC 题库（网络整理）",
+      "difficulty": 3,
+      "options": [
+        "A. Student 从 Person 公有继承",
+        "B. Undergraduate 从 Student 公有继承",
+        "C. Undergraduate 从 Student 私有继承",
+        "D. Student 是 Person 的派生类"
+      ]
+    },
+    {
+      "id": "qcpp-212",
+      "type": "fill",
+      "chapter": "c1",
+      "points": [
+        "cpp1-3"
+      ],
+      "stem": "执行 `char str[80]; cin >> str;`，若从键盘输入 `I love this game`，则 str 中保存的字符串是（　）。",
+      "answer": "I",
+      "explain": "提取运算符 `>>` 读取字符直到遇到空白字符（空格、制表、换行）为止，所以只读到第一个单词 I。",
+      "source": "华科 C++ 程序设计基础 MOOC 题库（网络整理）",
+      "difficulty": 2
+    },
+    {
+      "id": "qcpp-213",
+      "type": "code",
+      "chapter": "c1",
+      "points": [
+        "cpp1-3"
+      ],
+      "stem": "写出程序输出：\n`int fun(int a){ int b=0; static int c=3; b++; c++; return a+b+c; }`\n`int main(){ int a=2; for(int i=0;i<3;i++) cout<<fun(a)<<\" \"; }`",
+      "answer": "7 8 9",
+      "explain": "b 是普通局部变量，每次调用重新初始化为 0，b++ 后恒为 1；c 是静态局部变量，只在第一次初始化为 3，之后保留上次值。三次返回 2+1+4=7、2+1+5=8、2+1+6=9。",
+      "source": "华科 C++ 非计类复习题（网络整理）",
+      "difficulty": 3
+    },
+    {
+      "id": "qcpp-214",
+      "type": "code",
+      "chapter": "c2",
+      "points": [
+        "cpp2-2"
+      ],
+      "stem": "写出程序输出：\n`void fun(char s[], int k){ int x=0,y; char c; for(y=k-1; x<y; y--,x++){ c=s[y]; s[y]=s[x]; s[x]=c; } }`\n`int main(){ char a[]=\"abcdef\"; fun(a, strlen(a)); cout<<a; }`",
+      "answer": "fedcba",
+      "explain": "双指针从两端向中间交换：x=0 与 y=5、x=1 与 y=4、x=2 与 y=3，三次交换后字符串完全反转。注意形参 `char s[]` 退化为指针，函数内修改的是原数组。",
+      "source": "华科 C++ 非计类复习题（网络整理）",
+      "difficulty": 3
+    },
+    {
+      "id": "qcpp-215",
+      "type": "code",
+      "chapter": "c2",
+      "points": [
+        "cpp2-2"
+      ],
+      "stem": "写出程序输出：\n`void fun(int a, int b){ int temp=a; a=b; b=temp; }`\n`int main(){ int m=1,n=2; fun(m,n); cout<<m<<n; }`",
+      "answer": "12",
+      "explain": "a、b 是值传递的函数局部副本，在函数内交换不影响实参 m、n，所以仍输出 12。若要真正交换应传引用 `void fun(int& a, int& b)`。",
+      "source": "华科 C++ 非计类复习题（网络整理）",
+      "difficulty": 2
+    },
+    {
+      "id": "qcpp-216",
+      "type": "single",
+      "chapter": "c2",
+      "points": [
+        "cpp2-2"
+      ],
+      "stem": "已知函数原型 `void f(int* a, long& b);`，变量定义为 `int v1; long v2;`，正确的调用语句是（　）。",
+      "answer": "C",
+      "explain": "第一个参数要求 int 指针，传 `&v1`；第二个参数是 long 引用，直接传 `v2` 即可，不能加取地址符。",
+      "source": "华科 C++ 非计类复习题（网络整理）",
+      "difficulty": 2,
+      "options": [
+        "A. f(v1, &v2);",
+        "B. f(v1, v2);",
+        "C. f(&v1, v2);",
+        "D. f(&v1, &v2);"
+      ]
+    },
+    {
+      "id": "qcpp-217",
+      "type": "single",
+      "chapter": "c2",
+      "points": [
+        "cpp2-1"
+      ],
+      "stem": "关于 C++ 函数的定义与调用，下列说法正确的是（　）。",
+      "answer": "D",
+      "explain": "函数可以先调用后定义，只要在调用点之前有函数声明（原型）即可；定义本身不要求写在所有调用之前。",
+      "source": "华科 C++ 非计类复习题（网络整理）",
+      "difficulty": 2,
+      "options": [
+        "A. 函数的定义必须写在调用之前",
+        "B. 函数必须先声明且定义后才能调用",
+        "C. 函数的调用必须写在定义之前",
+        "D. 可以先调用再定义，只需调用前声明函数"
+      ]
+    },
+    {
+      "id": "qcpp-218",
+      "type": "single",
+      "chapter": "c3",
+      "points": [
+        "cpp3-2"
+      ],
+      "stem": "下列情况中，不会调用复制（拷贝）构造函数的是（　）。",
+      "answer": "B",
+      "explain": "用一个已有对象给另一个**已存在**的对象赋值，调用的是赋值运算符 `operator=`，不是拷贝构造；用一个对象初始化新对象、按值传参、按值返回才会调用拷贝构造。",
+      "source": "华科 C++ 非计类复习题（网络整理）",
+      "difficulty": 3,
+      "options": [
+        "A. 用一个对象初始化同类的另一个新对象",
+        "B. 将类的一个对象赋值给该类的另一个对象",
+        "C. 函数形参是类对象，调用时进行形实结合",
+        "D. 函数返回值是类对象，执行返回时"
+      ]
+    },
+    {
+      "id": "qcpp-219",
+      "type": "single",
+      "chapter": "c3",
+      "points": [
+        "cpp3-2"
+      ],
+      "stem": "假定 AB 是一个类，则下列哪个是拷贝构造函数的正确原型（　）。",
+      "answer": "B",
+      "explain": "拷贝构造函数名与类名相同、无返回值，参数是同类对象的引用（通常为 `const AB&`）；A 按值传参会无限递归，C 有返回值，D 是普通构造函数。",
+      "source": "华科 C++ 非计类复习题（网络整理）",
+      "difficulty": 2,
+      "options": [
+        "A. AB(AB x);",
+        "B. AB(AB& x);",
+        "C. void AB(AB& x);",
+        "D. AB(int x);"
+      ]
+    }
+  ]
+}
