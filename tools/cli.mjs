@@ -45,6 +45,7 @@ const COMMANDS = {
   'ops repair-delims': 'tools/ops/repair-missing-delims.mjs',
   'ops repair-problems': 'tools/ops/repair-problems.mjs',
   'ops prune': 'tools/ops/prune-vault.mjs',
+  'ops dedupe-near': 'tools/ops/dedupe-near.mjs',
 
   // 数据录入：批量导入、标签迁移、题库构建
   'import problems': 'tools/import/import-problems.mjs',
