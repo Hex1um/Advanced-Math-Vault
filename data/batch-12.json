@@ -2531,84 +2531,6 @@
     "mainTag": "积分"
   },
   {
-    "title": "三角换元∫√(a²-x²)dx",
-    "statement": "求 $\\int \\sqrt{a^2-x^2}\\,dx\\,(a>0)$。",
-    "tags": [
-      "换元与分部",
-      "不定积分",
-      "有理函数与三角积分"
-    ],
-    "thinking": 4,
-    "difficulty": 5,
-    "calc": 6,
-    "source": "数学笔记截图 #015",
-    "hints": [
-      "令 $x=a\\sin t$，用 $\\cos^2t$ 降幂"
-    ],
-    "answer": "$\\frac{x}{2}\\sqrt{a^2-x^2}+\\frac{a^2}{2}\\arcsin\\frac{x}{a}+C$",
-    "solution": "**步骤1**：令 $x=a\\sin t$，则积分化为 $a^2\\int\\cos^2t\\,\\mathrm{d}t$。\n\n**步骤2**：$\\cos^2t=\\frac{1+\\cos2t}{2}$，故 $=\\frac{a^2}{2}t+\\frac{a^2}{4}\\sin2t+C$。\n\n**步骤3**：$\\sin2t=2\\sin t\\cos t=\\frac{2x\\sqrt{a^2-x^2}}{a^2}$，代回整理得答案。",
-    "authorName": "题库组",
-    "mainTag": "积分"
-  },
-  {
-    "title": "三角换元∫√(a²+x²)dx",
-    "statement": "求 $\\int \\sqrt{a^2+x^2}\\,dx\\,(a>0)$。",
-    "tags": [
-      "换元与分部",
-      "不定积分"
-    ],
-    "thinking": 4,
-    "difficulty": 5,
-    "calc": 6,
-    "source": "数学笔记截图 #015",
-    "hints": [
-      "令 $x=a\\tan t$，或分部积分后解出自身"
-    ],
-    "answer": "$\\frac{x}{2}\\sqrt{a^2+x^2}+\\frac{a^2}{2}\\ln\\left|x+\\sqrt{a^2+x^2}\\right|+C$",
-    "solution": "**步骤1**：分部积分：$I=x\\sqrt{a^2+x^2}-\\int\\frac{x^2}{\\sqrt{a^2+x^2}}\\,\\mathrm{d}x$。\n\n**步骤2**：$\\frac{x^2}{\\sqrt{a^2+x^2}}=\\sqrt{a^2+x^2}-\\frac{a^2}{\\sqrt{a^2+x^2}}$，故 $I=x\\sqrt{a^2+x^2}-I+a^2\\ln|x+\\sqrt{a^2+x^2}|$。\n\n**步骤3**：解出 $I=\\frac{x}{2}\\sqrt{a^2+x^2}+\\frac{a^2}{2}\\ln|x+\\sqrt{a^2+x^2}|+C$。",
-    "authorName": "题库组",
-    "mainTag": "积分"
-  },
-  {
-    "title": "三角换元∫√(x²-a²)dx",
-    "statement": "求 $\\int \\sqrt{x^2-a^2}\\,dx\\,(a>0)$。",
-    "tags": [
-      "换元与分部",
-      "不定积分"
-    ],
-    "thinking": 4,
-    "difficulty": 5,
-    "calc": 6,
-    "source": "数学笔记截图 #015",
-    "hints": [
-      "分部积分后解出自身"
-    ],
-    "answer": "$\\frac{x}{2}\\sqrt{x^2-a^2}-\\frac{a^2}{2}\\ln\\left|x+\\sqrt{x^2-a^2}\\right|+C$",
-    "solution": "**步骤1**：分部积分 $I=x\\sqrt{x^2-a^2}-\\int\\frac{x^2}{\\sqrt{x^2-a^2}}\\,\\mathrm{d}x$。\n\n**步骤2**：$\\frac{x^2}{\\sqrt{x^2-a^2}}=\\sqrt{x^2-a^2}+\\frac{a^2}{\\sqrt{x^2-a^2}}$。\n\n**步骤3**：得 $I=x\\sqrt{x^2-a^2}-I-a^2\\ln|x+\\sqrt{x^2-a^2}|$，解出答案。",
-    "authorName": "题库组",
-    "mainTag": "积分"
-  },
-  {
-    "title": "三角换元∫x²/√(a²-x²)dx",
-    "statement": "求 $\\int \\frac{x^2}{\\sqrt{a^2-x^2}}\\,dx\\,(a>0)$。",
-    "tags": [
-      "换元与分部",
-      "不定积分",
-      "有理函数与三角积分"
-    ],
-    "thinking": 4,
-    "difficulty": 5,
-    "calc": 5,
-    "source": "数学笔记截图 #015",
-    "hints": [
-      "令 $x=a\\sin t$，用 $\\sin^2t=1-\\cos^2t$"
-    ],
-    "answer": "$\\frac{a^2}{2}\\arcsin\\frac{x}{a}-\\frac{x}{2}\\sqrt{a^2-x^2}+C$",
-    "solution": "**步骤1**：令 $x=a\\sin t$，积分化为 $a^2\\int\\sin^2t\\,\\mathrm{d}t$。\n\n**步骤2**：$\\int\\sin^2t\\,\\mathrm{d}t=\\frac t2-\\frac14\\sin2t$。\n\n**步骤3**：代回 $\\sin2t=\\frac{2x\\sqrt{a^2-x^2}}{a^2}$，得 $\\frac{a^2}{2}\\arcsin\\frac xa-\\frac x2\\sqrt{a^2-x^2}+C$。",
-    "authorName": "题库组",
-    "mainTag": "积分"
-  },
-  {
     "title": "三角换元∫dx/(a²+x²)^{3/2}",
     "statement": "求 $\\int \\frac{\\mathrm{d}x}{(a^2+x^2)^{3/2}}\\,(a>0)$。",
     "tags": [
@@ -3981,5 +3903,83 @@
     "solution": "**步骤1**：$|A|=1\\times2\\times3\\times4=24$，$A^*$ 特征值为 $24,12,8,6$。\n\n**步骤2**：$A^*+A$ 的特征值为 $25,14,11,10$。\n\n**步骤3**：行列式 $=25\\times14\\times11\\times10=38500$。",
     "authorName": "题库组",
     "mainTag": "线性代数"
+  },
+  {
+    "title": "三角换元∫√(a²-x²)dx",
+    "statement": "求 $\\int \\sqrt{a^2-x^2}\\,dx\\,(a>0)$。",
+    "tags": [
+      "换元与分部",
+      "不定积分",
+      "有理函数与三角积分"
+    ],
+    "thinking": 4,
+    "difficulty": 5,
+    "calc": 6,
+    "source": "数学笔记截图 #015",
+    "hints": [
+      "令 $x=a\\sin t$，用 $\\cos^2t$ 降幂"
+    ],
+    "answer": "$\\frac{x}{2}\\sqrt{a^2-x^2}+\\frac{a^2}{2}\\arcsin\\frac{x}{a}+C$",
+    "solution": "**步骤1**：令 $x=a\\sin t$，则积分化为 $a^2\\int\\cos^2t\\,\\mathrm{d}t$。\n\n**步骤2**：$\\cos^2t=\\frac{1+\\cos2t}{2}$，故 $=\\frac{a^2}{2}t+\\frac{a^2}{4}\\sin2t+C$。\n\n**步骤3**：$\\sin2t=2\\sin t\\cos t=\\frac{2x\\sqrt{a^2-x^2}}{a^2}$，代回整理得答案。",
+    "authorName": "题库组",
+    "mainTag": "积分"
+  },
+  {
+    "title": "三角换元∫√(a²+x²)dx",
+    "statement": "求 $\\int \\sqrt{a^2+x^2}\\,dx\\,(a>0)$。",
+    "tags": [
+      "换元与分部",
+      "不定积分"
+    ],
+    "thinking": 4,
+    "difficulty": 5,
+    "calc": 6,
+    "source": "数学笔记截图 #015",
+    "hints": [
+      "令 $x=a\\tan t$，或分部积分后解出自身"
+    ],
+    "answer": "$\\frac{x}{2}\\sqrt{a^2+x^2}+\\frac{a^2}{2}\\ln\\left|x+\\sqrt{a^2+x^2}\\right|+C$",
+    "solution": "**步骤1**：分部积分：$I=x\\sqrt{a^2+x^2}-\\int\\frac{x^2}{\\sqrt{a^2+x^2}}\\,\\mathrm{d}x$。\n\n**步骤2**：$\\frac{x^2}{\\sqrt{a^2+x^2}}=\\sqrt{a^2+x^2}-\\frac{a^2}{\\sqrt{a^2+x^2}}$，故 $I=x\\sqrt{a^2+x^2}-I+a^2\\ln|x+\\sqrt{a^2+x^2}|$。\n\n**步骤3**：解出 $I=\\frac{x}{2}\\sqrt{a^2+x^2}+\\frac{a^2}{2}\\ln|x+\\sqrt{a^2+x^2}|+C$。",
+    "authorName": "题库组",
+    "mainTag": "积分"
+  },
+  {
+    "title": "三角换元∫√(x²-a²)dx",
+    "statement": "求 $\\int \\sqrt{x^2-a^2}\\,dx\\,(a>0)$。",
+    "tags": [
+      "换元与分部",
+      "不定积分"
+    ],
+    "thinking": 4,
+    "difficulty": 5,
+    "calc": 6,
+    "source": "数学笔记截图 #015",
+    "hints": [
+      "分部积分后解出自身"
+    ],
+    "answer": "$\\frac{x}{2}\\sqrt{x^2-a^2}-\\frac{a^2}{2}\\ln\\left|x+\\sqrt{x^2-a^2}\\right|+C$",
+    "solution": "**步骤1**：分部积分 $I=x\\sqrt{x^2-a^2}-\\int\\frac{x^2}{\\sqrt{x^2-a^2}}\\,\\mathrm{d}x$。\n\n**步骤2**：$\\frac{x^2}{\\sqrt{x^2-a^2}}=\\sqrt{x^2-a^2}+\\frac{a^2}{\\sqrt{x^2-a^2}}$。\n\n**步骤3**：得 $I=x\\sqrt{x^2-a^2}-I-a^2\\ln|x+\\sqrt{x^2-a^2}|$，解出答案。",
+    "authorName": "题库组",
+    "mainTag": "积分"
+  },
+  {
+    "title": "三角换元∫x²/√(a²-x²)dx",
+    "statement": "求 $\\int \\frac{x^2}{\\sqrt{a^2-x^2}}\\,dx\\,(a>0)$。",
+    "tags": [
+      "换元与分部",
+      "不定积分",
+      "有理函数与三角积分"
+    ],
+    "thinking": 4,
+    "difficulty": 5,
+    "calc": 5,
+    "source": "数学笔记截图 #015",
+    "hints": [
+      "令 $x=a\\sin t$，用 $\\sin^2t=1-\\cos^2t$"
+    ],
+    "answer": "$\\frac{a^2}{2}\\arcsin\\frac{x}{a}-\\frac{x}{2}\\sqrt{a^2-x^2}+C$",
+    "solution": "**步骤1**：令 $x=a\\sin t$，积分化为 $a^2\\int\\sin^2t\\,\\mathrm{d}t$。\n\n**步骤2**：$\\int\\sin^2t\\,\\mathrm{d}t=\\frac t2-\\frac14\\sin2t$。\n\n**步骤3**：代回 $\\sin2t=\\frac{2x\\sqrt{a^2-x^2}}{a^2}$，得 $\\frac{a^2}{2}\\arcsin\\frac xa-\\frac x2\\sqrt{a^2-x^2}+C$。",
+    "authorName": "题库组",
+    "mainTag": "积分"
   }
 ]

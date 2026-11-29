@@ -156,8 +156,7 @@
     "title": "1987 数学一 · 选择题",
     "statement": "设 $\\lim_{x\\to a}\\frac{f(x) - f(a)}{(x - a)^2} = -1$ ，则在点 $x = a$ 处（ ）.\n\n(A) $f(x)$ 可导且 $f^{\\prime}(a) \\neq 0$\n\n(B) $f(x)$ 取得极大值\n\n(C) $f(x)$ 取得极小值\n\n(D) $f(x)$ 的导数不存在",
     "tags": [
-      "二重积分",
-      "三重积分"
+      "导数定义"
     ],
     "thinking": 5,
     "difficulty": 4,
@@ -166,7 +165,7 @@
     "hints": [],
     "answer": "(C)",
     "solution": "由 $AA^{*} = |A|E$ 得出 $|\\pmb {A}|\\cdot |\\pmb{A}^{*}| = ||\\pmb {A}|\\pmb {E}| = |\\pmb {A}|^{n}$\n\n由 $|\\mathbf{A}| = a \\neq 0$ 得 $|\\mathbf{A}^*| = a^{n-1}$ ，应选(C).\n\n六、【解】 由 $\\lim_{n\\to \\infty}\\left|\\frac{a_{n + 1}}{a_n}\\right| = \\frac{1}{2}$ ，得幂级数的收敛半径为 $R = 2$\n\n当 $x = -2$ 时，级数 $\\sum_{n=1}^{\\infty} \\frac{1}{n 2^n} (-2)^{n-1} = \\frac{1}{2} \\sum_{n=1}^{\\infty} \\frac{(-1)^{n-1}}{n}$ 收敛；\n\n当 $x = 2$ 时，级数 $\\sum_{n=1}^{\\infty} \\frac{1}{n2^n} 2^{n-1} = \\frac{1}{2} \\sum_{n=1}^{\\infty} \\frac{1}{n}$ 发散，故收敛域为 $[-2,2)$ ；\n\n令 $S(x) = \\sum_{n=1}^{\\infty} \\frac{1}{n 2^n} x^{n-1}$ ,\n\n当 $x = 0$ 时， $S(0) = \\frac{1}{2}$\n\n当 $x \\neq 0$ 时， $S(x) = \\frac{1}{x} \\sum_{n=1}^{\\infty} \\frac{\\left(\\frac{x}{2}\\right)^n}{n} = -\\frac{1}{x} \\ln \\left(1 - \\frac{x}{2}\\right)$ ，\n\n故 $S(x) = \\left\\{ \\begin{array}{ll} \\frac{1}{2}, & x = 0, \\\\ -\\frac{1}{x}\\ln \\left(1 - \\frac{x}{2}\\right), & -2 \\leqslant x < 2 \\text{且} x \\neq 0. \\end{array} \\right.$\n\n七、【解】曲面 $S$ 的方程为 $S:y - 1 = x^{2} + z^{2}(1\\leqslant y\\leqslant 3)$ ，取外侧，\n\n令 $S_0:y = 3(x^2 +z^2\\leqslant 2)$ ，取右侧，则\n\n$$\nI = \\left(\\iint_ {S + S _ {0}} - \\iint_ {S _ {0}}\\right) x (8 y + 1) d y d z + 2 (1 - y ^ {2}) d z d x - 4 y z d x d y,\n$$\n\n由 $\\iint_{S + S_0}x(8y + 1)\\mathrm{d}y\\mathrm{d}z + 2(1 - y^2)\\mathrm{d}z\\mathrm{d}x - 4yz\\mathrm{d}x\\mathrm{d}y$\n\n$$\n= \\iiint_ {\\Omega} \\mathrm {d} v = \\int_ {1} ^ {3} \\mathrm {d} y \\iint_ {x ^ {2} + z ^ {2} \\leqslant y - 1} \\mathrm {d} x \\mathrm {d} z = \\pi \\int_ {1} ^ {3} (y - 1) \\mathrm {d} y = 2 \\pi ,\n$$\n\n$$\n\\begin{array}{l} \\iint_ {S _ {0}} x (8 y + 1) \\mathrm {d} y \\mathrm {d} z + 2 (1 - y ^ {2}) \\mathrm {d} z \\mathrm {d} x - 4 y z \\mathrm {d} x \\mathrm {d} y \\\\ = \\iint_ {S _ {0}} 2 \\left(1 - y ^ {2}\\right) \\mathrm {d} z \\mathrm {d} x = - 1 6 \\iint_ {S _ {0}} \\mathrm {d} z \\mathrm {d} x = - 1 6 \\iint_ {x ^ {2} + z ^ {2} \\leqslant 2} \\mathrm {d} z \\mathrm {d} x = - 3 2 \\pi , \\\\ \\end{array}\n$$\n\n故 $I = 34\\pi$\n\n八、【证明】 令 $g(x) = f(x) - x$\n\n因为 $0 < f(x) < 1 (0 \\leqslant x \\leqslant 1)$ ，所以 $g(0) = f(0) > 0, g(1) = f(1) - 1 < 0$\n\n由零点定理， $g(x)$ 在 $(0,1)$ 内有零点，即存在 $x\\in (0,1)$ ，使得 $g(x) = 0$ ，即 $f(x) = x$\n\n$g^{\\prime}(x) = f^{\\prime}(x) - 1$ ，因为 $f^{\\prime}(x)\\neq 1$ ，所以 $g^{\\prime}(x) > 0$ 或 $g^{\\prime}(x) <   0$\n\n即 $g(x)$ 在 $[0,1]$ 上严格单调，故 $g(x)$ 在 $(0,1)$ 内零点唯一，\n\n即在(0,1)内有且仅有一个 $x$ ，使得 $f(x) = x$\n\n九、【解】 $\\overline{\\mathbf{A}} = \\begin{bmatrix} 1 & 1 & 1 & 1 \\\\ 0 & 1 & 2 & 2 \\\\ 0 & -1 & a - 3 & -2 \\\\ 3 & 2 & 1 & a \\end{bmatrix} \\rightarrow \\begin{bmatrix} 1 & 1 & 1 & 1 \\\\ 0 & 1 & 2 & 2 \\\\ 0 & -1 & a - 3 & -2 \\\\ 0 & -1 & -2 & a - 3 \\end{bmatrix} \\rightarrow \\begin{bmatrix} 0 \\\\ 1 \\\\ 1 \\\\ b \\\\ -1 \\end{bmatrix}$\n\n$$\n\\rightarrow \\left(\\begin{array}{c c c c c c}1&1&1&1&0\\\\0&1&2&2&1\\\\0&0&a - 1&0&b + 1\\\\0&0&0&a - 1&0\\end{array}\\right),\n$$\n\n当 $a \\neq 1, b$ 为任意常数时，方程组有唯一解；\n\n当 $a = 1, b \\neq -1$ 时，方程组无解；\n\n当 $a = 1, b = -1$ 时，方程组有无数个解，将 $a, b$ 代入后得出\n\n$\\overline{\\mathbf{A}} \\rightarrow \\begin{bmatrix} 1 & 0 & -1 & -1 \\\\ 0 & 1 & 2 & 2 \\\\ 0 & 0 & 0 & 0 \\\\ 0 & 0 & 0 & 0 \\end{bmatrix}$ , 得方程组的通解为\n\n$$\n\\pmb {X} = k _ {1} \\left[ \\begin{array}{c} {{1}} \\\\ {{- 2}} \\\\ {{1}} \\\\ {{0}} \\end{array} \\right] + k _ {2} \\left[ \\begin{array}{c} {{1}} \\\\ {{- 2}} \\\\ {{0}} \\\\ {{1}} \\end{array} \\right] + \\left[ \\begin{array}{c} {{- 1}} \\\\ {{1}} \\\\ {{0}} \\\\ {{0}} \\end{array} \\right] (k _ {1}, k _ {2} \\text {为 任 意 常 数}).\n$$\n\n# 十、填空题",
-    "mainTag": "积分"
+    "mainTag": "导数与微分"
   },
   {
     "title": "1987 数学一 · 选择题",
@@ -339,7 +338,7 @@
     "title": "1988 数学一 · 填空题",
     "statement": "设 $f(x)$ 是连续函数，且 $\\int_0^{x^3 -1}f(t)\\mathrm{d}t = x$ ，则 $f(7) = \\underline{\\quad}$",
     "tags": [
-      "三重积分"
+      "变限积分"
     ],
     "thinking": 5,
     "difficulty": 5,
@@ -444,7 +443,7 @@
     "title": "1988 数学一 · 解答题",
     "statement": "设 $u = yf\\left(\\frac{x}{y}\\right) + xg\\left(\\frac{y}{x}\\right)$ ，其中 $f, g$ 具有二阶连续导数，求 $x \\frac{\\partial^2 u}{\\partial x^2} + y \\frac{\\partial^2 u}{\\partial x \\partial y}$ .",
     "tags": [
-      "三重积分"
+      "多元函数微分"
     ],
     "thinking": 6,
     "difficulty": 7,
@@ -453,7 +452,7 @@
     "hints": [],
     "answer": "(C)",
     "solution": "由奇偶性得\n\n$\\iiint_{\\Omega_1}x\\mathrm{d}v = \\iiint_{\\Omega_1}y\\mathrm{d}v = 0,\\quad \\iiint_{\\Omega_1}z\\mathrm{d}v = 4\\iiint_{\\Omega_2}z\\mathrm{d}v,\\quad \\iiint_{\\Omega_1}xyz\\mathrm{d}v = 0$ 显然选(C).",
-    "mainTag": "积分"
+    "mainTag": "导数与微分"
   },
   {
     "title": "1988 数学一 · 解答题",

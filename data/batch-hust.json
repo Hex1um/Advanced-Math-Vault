@@ -2102,7 +2102,7 @@
     "title": "微积分（一）（下）期末考试",
     "statement": "求幂级数$\\displaystyle\\sum_{n=1}^{\\infty}\\dfrac{(x-3)^{n}}{n\\cdot3^{n}}$的收敛域与和函数$S(x)$.",
     "tags": [
-      "数项级数"
+      "幂级数"
     ],
     "thinking": 4,
     "difficulty": 5,
@@ -3254,7 +3254,7 @@
     "title": "微积分（一）（上）期末考试",
     "statement": "设函数$f(x)$在区间$(a,b)$内连续，则$f(x)$在区间$(a,b)$内（\\qquad）.\n\n \\begin{tasks}[label=\\textbf{\\Alph*.}, label-width=1.5em, column-sep=1em](2)\n \\task 有界\n \\task 可导\n \\task 存在最大值\n \\task 原函数存在\n \\end{tasks}",
     "tags": [
-      "不定积分"
+      "连续与间断"
     ],
     "thinking": 3,
     "difficulty": 3,
@@ -3263,7 +3263,7 @@
     "hints": [],
     "answer": "\\textbf{Solution}. D.\n\n 对于A选项，考虑$f(x)=\\frac{1}{x}$，取$a=-1$，$b=1$，则$f(x)$在区间$(a,b)$内连续但无界.\n\n 对于B，C选项，考虑$f(x)=|x|$，取$a=-1$，$b=1$，则$f(x)$在区间$(a,b)$内连续但不存在最大值，\n\n 并且存在不可导点$x=0$.\n\n 连续函数在区间内必然可积，所以D选项正确.",
     "solution": "",
-    "mainTag": "积分"
+    "mainTag": "极限与连续"
   },
   {
     "title": "微积分（一）（上）期末考试",
@@ -5680,7 +5680,7 @@
     "title": "微积分（一）（上）期末考试",
     "statement": "设函数$f(x)$在$(-\\infty,+\\infty)$内单调有界，$\\{x_{n}\\}$是一数列，则下列命题正确的是（\\qquad）.\n\n \\begin{tasks}[label=\\textbf{\\Alph*.}, label-width=1.5em, column-sep=1em](2)\n \\task 若$\\{x_{n}\\}$收敛，则$\\{f(x_{n})\\}$收敛\n \\task 若$\\{x_{n}\\}$单调，则$\\{f(x_{n})\\}$收敛\n \\task 若$\\{f(x_{n})\\}$收敛，则$\\{x_{n}\\}$收敛\n \\task 若$\\{f(x_{n})\\}$单调，则$\\{x_{n}\\}$收敛\n \\end{tasks}",
     "tags": [
-      "数项级数"
+      "夹逼与单调有界"
     ],
     "thinking": 4,
     "difficulty": 4,
@@ -5689,7 +5689,7 @@
     "hints": [],
     "answer": "\\textbf{Solution}. B.\n\n 考虑函数$f(x)=\n \\begin{cases}\n 0, & x<0, \\\\\n 1, & x\\geq0\n \\end{cases}$，它在$(-\\infty,+\\infty)$内单调不减且有界，取数列$x_{n}=\\frac{(-1)^{n}}{n}$，则$x\n _{n}\\to0$，\n\n 但当$n$为偶数时，$f(x_{n})=1$；当$n$为奇数时，$f(x_{n})=0$，所以$\\{f(x_{n})\n \\}$发散，A选项错误.\n\n 若$\\{x_{n}\\}$单调，由于$f(x)$单调有界，所以$\\{f(x_{n})\\}$亦单调有界，必收敛，B选项正确.\n\n 考虑函数$f(x)\\equiv0$，它在$(-\\infty,+\\infty)$内单调不减且有界，取数列$x_{n}\n =n$，则$\\{x_{n}\\}$发散，\n\n 但$\\{f(x_{n})\\}\\equiv0$单调不减且收敛，故C，D选项错误.",
     "solution": "",
-    "mainTag": "级数"
+    "mainTag": "极限与连续"
   },
   {
     "title": "微积分（一）（上）期末考试",
@@ -10045,7 +10045,7 @@
     "title": "微积分（B）（上）期中考试",
     "statement": "利用不等式$\\frac{1}{n+1}<\\ln\\left(1+\\frac{1}{n}\\right)<\\frac{1}{n}$，研究数列$x\n _{n}=1+\\frac{1}{2}+\\cdots+\\frac{1}{n}-\\ln n$的收敛性.",
     "tags": [
-      "数项级数"
+      "数列极限"
     ],
     "thinking": 5,
     "difficulty": 7,
@@ -10054,7 +10054,7 @@
     "hints": [],
     "answer": "\\textbf{Solution}. $x_{n+1}-x_{n}=\\frac{1}{n+1}-\\ln(n+1)+\\ln n=\\frac{1}{n+1}\n -\\ln\\left(1+\\frac{1}{n}\\right)<0$，\n\n 因此数列$\\{x_{n}\\}$单调减少.\n \\[\n \\begin{gathered}\n x_n=1+\\frac{1}{2}+\\cdots+\\frac{1}{n}-\\ln n>\\ln\\left(1+\\frac{1}{1}\\right)+\\ln\\left(1+\\frac{1}{2}\\right)+\\cdots+\\ln\\left(1+\\frac{1}{n}\\right)-\\ln\n n\\\\\n =\\ln(n+1)-\\ln n>0,\n \\end{gathered}\n \\]\n 即数列$\\{x_{n}\\}$有下界0，由单调有界收敛准则知数列$\\{x_{n}\\}$收敛.",
     "solution": "",
-    "mainTag": "级数"
+    "mainTag": "极限与连续"
   },
   {
     "title": "微积分（B）（上）期中考试",
@@ -11112,7 +11112,7 @@
     "title": "微积分（B）（上）期中考试",
     "statement": "设数列$\\{x_{n}\\}_{n=1}^{\\infty}$收敛，数列$\\{y_{n}\\}_{n=1}^{\\infty}$发散，讨论$\\{x_{n}+y_{n}\\}_{n=1}^{\\infty}$和$\\left\\{\n \\frac{x_{n}}{y_{n}}\\right\\}_{n=1}^{\\infty}$是否发散，若是，请证明之，若不是，请举反例.",
     "tags": [
-      "数项级数"
+      "数列极限"
     ],
     "thinking": 8,
     "difficulty": 10,
@@ -11121,7 +11121,7 @@
     "hints": [],
     "answer": "\\textbf{Solution}. 设$\\lim_{n\\to\\infty}x_{n}=a$.\n\n （1）$\\{x_{n}+y_{n}\\}$必发散.用反证法：若$\\{x_{n}+y_{n}\\}$收敛，设$\\lim_{n\\to\\infty}\\left(x_{n}+y_{n}\\right)=b$，则\n \\[\n \\lim_{n\\to\\infty}y_{n}=\\lim_{n\\to\\infty}\\left[\\left(x_{n}+y_{n}\\right)-x_{n}\\right]=b-a,\n \\]\n 这与$\\{y_{n}\\}$发散矛盾，所以$\\{x_{n}+y_{n}\\}$发散.\n\n （2）$\\left\\{\\dfrac{x_{n}}{y_{n}}\\right\\}$不一定发散.例如取$x_{n}\\equiv1$，$y_{n}=n$，则$\\{x_{n}\\}$收敛，$\\{y_{n}\\}$发散，而\n \\[\n \\lim_{n\\to\\infty}\\frac{x_{n}}{y_{n}}=\\lim_{n\\to\\infty}\\frac{1}{n}=0,\n \\]\n 即$\\left\\{\\dfrac{x_{n}}{y_{n}}\\right\\}$收敛.",
     "solution": "",
-    "mainTag": "级数"
+    "mainTag": "极限与连续"
   },
   {
     "title": "微积分（B）（上）期中考试",
