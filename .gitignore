@@ -52,3 +52,6 @@ docs/
 
 # 本地临时目录
 .tmp-merge/
+
+# 交付包产物（tools/ops/pack-server.py 生成，体积大且含题库数据）
+dist/
