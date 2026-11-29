@@ -2487,7 +2487,7 @@
   },
   {
     "title": "可分离变量微分方程：指数型",
-    "statement": "解微分方程：$2xy\\,\\mathrm{d}x-\\mathrm{d}y=0$。（答案：$y=Ce^{x^2}$）",
+    "statement": "解微分方程：$2xy\\,\\mathrm{d}x-\\mathrm{d}y=0$。",
     "tags": [
       "微分方程综合",
       "一阶微分方程"
@@ -2507,7 +2507,7 @@
   },
   {
     "title": "可分离变量微分方程：指数和",
-    "statement": "解微分方程：$e^{x+y}\\,\\mathrm{d}x-\\mathrm{d}y=0$。（答案：$e^{-y}+e^x=C$）",
+    "statement": "解微分方程：$e^{x+y}\\,\\mathrm{d}x-\\mathrm{d}y=0$。",
     "tags": [
       "微分方程综合",
       "一阶微分方程"
@@ -2527,7 +2527,7 @@
   },
   {
     "title": "可分离变量微分方程：三角",
-    "statement": "解微分方程：$y\\sin x\\,\\mathrm{d}x-\\mathrm{d}y=0$。（答案：$y=Ce^{-\\cos x}$）",
+    "statement": "解微分方程：$y\\sin x\\,\\mathrm{d}x-\\mathrm{d}y=0$。",
     "tags": [
       "微分方程综合",
       "一阶微分方程"
@@ -2546,7 +2546,7 @@
   },
   {
     "title": "可分离变量微分方程：线性因子",
-    "statement": "解微分方程：$\\cos x(3+2y)\\,\\mathrm{d}x-\\mathrm{d}y=0$。（答案：$y=Ce^{2\\sin x}-\\frac{3}{2}$）",
+    "statement": "解微分方程：$\\cos x(3+2y)\\,\\mathrm{d}x-\\mathrm{d}y=0$。",
     "tags": [
       "微分方程综合",
       "一阶微分方程"
@@ -2566,7 +2566,7 @@
   },
   {
     "title": "可分离变量微分方程：有理型",
-    "statement": "解微分方程：$(1+y^2)\\,\\mathrm{d}x+xy\\,\\mathrm{d}y=0$。（答案：$x^2(1+y^2)=C$）",
+    "statement": "解微分方程：$(1+y^2)\\,\\mathrm{d}x+xy\\,\\mathrm{d}y=0$。",
     "tags": [
       "微分方程综合",
       "一阶微分方程"
@@ -2585,7 +2585,7 @@
   },
   {
     "title": "可分离变量微分方程：初值问题",
-    "statement": "解微分方程：$(y+xy)\\,\\mathrm{d}y=0$，$y(0)=1$。（答案：$(x+1)y=1$）",
+    "statement": "解微分方程：$(y+xy)\\,\\mathrm{d}y=0$，$y(0)=1$。",
     "tags": [
       "微分方程综合",
       "一阶微分方程",
@@ -2606,7 +2606,7 @@
   },
   {
     "title": "可分离变量微分方程：正切型",
-    "statement": "解微分方程：$\\sec^2 x\\tan y\\,\\mathrm{d}x+\\sec^2 y\\tan x\\,\\mathrm{d}y=0$，$y\\left(\\frac{\\pi}{4}\\right)=\\frac{\\pi}{4}$。（答案：$\\tan x\\tan y=1$）",
+    "statement": "解微分方程：$\\sec^2 x\\tan y\\,\\mathrm{d}x+\\sec^2 y\\tan x\\,\\mathrm{d}y=0$，$y\\left(\\frac{\\pi}{4}\\right)=\\frac{\\pi}{4}$。",
     "tags": [
       "微分方程综合",
       "一阶微分方程",
@@ -2627,7 +2627,7 @@
   },
   {
     "title": "可分离变量微分方程：复合指数",
-    "statement": "解微分方程：$(e^{x+y}-e^x)\\,\\mathrm{d}x+(e^{x+y}+e^y)\\,\\mathrm{d}y=0$，$y(0)=\\ln 2$。（答案：$(e^x+1)(e^y-1)=2$）",
+    "statement": "解微分方程：$(e^{x+y}-e^x)\\,\\mathrm{d}x+(e^{x+y}+e^y)\\,\\mathrm{d}y=0$，$y(0)=\\ln 2$。",
     "tags": [
       "微分方程综合",
       "一阶微分方程",
@@ -2648,7 +2648,7 @@
   },
   {
     "title": "可分离变量微分方程：反正切型",
-    "statement": "解微分方程：$(1+y^2)\\,\\mathrm{d}x-(1+x^2)\\,\\mathrm{d}y=0$，$y(0)=1$。（答案：$\\arctan y=\\arctan x+\\frac{\\pi}{4}$）",
+    "statement": "解微分方程：$(1+y^2)\\,\\mathrm{d}x-(1+x^2)\\,\\mathrm{d}y=0$，$y(0)=1$。",
     "tags": [
       "微分方程综合",
       "一阶微分方程",
@@ -2669,7 +2669,7 @@
   },
   {
     "title": "可分离变量微分方程：幂函数型",
-    "statement": "解微分方程：$x\\,\\mathrm{d}x-y\\,\\mathrm{d}y=0$，$y(2)=1$。（答案：$y=\\sqrt{x^2-3}$）",
+    "statement": "解微分方程：$x\\,\\mathrm{d}x-y\\,\\mathrm{d}y=0$，$y(2)=1$。",
     "tags": [
       "微分方程综合",
       "一阶微分方程",
@@ -2690,7 +2690,7 @@
   },
   {
     "title": "一阶线性方程：积分因子 $e^{x^2}$",
-    "statement": "解微分方程：$y'+2xy=2xe^{-x^2}$。（答案：$y=(x^2+C)e^{-x^2}$）",
+    "statement": "解微分方程：$y'+2xy=2xe^{-x^2}$。",
     "tags": [
       "微分方程综合",
       "一阶微分方程"
@@ -2710,7 +2710,7 @@
   },
   {
     "title": "一阶线性方程：积分因子 $e^{-x}$",
-    "statement": "解微分方程：$y'-y=e^x$。（答案：$y=(x+C)e^x$）",
+    "statement": "解微分方程：$y'-y=e^x$。",
     "tags": [
       "微分方程综合",
       "一阶微分方程"
@@ -2729,7 +2729,7 @@
   },
   {
     "title": "一阶线性方程：右端 $e^{x^2}$",
-    "statement": "解微分方程：$y'-2xy=e^{x^2}$。（答案：$y=(x+C)e^{x^2}$）",
+    "statement": "解微分方程：$y'-2xy=e^{x^2}$。",
     "tags": [
       "微分方程综合",
       "一阶微分方程"
@@ -2748,7 +2748,7 @@
   },
   {
     "title": "一阶线性方程：系数 $1/x$",
-    "statement": "解微分方程：$y'-\\frac{1}{x}y=x^2$（$x>0$）。（答案：$y=\\frac{x^3}{2}+Cx$）",
+    "statement": "解微分方程：$y'-\\frac{1}{x}y=x^2$（$x>0$）。",
     "tags": [
       "微分方程综合",
       "一阶微分方程"
@@ -2768,7 +2768,7 @@
   },
   {
     "title": "一阶线性方程：三角系数",
-    "statement": "解微分方程：$y'+y\\tan x=\\sin 2x$。（答案：$y=C\\cos x-2\\cos^2 x$）",
+    "statement": "解微分方程：$y'+y\\tan x=\\sin 2x$。",
     "tags": [
       "微分方程综合",
       "一阶微分方程"
@@ -2788,7 +2788,7 @@
   },
   {
     "title": "一阶线性方程：初值 $y(1)=0$",
-    "statement": "解微分方程：$y'+2y=x$，且 $y(1)=0$。（答案：$y=\\frac{1}{2}x-\\frac{1}{4}-\\frac{1}{4}e^{-2x}$）",
+    "statement": "解微分方程：$y'+2y=x$，且 $y(1)=0$。",
     "tags": [
       "微分方程综合",
       "一阶微分方程",
@@ -2809,7 +2809,7 @@
   },
   {
     "title": "一阶线性方程：初值 $y(0)=1$",
-    "statement": "解微分方程：$y'+y=xe^{-x}$，且 $y(0)=1$。（答案：$y=\\left(1+\\frac{x^2}{2}\\right)e^{-x}$）",
+    "statement": "解微分方程：$y'+y=xe^{-x}$，且 $y(0)=1$。",
     "tags": [
       "微分方程综合",
       "一阶微分方程",
@@ -2830,7 +2830,7 @@
   },
   {
     "title": "一阶线性方程：初值含 $1/x$",
-    "statement": "解微分方程：$y'-\\frac{1}{x}y=2x$，且 $y(1)=1$。（答案：$y=2x^2-x$）",
+    "statement": "解微分方程：$y'-\\frac{1}{x}y=2x$，且 $y(1)=1$。",
     "tags": [
       "微分方程综合",
       "一阶微分方程",
@@ -2850,7 +2850,7 @@
   },
   {
     "title": "一阶线性方程：右端 $2xe^x$",
-    "statement": "解微分方程：$y'-y=2xe^x$，且 $y(0)=1$。（答案：$y=(x^2+1)e^x$）",
+    "statement": "解微分方程：$y'-y=2xe^x$，且 $y(0)=1$。",
     "tags": [
       "微分方程综合",
       "一阶微分方程",
@@ -2870,7 +2870,7 @@
   },
   {
     "title": "一阶线性方程：有理右端",
-    "statement": "解微分方程：$y'+\\frac{1}{x}y=\\frac{1}{x(x^2+1)}$，且 $y(1)=0$。（答案：$y=\\frac{\\arctan x-\\frac{\\pi}{4}}{x}$）",
+    "statement": "解微分方程：$y'+\\frac{1}{x}y=\\frac{1}{x(x^2+1)}$，且 $y(1)=0$。",
     "tags": [
       "微分方程综合",
       "一阶微分方程",
@@ -3608,7 +3608,7 @@
   },
   {
     "title": "分块对角矩阵的伴随行列式",
-    "statement": "设 $M=\\begin{pmatrix}A&0\\\\0&B\\end{pmatrix}$，其中 $A,B$ 均为 $2$ 阶方阵，且 $|A|=2,|B|=3$，求 $|M^*|$。（答案：$|M^*|=216$）",
+    "statement": "设 $M=\\begin{pmatrix}A&0\\\\0&B\\end{pmatrix}$，其中 $A,B$ 均为 $2$ 阶方阵，且 $|A|=2,|B|=3$，求 $|M^*|$。",
     "tags": [
       "矩阵运算",
       "行列式",

@@ -77,8 +77,12 @@ const cb = spr.get('hust-calculus-b-2026');
 ok('微积分包存在', !!cb);
 if (cb) {
   ok('考点数 ≥ 30', cb.points.length >= 30, 'points=' + cb.points.length);
-  ok('引用真题 ≥ 100', cb.counts.questions >= 100, 'questions=' + cb.counts.questions);
-  ok('真题占比 ≥ 90%', cb.counts.past / Math.max(1, cb.counts.questions) >= 0.9,
+  ok('引用题 ≥ 100', cb.counts.questions >= 100, 'questions=' + cb.counts.questions);
+  /* 2026-11-29 之前这条断言是「真题占比 ≥ 90%」，把包锁死在「只许真题」上，
+     结果重积分 / 曲线积分 / 微分方程 / 幂级数 这些华科卷里根本没有的章节只能靠
+     「同主标签兜底」硬塞，塞进来的就是隔壁章节的题。现在改为「真题优先 + 同考点补充」，
+     断言换成更本质的性质：章节与题目必须对得上。 */
+  ok('真题占比 ≥ 30%', cb.counts.past / Math.max(1, cb.counts.questions) >= 0.3,
     'past=' + cb.counts.past + '/' + cb.counts.questions);
   const emptyPoint = cb.points.filter((p) => !p.questionIds.length);
   console.log('    零题考点 ' + emptyPoint.length + '：' + (emptyPoint.map((p) => p.title).join('、') || '无'));
@@ -86,7 +90,61 @@ if (cb) {
   const noRef = cb.questions.filter((q) => q.fromBank && !q.bankCode);
   ok('引用题都解析到题库编号', noRef.length === 0);
   const sim = spr.similar(cb, { pointId: 'p5-2', limit: 3 });
-  ok('变限积分考点能捞到题', sim.items.length >= 1 && sim.items.some((q) => q.isPast));
+  /* 以前要求「捞到的必须是真题」—— 变限积分这一节华科卷只有几道，补齐后可能全是
+     题库精选题，这条断言就会误红。这里只要求「能捞到题」。 */
+  ok('变限积分考点能捞到题', sim.items.length >= 1);
+
+  /* ---- 章节 ↔ 题目一致性（本组断言就是为了让「章节题不对应」这类事故无法再静默通过） ---- */
+  const rawPack = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'subjects', 'hust-calculus-b-2026.json'), 'utf8'));
+  const pointMeta = new Map((rawPack.points || []).map((p) => [p.id, p]));
+  const codeTo = new Map((db.problems || []).map((p) => [p.code, p]));
+
+  const wrongMain = cb.questions.filter((q) => {
+    const p = codeTo.get(q.bankCode);
+    if (!p) return true;
+    return q.points.some((pid) => {
+      const m = pointMeta.get(pid);
+      return m && m.main && String(p.mainTag || '') !== m.main;
+    });
+  });
+  ok('每道题的主标签与所在考点一致', wrongMain.length === 0,
+    wrongMain.slice(0, 3).map((q) => q.bankCode + '@' + q.points.join(',')).join(' '));
+
+  const noTagHit = cb.questions.filter((q) => {
+    const p = codeTo.get(q.bankCode);
+    if (!p || !q.points.length) return false;
+    const tags = Array.isArray(p.tags) ? p.tags : [];
+    return !q.points.some((pid) => {
+      const m = pointMeta.get(pid);
+      return m && (m.tags || []).some((t) => tags.includes(t));
+    });
+  });
+  ok('每道题与所在考点至少共享一个子标签', noTagHit.length === 0,
+    noTagHit.slice(0, 3).map((q) => q.bankCode).join(' '));
+
+  const thinChapters = cb.chapters.filter((c) => cb.questions.filter((q) => q.chapter === c.id).length < 3);
+  ok('每章至少 3 道题', thinChapters.length === 0, thinChapters.map((c) => c.title).join(' / '));
+
+  const leaky = cb.questions.filter((q) => /答案\s*[：:]/.test(String(q.stem || '')));
+  ok('题干里没有内嵌答案', leaky.length === 0, leaky.slice(0, 3).map((q) => q.bankCode).join(' '));
+
+  /* ---- 防漂移：把 ref 全部改成不存在的编号，只靠 sig 也必须能认回同一批题 ----
+     题库每次从 batch 重建，code 都会整体重排（2026-11-27 排期事故、2026-11-29 本包事故同因）。
+     这条断言把「只认 ref」的实现直接判红。 */
+  const tmpDir = path.join(ROOT, 'data', '.sprint-drift-test');
+  fs.rmSync(tmpDir, { recursive: true, force: true });
+  fs.mkdirSync(tmpDir, { recursive: true });
+  const drifted = JSON.parse(JSON.stringify(rawPack));
+  drifted.questions = drifted.questions.map((q) => Object.assign({}, q, { ref: 'ZZ0000' }));
+  fs.writeFileSync(path.join(tmpDir, 'hust-calculus-b-2026.json'), JSON.stringify(drifted), 'utf8');
+  const spr2 = createSprint({ dir: tmpDir, getDb: () => db, log: () => {} });
+  spr2.load();
+  const cb2 = spr2.get('hust-calculus-b-2026');
+  const before = cb.questions.map((q) => q.bankCode).sort().join(',');
+  const after = cb2 ? cb2.questions.map((q) => q.bankCode).sort().join(',') : '';
+  ok('题号全部失效时仍能按题干指纹认回同一批题', !!cb2 && before === after,
+    'before=' + cb.questions.length + ' after=' + (cb2 ? cb2.questions.length : 0));
+  fs.rmSync(tmpDir, { recursive: true, force: true });
 }
 
 /* ---------------------------------------------------------------- C 语言 / 综合英语 */

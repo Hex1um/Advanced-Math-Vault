@@ -191,7 +191,7 @@
   },
   {
     "title": "指数函数乘正弦的循环积分",
-    "statement": "求不定积分 $\\int e^{2x}\\sin 3x\\,\\mathrm{d}x$。（答案：$\\frac{e^{2x}}{13}(2\\sin 3x-3\\cos 3x)+C$）",
+    "statement": "求不定积分 $\\int e^{2x}\\sin 3x\\,\\mathrm{d}x$。",
     "tags": [
       "不定积分",
       "换元与分部",
@@ -212,7 +212,7 @@
   },
   {
     "title": "指数函数乘余弦的循环积分",
-    "statement": "求不定积分 $\\int e^{-x}\\cos 2x\\,\\mathrm{d}x$。（答案：$\\frac{e^{-x}}{5}(2\\sin 2x-\\cos 2x)+C$）",
+    "statement": "求不定积分 $\\int e^{-x}\\cos 2x\\,\\mathrm{d}x$。",
     "tags": [
       "不定积分",
       "换元与分部"
@@ -232,7 +232,7 @@
   },
   {
     "title": "指数函数乘余弦的循环积分（正系数）",
-    "statement": "求不定积分 $\\int e^{3x}\\cos 4x\\,\\mathrm{d}x$。（答案：$\\frac{e^{3x}}{25}(3\\cos 4x+4\\sin 4x)+C$）",
+    "statement": "求不定积分 $\\int e^{3x}\\cos 4x\\,\\mathrm{d}x$。",
     "tags": [
       "不定积分",
       "换元与分部"
@@ -252,7 +252,7 @@
   },
   {
     "title": "指数函数乘正弦的循环积分（小系数）",
-    "statement": "求不定积分 $\\int e^{x}\\sin 2x\\,\\mathrm{d}x$。（答案：$\\frac{e^{x}}{5}(\\sin 2x-2\\cos 2x)+C$）",
+    "statement": "求不定积分 $\\int e^{x}\\sin 2x\\,\\mathrm{d}x$。",
     "tags": [
       "不定积分",
       "换元与分部"
@@ -272,7 +272,7 @@
   },
   {
     "title": "负指数乘正弦的循环积分",
-    "statement": "求不定积分 $\\int e^{-2x}\\sin 5x\\,\\mathrm{d}x$。（答案：$-\\frac{e^{-2x}}{29}(2\\sin 5x+5\\cos 5x)+C$）",
+    "statement": "求不定积分 $\\int e^{-2x}\\sin 5x\\,\\mathrm{d}x$。",
     "tags": [
       "不定积分",
       "换元与分部"
@@ -292,7 +292,7 @@
   },
   {
     "title": "正弦与对数复合的循环积分",
-    "statement": "求不定积分 $\\int \\sin(\\ln x)\\,\\mathrm{d}x$。（答案：$\\frac{x}{2}[\\sin(\\ln x)-\\cos(\\ln x)]+C$）",
+    "statement": "求不定积分 $\\int \\sin(\\ln x)\\,\\mathrm{d}x$。",
     "tags": [
       "不定积分",
       "换元与分部"
@@ -311,7 +311,7 @@
   },
   {
     "title": "余弦与对数复合的循环积分",
-    "statement": "求不定积分 $\\int \\cos(\\ln x)\\,\\mathrm{d}x$。（答案：$\\frac{x}{2}[\\sin(\\ln x)+\\cos(\\ln x)]+C$）",
+    "statement": "求不定积分 $\\int \\cos(\\ln x)\\,\\mathrm{d}x$。",
     "tags": [
       "不定积分",
       "换元与分部"
@@ -330,7 +330,7 @@
   },
   {
     "title": "正弦与倍角对数复合的积分",
-    "statement": "求不定积分 $\\int \\sin(2\\ln x)\\,\\mathrm{d}x$。（答案：$\\frac{x}{5}[\\sin(2\\ln x)-2\\cos(2\\ln x)]+C$）",
+    "statement": "求不定积分 $\\int \\sin(2\\ln x)\\,\\mathrm{d}x$。",
     "tags": [
       "不定积分",
       "换元与分部",
@@ -350,7 +350,7 @@
   },
   {
     "title": "余弦与三倍对数复合的积分",
-    "statement": "求不定积分 $\\int \\cos(3\\ln x)\\,\\mathrm{d}x$。（答案：$\\frac{x}{10}[\\cos(3\\ln x)+3\\sin(3\\ln x)]+C$）",
+    "statement": "求不定积分 $\\int \\cos(3\\ln x)\\,\\mathrm{d}x$。",
     "tags": [
       "不定积分",
       "换元与分部"
@@ -370,7 +370,7 @@
   },
   {
     "title": "正弦与三倍对数复合的积分",
-    "statement": "求不定积分 $\\int \\sin(3\\ln x)\\,\\mathrm{d}x$。（答案：$\\frac{x}{10}[\\sin(3\\ln x)-3\\cos(3\\ln x)]+C$）",
+    "statement": "求不定积分 $\\int \\sin(3\\ln x)\\,\\mathrm{d}x$。",
     "tags": [
       "不定积分",
       "换元与分部"
@@ -389,7 +389,7 @@
   },
   {
     "title": "正弦四次幂的降幂积分",
-    "statement": "求不定积分 $\\int \\sin^{4}x\\,\\mathrm{d}x$。（答案：$-\\frac{1}{4}\\sin^{3}x\\cos x+\\frac{3}{8}x-\\frac{3}{8}\\sin x\\cos x+C$）",
+    "statement": "求不定积分 $\\int \\sin^{4}x\\,\\mathrm{d}x$。",
     "tags": [
       "不定积分",
       "有理函数与三角积分",
@@ -409,7 +409,7 @@
   },
   {
     "title": "余切五次幂的降幂积分",
-    "statement": "求不定积分 $\\int \\cot^{5}x\\,\\mathrm{d}x$。（答案：$-\\frac{1}{4}\\cot^{4}x+\\frac{1}{2}\\cot^{2}x+\\ln|\\sin x|+C$）",
+    "statement": "求不定积分 $\\int \\cot^{5}x\\,\\mathrm{d}x$。",
     "tags": [
       "不定积分",
       "有理函数与三角积分",
@@ -429,7 +429,7 @@
   },
   {
     "title": "正割三次幂的经典积分",
-    "statement": "求不定积分 $\\int \\sec^{3}x\\,\\mathrm{d}x$。（答案：$\\frac{1}{2}\\sec x\\tan x+\\frac{1}{2}\\ln|\\sec x+\\tan x|+C$）",
+    "statement": "求不定积分 $\\int \\sec^{3}x\\,\\mathrm{d}x$。",
     "tags": [
       "不定积分",
       "换元与分部",
@@ -450,7 +450,7 @@
   },
   {
     "title": "正切三次幂的积分",
-    "statement": "求不定积分 $\\int \\tan^{3}x\\,\\mathrm{d}x$。（答案：$\\frac{1}{2}\\tan^{2}x+\\ln|\\cos x|+C$）",
+    "statement": "求不定积分 $\\int \\tan^{3}x\\,\\mathrm{d}x$。",
     "tags": [
       "不定积分",
       "有理函数与三角积分"
@@ -469,7 +469,7 @@
   },
   {
     "title": "余割三次幂的经典积分",
-    "statement": "求不定积分 $\\int \\csc^{3}x\\,\\mathrm{d}x$。（答案：$-\\frac{1}{2}\\csc x\\cot x+\\frac{1}{2}\\ln|\\csc x-\\cot x|+C$）",
+    "statement": "求不定积分 $\\int \\csc^{3}x\\,\\mathrm{d}x$。",
     "tags": [
       "不定积分",
       "换元与分部",
@@ -489,7 +489,7 @@
   },
   {
     "title": "正切幂的递推公式推导",
-    "statement": "设 $I_n=\\int \\tan^{n}x\\,\\mathrm{d}x\\ (n\\geq 2)$，推导递推公式，并给出 $I_0$、$I_1$。（答案：$I_n=\\frac{\\tan^{n-1}x}{n-1}-I_{n-2}$，$I_0=x+C$，$I_1=\\ln|\\sec x|+C$）",
+    "statement": "设 $I_n=\\int \\tan^{n}x\\,\\mathrm{d}x\\ (n\\geq 2)$，推导递推公式，并给出 $I_0$、$I_1$。",
     "tags": [
       "不定积分",
       "换元与分部",
@@ -509,7 +509,7 @@
   },
   {
     "title": "正割幂的递推公式推导",
-    "statement": "设 $I_n=\\int \\sec^{n}x\\,\\mathrm{d}x\\ (n\\geq 2)$，推导递推公式，并给出 $I_1$、$I_2$。（答案：$I_n=\\frac{\\sec^{n-2}x\\tan x}{n-1}+\\frac{n-2}{n-1}I_{n-2}$，$I_1=\\ln|\\sec x+\\tan x|+C$，$I_2=\\tan x+C$）",
+    "statement": "设 $I_n=\\int \\sec^{n}x\\,\\mathrm{d}x\\ (n\\geq 2)$，推导递推公式，并给出 $I_1$、$I_2$。",
     "tags": [
       "不定积分",
       "换元与分部"
@@ -528,7 +528,7 @@
   },
   {
     "title": "正弦幂的递推公式推导",
-    "statement": "设 $I_n=\\int \\sin^{n}x\\,\\mathrm{d}x\\ (n\\geq 2)$，推导递推公式，并给出 $I_0$、$I_1$。（答案：$I_n=-\\frac{1}{n}\\sin^{n-1}x\\cos x+\\frac{n-1}{n}I_{n-2}$，$I_0=x+C$，$I_1=-\\cos x+C$）",
+    "statement": "设 $I_n=\\int \\sin^{n}x\\,\\mathrm{d}x\\ (n\\geq 2)$，推导递推公式，并给出 $I_0$、$I_1$。",
     "tags": [
       "不定积分",
       "换元与分部"
@@ -547,7 +547,7 @@
   },
   {
     "title": "余弦幂的递推公式推导",
-    "statement": "设 $I_n=\\int \\cos^{n}x\\,\\mathrm{d}x\\ (n\\geq 2)$，推导递推公式，并给出 $I_0$、$I_1$。（答案：$I_n=\\frac{1}{n}\\cos^{n-1}x\\sin x+\\frac{n-1}{n}I_{n-2}$，$I_0=x+C$，$I_1=\\sin x+C$）",
+    "statement": "设 $I_n=\\int \\cos^{n}x\\,\\mathrm{d}x\\ (n\\geq 2)$，推导递推公式，并给出 $I_0$、$I_1$。",
     "tags": [
       "不定积分",
       "换元与分部"
@@ -566,7 +566,7 @@
   },
   {
     "title": "余切幂的递推公式推导",
-    "statement": "设 $I_n=\\int \\cot^{n}x\\,\\mathrm{d}x\\ (n\\geq 2)$，推导递推公式，并给出 $I_0$、$I_1$。（答案：$I_n=-\\frac{\\cot^{n-1}x}{n-1}-I_{n-2}$，$I_0=x+C$，$I_1=\\ln|\\sin x|+C$）",
+    "statement": "设 $I_n=\\int \\cot^{n}x\\,\\mathrm{d}x\\ (n\\geq 2)$，推导递推公式，并给出 $I_0$、$I_1$。",
     "tags": [
       "不定积分",
       "换元与分部",
@@ -586,7 +586,7 @@
   },
   {
     "title": "有理函数斜渐近线与垂直渐近线",
-    "statement": "曲线 $y=\\frac{x^{2}+2x+3}{x-1}$ 的所有渐近线为（答案：$x=1,\\ y=x+3$）。",
+    "statement": "曲线 $y=\\frac{x^{2}+2x+3}{x-1}$ 的所有渐近线为。",
     "tags": [
       "求导法则"
     ],
@@ -604,7 +604,7 @@
   },
   {
     "title": "含对数函数的渐近线",
-    "statement": "曲线 $y=x\\ln\\left(e+\\frac{1}{x}\\right)$ 的所有渐近线为（答案：$x=-\\frac{1}{e},\\ y=x+\\frac{1}{e}$）。",
+    "statement": "曲线 $y=x\\ln\\left(e+\\frac{1}{x}\\right)$ 的所有渐近线为。",
     "tags": [
       "函数极限"
     ],
@@ -622,7 +622,7 @@
   },
   {
     "title": "反正切乘直线的渐近线",
-    "statement": "曲线 $y=x\\arctan x$ 的所有渐近线为（答案：$y=\\frac{\\pi}{2}x-1,\\ y=-\\frac{\\pi}{2}x-1$）。",
+    "statement": "曲线 $y=x\\arctan x$ 的所有渐近线为。",
     "tags": [
       "函数极限"
     ],
@@ -640,7 +640,7 @@
   },
   {
     "title": "指数型函数的渐近线",
-    "statement": "曲线 $y=(2x+1)e^{1/x}$ 的所有渐近线为（答案：$x=0,\\ y=2x+3$）。",
+    "statement": "曲线 $y=(2x+1)e^{1/x}$ 的所有渐近线为。",
     "tags": [
       "函数极限"
     ],
@@ -658,7 +658,7 @@
   },
   {
     "title": "根式函数的渐近线",
-    "statement": "曲线 $y=\\sqrt{x^{2}+x+1}$ 的所有渐近线为（答案：$y=x+\\frac{1}{2},\\ y=-x-\\frac{1}{2}$）。",
+    "statement": "曲线 $y=\\sqrt{x^{2}+x+1}$ 的所有渐近线为。",
     "tags": [
       "函数极限"
     ],
@@ -676,7 +676,7 @@
   },
   {
     "title": "隐函数双曲线的渐近线",
-    "statement": "曲线 $y^{2}-x^{2}=1$ 的所有渐近线为（答案：$y=x,\\ y=-x$）。",
+    "statement": "曲线 $y^{2}-x^{2}=1$ 的所有渐近线为。",
     "tags": [
       "隐函数与参数方程求导"
     ],
@@ -694,7 +694,7 @@
   },
   {
     "title": "叶形线的斜渐近线",
-    "statement": "曲线 $x^{3}+y^{3}-3xy=0$ 的所有渐近线为（答案：$x+y+1=0$）。",
+    "statement": "曲线 $x^{3}+y^{3}-3xy=0$ 的所有渐近线为。",
     "tags": [
       "隐函数与参数方程求导"
     ],
@@ -712,7 +712,7 @@
   },
   {
     "title": "隐函数三次曲线的渐近线",
-    "statement": "曲线 $y^{3}-x^{3}=x$ 的所有渐近线为（答案：$y=x$）。",
+    "statement": "曲线 $y^{3}-x^{3}=x$ 的所有渐近线为。",
     "tags": [
       "隐函数与参数方程求导"
     ],
@@ -730,7 +730,7 @@
   },
   {
     "title": "隐函数带坐标轴渐近线",
-    "statement": "曲线 $x^{2}y-xy^{2}=1$ 的所有渐近线为（答案：$x=0,\\ y=0,\\ y=x$）。",
+    "statement": "曲线 $x^{2}y-xy^{2}=1$ 的所有渐近线为。",
     "tags": [
       "隐函数与参数方程求导"
     ],
@@ -748,7 +748,7 @@
   },
   {
     "title": "隐函数多条渐近线",
-    "statement": "曲线 $x^{2}y^{2}=x^{2}+y^{2}$ 的所有渐近线为（答案：$x=1,\\ x=-1,\\ y=1,\\ y=-1$）。",
+    "statement": "曲线 $x^{2}y^{2}=x^{2}+y^{2}$ 的所有渐近线为。",
     "tags": [
       "隐函数与参数方程求导"
     ],
@@ -766,7 +766,7 @@
   },
   {
     "title": "极坐标曲线的水平渐近线",
-    "statement": "曲线 $r=\\frac{1}{\\theta}\\ (\\theta>0)$ 的渐近线为（答案：$y=1$）。",
+    "statement": "曲线 $r=\\frac{1}{\\theta}\\ (\\theta>0)$ 的渐近线为。",
     "tags": [
       "二重积分"
     ],
@@ -784,7 +784,7 @@
   },
   {
     "title": "极坐标曲线的垂直渐近线",
-    "statement": "曲线 $r=\\frac{1}{\\theta-\\frac{\\pi}{2}}\\ \\left(\\theta>\\frac{\\pi}{2}\\right)$ 的渐近线为（答案：$x=-1$）。",
+    "statement": "曲线 $r=\\frac{1}{\\theta-\\frac{\\pi}{2}}\\ \\left(\\theta>\\frac{\\pi}{2}\\right)$ 的渐近线为。",
     "tags": [
       "二重积分"
     ],
@@ -802,7 +802,7 @@
   },
   {
     "title": "极坐标曲线的斜渐近线",
-    "statement": "曲线 $r=\\frac{1}{\\theta-\\frac{\\pi}{4}}\\ \\left(\\theta>\\frac{\\pi}{4}\\right)$ 的渐近线为（答案：$y=x+\\sqrt{2}$）。",
+    "statement": "曲线 $r=\\frac{1}{\\theta-\\frac{\\pi}{4}}\\ \\left(\\theta>\\frac{\\pi}{4}\\right)$ 的渐近线为。",
     "tags": [
       "二重积分"
     ],
@@ -820,7 +820,7 @@
   },
   {
     "title": "极坐标曲线的斜渐近线（系数2）",
-    "statement": "曲线 $r=\\frac{2}{\\theta-\\frac{\\pi}{3}}\\ \\left(\\theta>\\frac{\\pi}{3}\\right)$ 的渐近线为（答案：$y=\\sqrt{3}x+4$）。",
+    "statement": "曲线 $r=\\frac{2}{\\theta-\\frac{\\pi}{3}}\\ \\left(\\theta>\\frac{\\pi}{3}\\right)$ 的渐近线为。",
     "tags": [
       "二重积分"
     ],
@@ -838,7 +838,7 @@
   },
   {
     "title": "极坐标曲线的水平渐近线（负方向）",
-    "statement": "曲线 $r=\\frac{1}{\\theta-\\pi}\\ (\\theta>\\pi)$ 的渐近线为（答案：$y=-1$）。",
+    "statement": "曲线 $r=\\frac{1}{\\theta-\\pi}\\ (\\theta>\\pi)$ 的渐近线为。",
     "tags": [
       "二重积分"
     ],
@@ -856,7 +856,7 @@
   },
   {
     "title": "参数曲线的两条渐近线",
-    "statement": "曲线 $x=t+\\frac{1}{t},\\ y=t-\\frac{1}{t}\\ (t>0)$ 的所有渐近线为（答案：$y=x,\\ y=-x$）。",
+    "statement": "曲线 $x=t+\\frac{1}{t},\\ y=t-\\frac{1}{t}\\ (t>0)$ 的所有渐近线为。",
     "tags": [
       "隐函数与参数方程求导"
     ],
@@ -874,7 +874,7 @@
   },
   {
     "title": "有理参数曲线的渐近线",
-    "statement": "曲线 $x=\\frac{t}{t-1},\\ y=\\frac{t^{2}}{t-1}$ 的所有渐近线为（答案：$x=1,\\ y=x+1$）。",
+    "statement": "曲线 $x=\\frac{t}{t-1},\\ y=\\frac{t^{2}}{t-1}$ 的所有渐近线为。",
     "tags": [
       "隐函数与参数方程求导"
     ],
@@ -892,7 +892,7 @@
   },
   {
     "title": "有理参数曲线的两条斜渐近线",
-    "statement": "曲线 $x=\\frac{t}{t^{2}-1},\\ y=\\frac{t^{2}}{t^{2}-1}$ 的所有渐近线为（答案：$y=x+\\frac{1}{2},\\ y=-x+\\frac{1}{2}$）。",
+    "statement": "曲线 $x=\\frac{t}{t^{2}-1},\\ y=\\frac{t^{2}}{t^{2}-1}$ 的所有渐近线为。",
     "tags": [
       "隐函数与参数方程求导"
     ],
@@ -910,7 +910,7 @@
   },
   {
     "title": "反比例参数曲线的渐近线",
-    "statement": "曲线 $x=\\frac{1}{t},\\ y=t+\\frac{1}{t}\\ (t>0)$ 的所有渐近线为（答案：$x=0,\\ y=x$）。",
+    "statement": "曲线 $x=\\frac{1}{t},\\ y=t+\\frac{1}{t}\\ (t>0)$ 的所有渐近线为。",
     "tags": [
       "隐函数与参数方程求导"
     ],
@@ -928,7 +928,7 @@
   },
   {
     "title": "对勾参数曲线的渐近线",
-    "statement": "曲线 $x=t+\\frac{1}{t},\\ y=\\frac{1}{t}\\ (t>0)$ 的所有渐近线为（答案：$y=0,\\ y=x$）。",
+    "statement": "曲线 $x=t+\\frac{1}{t},\\ y=\\frac{1}{t}\\ (t>0)$ 的所有渐近线为。",
     "tags": [
       "隐函数与参数方程求导"
     ],
@@ -946,7 +946,7 @@
   },
   {
     "title": "分块矩阵同解方程组选择（一）",
-    "statement": "设 $A,B$ 为 $n$ 阶矩阵，$E$ 为 $n$ 阶单位矩阵，若方程组 $Ax=0$ 与 $Bx=0$ 同解，则（　）（答案：A）\\nA. $\\begin{pmatrix}A&O\\\\O&B\\end{pmatrix}x=0$ 与 $\\begin{pmatrix}B&O\\\\O&A\\end{pmatrix}x=0$ 同解\\nB. $\\begin{pmatrix}A^{T}&O\\\\O&B\\end{pmatrix}x=0$ 与 $\\begin{pmatrix}B^{T}&O\\\\O&A\\end{pmatrix}x=0$ 同解\\nC. $\\begin{pmatrix}A^{*}&O\\\\O&B\\end{pmatrix}x=0$ 与 $\\begin{pmatrix}B^{*}&O\\\\O&A\\end{pmatrix}x=0$ 同解\\nD. $\\begin{pmatrix}A&O\\\\O&AB\\end{pmatrix}x=0$ 与 $\\begin{pmatrix}B&O\\\\O&BA\\end{pmatrix}x=0$ 同解",
+    "statement": "设 $A,B$ 为 $n$ 阶矩阵，$E$ 为 $n$ 阶单位矩阵，若方程组 $Ax=0$ 与 $Bx=0$ 同解，则\\nA. $\\begin{pmatrix}A&O\\\\O&B\\end{pmatrix}x=0$ 与 $\\begin{pmatrix}B&O\\\\O&A\\end{pmatrix}x=0$ 同解\\nB. $\\begin{pmatrix}A^{T}&O\\\\O&B\\end{pmatrix}x=0$ 与 $\\begin{pmatrix}B^{T}&O\\\\O&A\\end{pmatrix}x=0$ 同解\\nC. $\\begin{pmatrix}A^{*}&O\\\\O&B\\end{pmatrix}x=0$ 与 $\\begin{pmatrix}B^{*}&O\\\\O&A\\end{pmatrix}x=0$ 同解\\nD. $\\begin{pmatrix}A&O\\\\O&AB\\end{pmatrix}x=0$ 与 $\\begin{pmatrix}B&O\\\\O&BA\\end{pmatrix}x=0$ 同解",
     "tags": [
       "线性代数综合",
       "矩阵运算"
@@ -966,7 +966,7 @@
   },
   {
     "title": "分块矩阵同解方程组选择（二）",
-    "statement": "设 $A,B$ 为 $n$ 阶矩阵，$E$ 为 $n$ 阶单位矩阵，若方程组 $Ax=0$ 与 $Bx=0$ 同解，则（　）（答案：B）\\nA. $\\begin{pmatrix}A^{T}&O\\\\A&B\\end{pmatrix}x=0$ 与 $\\begin{pmatrix}B^{T}&O\\\\B&A\\end{pmatrix}x=0$ 同解\\nB. $\\begin{pmatrix}A&O\\\\A&B\\end{pmatrix}x=0$ 与 $\\begin{pmatrix}B&O\\\\B&A\\end{pmatrix}x=0$ 同解\\nC. $\\begin{pmatrix}A&O\\\\A&AB\\end{pmatrix}x=0$ 与 $\\begin{pmatrix}B&O\\\\B&BA\\end{pmatrix}x=0$ 同解\\nD. $\\begin{pmatrix}A&O\\\\A&A+B\\end{pmatrix}x=0$ 与 $\\begin{pmatrix}B&O\\\\B&A-B\\end{pmatrix}x=0$ 同解",
+    "statement": "设 $A,B$ 为 $n$ 阶矩阵，$E$ 为 $n$ 阶单位矩阵，若方程组 $Ax=0$ 与 $Bx=0$ 同解，则\\nA. $\\begin{pmatrix}A^{T}&O\\\\A&B\\end{pmatrix}x=0$ 与 $\\begin{pmatrix}B^{T}&O\\\\B&A\\end{pmatrix}x=0$ 同解\\nB. $\\begin{pmatrix}A&O\\\\A&B\\end{pmatrix}x=0$ 与 $\\begin{pmatrix}B&O\\\\B&A\\end{pmatrix}x=0$ 同解\\nC. $\\begin{pmatrix}A&O\\\\A&AB\\end{pmatrix}x=0$ 与 $\\begin{pmatrix}B&O\\\\B&BA\\end{pmatrix}x=0$ 同解\\nD. $\\begin{pmatrix}A&O\\\\A&A+B\\end{pmatrix}x=0$ 与 $\\begin{pmatrix}B&O\\\\B&A-B\\end{pmatrix}x=0$ 同解",
     "tags": [
       "线性代数综合",
       "矩阵运算"
@@ -986,7 +986,7 @@
   },
   {
     "title": "分块矩阵同解方程组选择（三）",
-    "statement": "设 $A,B$ 为 $n$ 阶矩阵，$E$ 为 $n$ 阶单位矩阵，若方程组 $Ax=0$ 与 $Bx=0$ 同解，则（　）（答案：C）\\nA. $\\begin{pmatrix}A^{T}&B\\\\O&B\\end{pmatrix}x=0$ 与 $\\begin{pmatrix}B^{T}&A\\\\O&A\\end{pmatrix}x=0$ 同解\\nB. $\\begin{pmatrix}A^{*}&B\\\\O&B\\end{pmatrix}x=0$ 与 $\\begin{pmatrix}B^{*}&A\\\\O&A\\end{pmatrix}x=0$ 同解\\nC. $\\begin{pmatrix}A&B\\\\O&B\\end{pmatrix}x=0$ 与 $\\begin{pmatrix}B&A\\\\O&A\\end{pmatrix}x=0$ 同解\\nD. $\\begin{pmatrix}A&B\\\\O&B^{T}\\end{pmatrix}x=0$ 与 $\\begin{pmatrix}B&A\\\\O&A^{T}\\end{pmatrix}x=0$ 同解",
+    "statement": "设 $A,B$ 为 $n$ 阶矩阵，$E$ 为 $n$ 阶单位矩阵，若方程组 $Ax=0$ 与 $Bx=0$ 同解，则\\nA. $\\begin{pmatrix}A^{T}&B\\\\O&B\\end{pmatrix}x=0$ 与 $\\begin{pmatrix}B^{T}&A\\\\O&A\\end{pmatrix}x=0$ 同解\\nB. $\\begin{pmatrix}A^{*}&B\\\\O&B\\end{pmatrix}x=0$ 与 $\\begin{pmatrix}B^{*}&A\\\\O&A\\end{pmatrix}x=0$ 同解\\nC. $\\begin{pmatrix}A&B\\\\O&B\\end{pmatrix}x=0$ 与 $\\begin{pmatrix}B&A\\\\O&A\\end{pmatrix}x=0$ 同解\\nD. $\\begin{pmatrix}A&B\\\\O&B^{T}\\end{pmatrix}x=0$ 与 $\\begin{pmatrix}B&A\\\\O&A^{T}\\end{pmatrix}x=0$ 同解",
     "tags": [
       "线性代数综合",
       "矩阵运算"
@@ -1006,7 +1006,7 @@
   },
   {
     "title": "对称换元求正弦加权积分",
-    "statement": "设 $f(x)$ 在 $[0,\\pi]$ 上连续，且 $f(x)+f(\\pi-x)=A$，求 $\\int_{0}^{\\pi}f(x)\\sin x\\,\\mathrm{d}x$。（答案：$A$）",
+    "statement": "设 $f(x)$ 在 $[0,\\pi]$ 上连续，且 $f(x)+f(\\pi-x)=A$，求 $\\int_{0}^{\\pi}f(x)\\sin x\\,\\mathrm{d}x$。",
     "tags": [
       "定积分",
       "换元与分部",
@@ -1026,7 +1026,7 @@
   },
   {
     "title": "对称换元求余弦平方加权积分",
-    "statement": "设 $f(x)$ 在 $[0,\\pi]$ 上连续，且 $f(x)+f(\\pi-x)=A$，求 $\\int_{0}^{\\pi}f(x)\\cos^{2}x\\,\\mathrm{d}x$。（答案：$\\frac{A\\pi}{4}$）",
+    "statement": "设 $f(x)$ 在 $[0,\\pi]$ 上连续，且 $f(x)+f(\\pi-x)=A$，求 $\\int_{0}^{\\pi}f(x)\\cos^{2}x\\,\\mathrm{d}x$。",
     "tags": [
       "定积分",
       "换元与分部",
@@ -1046,7 +1046,7 @@
   },
   {
     "title": "对称换元求二次多项式加权积分",
-    "statement": "设 $f(x)$ 在 $[0,1]$ 上连续，且 $f(x)+f(1-x)=2$，求 $\\int_{0}^{1}x(1-x)f(x)\\,\\mathrm{d}x$。（答案：$\\frac{1}{6}$）",
+    "statement": "设 $f(x)$ 在 $[0,1]$ 上连续，且 $f(x)+f(1-x)=2$，求 $\\int_{0}^{1}x(1-x)f(x)\\,\\mathrm{d}x$。",
     "tags": [
       "定积分",
       "换元与分部",
@@ -1066,7 +1066,7 @@
   },
   {
     "title": "对称区间上的函数积分",
-    "statement": "设 $f(x)$ 在 $[0,2]$ 上连续，且 $f(x)+f(2-x)=4$，求 $\\int_{0}^{2}f(x)\\,\\mathrm{d}x$。（答案：$4$）",
+    "statement": "设 $f(x)$ 在 $[0,2]$ 上连续，且 $f(x)+f(2-x)=4$，求 $\\int_{0}^{2}f(x)\\,\\mathrm{d}x$。",
     "tags": [
       "定积分",
       "换元与分部"
@@ -1085,7 +1085,7 @@
   },
   {
     "title": "对称换元求正弦加权积分（单位区间）",
-    "statement": "设 $f(x)$ 在 $[0,1]$ 上连续，且 $f(x)+f(1-x)=1$，求 $\\int_{0}^{1}f(x)\\sin(\\pi x)\\,\\mathrm{d}x$。（答案：$\\frac{1}{\\pi}$）",
+    "statement": "设 $f(x)$ 在 $[0,1]$ 上连续，且 $f(x)+f(1-x)=1$，求 $\\int_{0}^{1}f(x)\\sin(\\pi x)\\,\\mathrm{d}x$。",
     "tags": [
       "定积分",
       "换元与分部"
@@ -1104,7 +1104,7 @@
   },
   {
     "title": "半周期配对求和积分",
-    "statement": "设 $f(x)$ 在 $[0,T]$ 上连续，且 $f(x)+f\\left(x+\\frac{T}{2}\\right)=k$，求 $\\int_{0}^{T}f(x)\\,\\mathrm{d}x$。（答案：$\\frac{kT}{2}$）",
+    "statement": "设 $f(x)$ 在 $[0,T]$ 上连续，且 $f(x)+f\\left(x+\\frac{T}{2}\\right)=k$，求 $\\int_{0}^{T}f(x)\\,\\mathrm{d}x$。",
     "tags": [
       "定积分",
       "换元与分部"
@@ -1123,7 +1123,7 @@
   },
   {
     "title": "周期配对求正弦平方加权积分",
-    "statement": "设 $f(x)$ 在 $[0,2\\pi]$ 上连续，且 $f(x)+f(x+\\pi)=1$，求 $\\int_{0}^{2\\pi}f(x)\\sin^{2}x\\,\\mathrm{d}x$。（答案：$\\frac{\\pi}{2}$）",
+    "statement": "设 $f(x)$ 在 $[0,2\\pi]$ 上连续，且 $f(x)+f(x+\\pi)=1$，求 $\\int_{0}^{2\\pi}f(x)\\sin^{2}x\\,\\mathrm{d}x$。",
     "tags": [
       "定积分",
       "换元与分部",
@@ -1143,7 +1143,7 @@
   },
   {
     "title": "配对条件求余弦平方加权积分",
-    "statement": "设 $f(x)$ 在 $[0,2]$ 上连续，且 $f(x)+f(x+1)=4$，求 $\\int_{0}^{2}f(x)\\cos^{2}(\\pi x)\\,\\mathrm{d}x$。（答案：$2$）",
+    "statement": "设 $f(x)$ 在 $[0,2]$ 上连续，且 $f(x)+f(x+1)=4$，求 $\\int_{0}^{2}f(x)\\cos^{2}(\\pi x)\\,\\mathrm{d}x$。",
     "tags": [
       "定积分",
       "换元与分部",
@@ -1163,7 +1163,7 @@
   },
   {
     "title": "半周期配对求倍角正弦平方积分",
-    "statement": "设 $f(x)$ 在 $[0,\\pi]$ 上连续，且 $f(x)+f\\left(x+\\frac{\\pi}{2}\\right)=1$，求 $\\int_{0}^{\\pi}f(x)\\sin^{2}(2x)\\,\\mathrm{d}x$。（答案：$\\frac{\\pi}{4}$）",
+    "statement": "设 $f(x)$ 在 $[0,\\pi]$ 上连续，且 $f(x)+f\\left(x+\\frac{\\pi}{2}\\right)=1$，求 $\\int_{0}^{\\pi}f(x)\\sin^{2}(2x)\\,\\mathrm{d}x$。",
     "tags": [
       "定积分",
       "换元与分部",
@@ -1183,7 +1183,7 @@
   },
   {
     "title": "周期配对求余弦平方积分",
-    "statement": "设 $f(x)$ 在 $[0,2\\pi]$ 上连续，且 $f(x)+f(x+\\pi)=2$，求 $\\int_{0}^{2\\pi}f(x)\\cos^{2}x\\,\\mathrm{d}x$。（答案：$\\pi$）",
+    "statement": "设 $f(x)$ 在 $[0,2\\pi]$ 上连续，且 $f(x)+f(x+\\pi)=2$，求 $\\int_{0}^{2\\pi}f(x)\\cos^{2}x\\,\\mathrm{d}x$。",
     "tags": [
       "定积分",
       "换元与分部",
@@ -1203,7 +1203,7 @@
   },
   {
     "title": "幂级数 $\\sum nx^{n-1}$ 的和函数",
-    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}nx^{n-1}$ 的收敛域及和函数。（答案：收敛域 $(-1,1)$，$S(x)=\\frac{1}{(1-x)^{2}}$）",
+    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}nx^{n-1}$ 的收敛域及和函数。",
     "tags": [
       "幂级数",
       "数项级数"
@@ -1222,7 +1222,7 @@
   },
   {
     "title": "幂级数 $\\sum (n+1)x^n$ 的和函数",
-    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}(n+1)x^{n}$ 的收敛域及和函数。（答案：收敛域 $(-1,1)$，$S(x)=\\frac{x(2-x)}{(1-x)^{2}}$）",
+    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}(n+1)x^{n}$ 的收敛域及和函数。",
     "tags": [
       "幂级数",
       "数项级数"
@@ -1241,7 +1241,7 @@
   },
   {
     "title": "幂级数 $\\sum (2n+1)x^n$ 的和函数",
-    "statement": "求幂级数 $\\sum_{n=0}^{\\infty}(2n+1)x^{n}$ 的收敛域及和函数。（答案：收敛域 $(-1,1)$，$S(x)=\\frac{1+x}{(1-x)^{2}}$）",
+    "statement": "求幂级数 $\\sum_{n=0}^{\\infty}(2n+1)x^{n}$ 的收敛域及和函数。",
     "tags": [
       "幂级数",
       "数项级数"
@@ -1260,7 +1260,7 @@
   },
   {
     "title": "幂级数 $\\sum n(n+1)x^{n-1}$ 的和函数",
-    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}n(n+1)x^{n-1}$ 的收敛域及和函数。（答案：收敛域 $(-1,1)$，$S(x)=\\frac{2}{(1-x)^{3}}$）",
+    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}n(n+1)x^{n-1}$ 的收敛域及和函数。",
     "tags": [
       "幂级数",
       "数项级数"
@@ -1279,7 +1279,7 @@
   },
   {
     "title": "幂级数 $\\sum n^{2}x^{n-1}$ 的和函数",
-    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}n^{2}x^{n-1}$ 的收敛域及和函数。（答案：收敛域 $(-1,1)$，$S(x)=\\frac{1+x}{(1-x)^{3}}$）",
+    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}n^{2}x^{n-1}$ 的收敛域及和函数。",
     "tags": [
       "幂级数",
       "数项级数"
@@ -1298,7 +1298,7 @@
   },
   {
     "title": "交错幂级数 $\\sum (-1)^{n-1}nx^{n-1}$ 的和函数",
-    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}(-1)^{n-1}nx^{n-1}$ 的收敛域及和函数。（答案：收敛域 $(-1,1)$，$S(x)=\\frac{1}{(1+x)^{2}}$）",
+    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}(-1)^{n-1}nx^{n-1}$ 的收敛域及和函数。",
     "tags": [
       "幂级数",
       "数项级数"
@@ -1317,7 +1317,7 @@
   },
   {
     "title": "幂级数 $\\sum (2n-1)x^n$ 的和函数",
-    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}(2n-1)x^{n}$ 的收敛域及和函数。（答案：收敛域 $(-1,1)$，$S(x)=\\frac{x(1+x)}{(1-x)^{2}}$）",
+    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}(2n-1)x^{n}$ 的收敛域及和函数。",
     "tags": [
       "幂级数",
       "数项级数"
@@ -1336,7 +1336,7 @@
   },
   {
     "title": "幂级数 $\\sum n(n+2)x^{n-1}$ 的和函数",
-    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}n(n+2)x^{n-1}$ 的收敛域及和函数。（答案：收敛域 $(-1,1)$，$S(x)=\\frac{3-x}{(1-x)^{3}}$）",
+    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}n(n+2)x^{n-1}$ 的收敛域及和函数。",
     "tags": [
       "幂级数",
       "数项级数"
@@ -1355,7 +1355,7 @@
   },
   {
     "title": "幂级数 $\\sum nx^{2n-1}$ 的和函数",
-    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}nx^{2n-1}$ 的收敛域及和函数。（答案：收敛域 $(-1,1)$，$S(x)=\\frac{x}{(1-x^{2})^{2}}$）",
+    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}nx^{2n-1}$ 的收敛域及和函数。",
     "tags": [
       "幂级数",
       "数项级数"
@@ -1374,7 +1374,7 @@
   },
   {
     "title": "交错幂级数 $\\sum (-1)^{n-1}nx^{2n-1}$ 的和函数",
-    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}(-1)^{n-1}nx^{2n-1}$ 的收敛域及和函数。（答案：收敛域 $(-1,1)$，$S(x)=\\frac{x}{(1+x^{2})^{2}}$）",
+    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}(-1)^{n-1}nx^{2n-1}$ 的收敛域及和函数。",
     "tags": [
       "幂级数",
       "数项级数"
@@ -1393,7 +1393,7 @@
   },
   {
     "title": "先积后导：$\\sum x^n/n$ 的和函数",
-    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}\\frac{x^{n}}{n}$ 的收敛域及和函数。（答案：收敛域 $[-1,1)$，$s(x)=-\\ln(1-x)$）",
+    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}\\frac{x^{n}}{n}$ 的收敛域及和函数。",
     "tags": [
       "幂级数",
       "数项级数"
@@ -1412,7 +1412,7 @@
   },
   {
     "title": "先积后导：$\\sum x^{2n-1}/(2n-1)$ 的和函数",
-    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}\\frac{x^{2n-1}}{2n-1}$ 的收敛域及和函数。（答案：收敛域 $(-1,1)$，$s(x)=\\frac{1}{2}\\ln\\frac{1+x}{1-x}$）",
+    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}\\frac{x^{2n-1}}{2n-1}$ 的收敛域及和函数。",
     "tags": [
       "幂级数",
       "数项级数"
@@ -1431,7 +1431,7 @@
   },
   {
     "title": "平移幂级数 $\\sum (x-1)^n/n$ 的和函数",
-    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}\\frac{(x-1)^{n}}{n}$ 的收敛域及和函数。（答案：收敛域 $[0,2)$，$s(x)=-\\ln(2-x)$）",
+    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}\\frac{(x-1)^{n}}{n}$ 的收敛域及和函数。",
     "tags": [
       "幂级数",
       "数项级数"
@@ -1450,7 +1450,7 @@
   },
   {
     "title": "幂级数 $\\sum x^n/(n\\cdot 2^n)$ 的和函数",
-    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}\\frac{x^{n}}{n\\cdot 2^{n}}$ 的收敛域及和函数。（答案：收敛域 $[-2,2)$，$s(x)=-\\ln\\left(1-\\frac{x}{2}\\right)$）",
+    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}\\frac{x^{n}}{n\\cdot 2^{n}}$ 的收敛域及和函数。",
     "tags": [
       "幂级数",
       "数项级数"
@@ -1469,7 +1469,7 @@
   },
   {
     "title": "幂级数 $\\sum x^{2n}/n$ 的和函数",
-    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}\\frac{x^{2n}}{n}$ 的收敛域及和函数。（答案：收敛域 $(-1,1)$，$s(x)=-\\ln(1-x^{2})$）",
+    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}\\frac{x^{2n}}{n}$ 的收敛域及和函数。",
     "tags": [
       "幂级数",
       "数项级数"
@@ -1488,7 +1488,7 @@
   },
   {
     "title": "交错幂级数 $\\sum (-1)^{n-1}x^n/n$ 的和函数",
-    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}(-1)^{n-1}\\frac{x^{n}}{n}$ 的收敛域及和函数。（答案：收敛域 $(-1,1]$，$s(x)=\\ln(1+x)$）",
+    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}(-1)^{n-1}\\frac{x^{n}}{n}$ 的收敛域及和函数。",
     "tags": [
       "幂级数",
       "数项级数"
@@ -1507,7 +1507,7 @@
   },
   {
     "title": "平移交错幂级数 $\\sum (x+1)^n/n$ 的和函数",
-    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}\\frac{(x+1)^{n}}{n}$ 的收敛域及和函数。（答案：收敛域 $[-2,0)$，$s(x)=-\\ln(-x)$）",
+    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}\\frac{(x+1)^{n}}{n}$ 的收敛域及和函数。",
     "tags": [
       "幂级数",
       "数项级数"
@@ -1526,7 +1526,7 @@
   },
   {
     "title": "幂级数 $\\sum (2x)^n/n$ 的和函数",
-    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}\\frac{(2x)^{n}}{n}$ 的收敛域及和函数。（答案：收敛域 $\\left[-\\frac{1}{2},\\frac{1}{2}\\right)$，$s(x)=-\\ln(1-2x)$）",
+    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}\\frac{(2x)^{n}}{n}$ 的收敛域及和函数。",
     "tags": [
       "幂级数",
       "数项级数"
@@ -1545,7 +1545,7 @@
   },
   {
     "title": "幂级数 $\\sum x^{n+1}/(n+1)$ 的和函数",
-    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}\\frac{x^{n+1}}{n+1}$ 的收敛域及和函数。（答案：收敛域 $[-1,1)$，$s(x)=-x-\\ln(1-x)$）",
+    "statement": "求幂级数 $\\sum_{n=1}^{\\infty}\\frac{x^{n+1}}{n+1}$ 的收敛域及和函数。",
     "tags": [
       "幂级数",
       "数项级数"
@@ -1564,7 +1564,7 @@
   },
   {
     "title": "三阶数字行列式计算",
-    "statement": "计算行列式 $\\begin{vmatrix}2&1&3\\\\4&-1&2\\\\1&2&-1\\end{vmatrix}$ 的值。（答案：$27$）",
+    "statement": "计算行列式 $\\begin{vmatrix}2&1&3\\\\4&-1&2\\\\1&2&-1\\end{vmatrix}$ 的值。",
     "tags": [
       "行列式",
       "线性代数综合"
@@ -1583,7 +1583,7 @@
   },
   {
     "title": "四阶数字行列式计算",
-    "statement": "计算行列式 $\\begin{vmatrix}3&1&-1&2\\\\-5&1&3&-4\\\\2&0&1&-1\\\\1&-5&3&-3\\end{vmatrix}$ 的值。（答案：$40$）",
+    "statement": "计算行列式 $\\begin{vmatrix}3&1&-1&2\\\\-5&1&3&-4\\\\2&0&1&-1\\\\1&-5&3&-3\\end{vmatrix}$ 的值。",
     "tags": [
       "行列式",
       "线性代数综合"
@@ -1602,7 +1602,7 @@
   },
   {
     "title": "含参数的三阶行列式",
-    "statement": "计算行列式 $\\begin{vmatrix}a&1&1\\\\1&a&1\\\\1&1&a\\end{vmatrix}$ 的值。（答案：$(a+2)(a-1)^{2}$）",
+    "statement": "计算行列式 $\\begin{vmatrix}a&1&1\\\\1&a&1\\\\1&1&a\\end{vmatrix}$ 的值。",
     "tags": [
       "行列式",
       "线性代数综合"
@@ -1621,7 +1621,7 @@
   },
   {
     "title": "范德蒙德型四阶行列式",
-    "statement": "计算行列式 $\\begin{vmatrix}1&1&1&1\\\\1&2&3&4\\\\1&4&9&16\\\\1&8&27&64\\end{vmatrix}$ 的值。（答案：$12$）",
+    "statement": "计算行列式 $\\begin{vmatrix}1&1&1&1\\\\1&2&3&4\\\\1&4&9&16\\\\1&8&27&64\\end{vmatrix}$ 的值。",
     "tags": [
       "行列式",
       "线性代数综合"
@@ -1640,7 +1640,7 @@
   },
   {
     "title": "三对角对称行列式",
-    "statement": "计算行列式 $\\begin{vmatrix}2&-1&0&0\\\\-1&2&-1&0\\\\0&-1&2&-1\\\\0&0&-1&2\\end{vmatrix}$ 的值。（答案：$5$）",
+    "statement": "计算行列式 $\\begin{vmatrix}2&-1&0&0\\\\-1&2&-1&0\\\\0&-1&2&-1\\\\0&0&-1&2\\end{vmatrix}$ 的值。",
     "tags": [
       "行列式",
       "线性代数综合"
@@ -1659,7 +1659,7 @@
   },
   {
     "title": "循环四阶行列式",
-    "statement": "计算行列式 $\\begin{vmatrix}1&2&3&4\\\\2&3&4&1\\\\3&4&1&2\\\\4&1&2&3\\end{vmatrix}$ 的值。（答案：$160$）",
+    "statement": "计算行列式 $\\begin{vmatrix}1&2&3&4\\\\2&3&4&1\\\\3&4&1&2\\\\4&1&2&3\\end{vmatrix}$ 的值。",
     "tags": [
       "行列式",
       "线性代数综合"
@@ -1678,7 +1678,7 @@
   },
   {
     "title": "对角元同参数的行列式",
-    "statement": "计算行列式 $\\begin{vmatrix}1+x&1&1&1\\\\1&1+x&1&1\\\\1&1&1+x&1\\\\1&1&1&1+x\\end{vmatrix}$ 的值。（答案：$x^{3}(x+4)$）",
+    "statement": "计算行列式 $\\begin{vmatrix}1+x&1&1&1\\\\1&1+x&1&1\\\\1&1&1+x&1\\\\1&1&1&1+x\\end{vmatrix}$ 的值。",
     "tags": [
       "行列式",
       "线性代数综合"
@@ -1697,7 +1697,7 @@
   },
   {
     "title": "对称含参数四阶行列式",
-    "statement": "计算行列式 $\\begin{vmatrix}a&b&b&b\\\\b&a&b&b\\\\b&b&a&b\\\\b&b&b&a\\end{vmatrix}$ 的值。（答案：$(a+3b)(a-b)^{3}$）",
+    "statement": "计算行列式 $\\begin{vmatrix}a&b&b&b\\\\b&a&b&b\\\\b&b&a&b\\\\b&b&b&a\\end{vmatrix}$ 的值。",
     "tags": [
       "行列式",
       "线性代数综合"
@@ -1716,7 +1716,7 @@
   },
   {
     "title": "三阶范德蒙德行列式",
-    "statement": "计算行列式 $\\begin{vmatrix}1&1&1\\\\a&b&c\\\\a^{2}&b^{2}&c^{2}\\end{vmatrix}$ 的值。（答案：$(b-a)(c-a)(c-b)$）",
+    "statement": "计算行列式 $\\begin{vmatrix}1&1&1\\\\a&b&c\\\\a^{2}&b^{2}&c^{2}\\end{vmatrix}$ 的值。",
     "tags": [
       "行列式",
       "线性代数综合"
@@ -1735,7 +1735,7 @@
   },
   {
     "title": "初等行变换对应的逆矩阵因子（行倍加行）",
-    "statement": "设 $A$ 为 $3$ 阶可逆矩阵，将 $A$ 的第 $2$ 行乘以 $2$，再将第 $1$ 行的 $(-1)$ 倍加到第 $3$ 行，得到矩阵 $B$，则 $B^{-1}$ 可表示为 $A^{-1}$ 右乘一个矩阵，该矩阵为（答案：$\\begin{pmatrix}1&0&0\\\\0&1/2&0\\\\1&0&1\\end{pmatrix}$）",
+    "statement": "设 $A$ 为 $3$ 阶可逆矩阵，将 $A$ 的第 $2$ 行乘以 $2$，再将第 $1$ 行的 $(-1)$ 倍加到第 $3$ 行，得到矩阵 $B$，则 $B^{-1}$ 可表示为 $A^{-1}$ 右乘一个矩阵，该矩阵为",
     "tags": [
       "矩阵运算",
       "线性代数综合"
@@ -1754,7 +1754,7 @@
   },
   {
     "title": "交换与倍加行变换的逆矩阵因子",
-    "statement": "设 $A$ 为 $3$ 阶可逆矩阵，将 $A$ 的第 $1$ 行与第 $3$ 行交换，再将第 $2$ 行的 $2$ 倍加到第 $3$ 行，得到矩阵 $B$，则 $B^{-1}$ 可表示为一个矩阵左乘 $A^{-1}$，该矩阵为（答案：$\\begin{pmatrix}0&-2&1\\\\0&1&0\\\\1&0&0\\end{pmatrix}$）",
+    "statement": "设 $A$ 为 $3$ 阶可逆矩阵，将 $A$ 的第 $1$ 行与第 $3$ 行交换，再将第 $2$ 行的 $2$ 倍加到第 $3$ 行，得到矩阵 $B$，则 $B^{-1}$ 可表示为一个矩阵左乘 $A^{-1}$，该矩阵为",
     "tags": [
       "矩阵运算",
       "线性代数综合"
@@ -1773,7 +1773,7 @@
   },
   {
     "title": "复合初等变换的逆矩阵因子",
-    "statement": "设 $A$ 为 $3$ 阶可逆矩阵，将 $A$ 的第 $2$ 行与第 $3$ 行交换得到 $B$，再将 $B$ 的第 $1$ 行加到第 $3$ 行得到 $C$，则 $C^{-1}$ 可表示为 $A^{-1}$ 右乘一个矩阵，该矩阵为（答案：$\\begin{pmatrix}1&0&0\\\\-1&0&1\\\\0&1&0\\end{pmatrix}$）",
+    "statement": "设 $A$ 为 $3$ 阶可逆矩阵，将 $A$ 的第 $2$ 行与第 $3$ 行交换得到 $B$，再将 $B$ 的第 $1$ 行加到第 $3$ 行得到 $C$，则 $C^{-1}$ 可表示为 $A^{-1}$ 右乘一个矩阵，该矩阵为",
     "tags": [
       "矩阵运算",
       "线性代数综合"
@@ -1792,7 +1792,7 @@
   },
   {
     "title": "行倍乘与交换的逆矩阵因子",
-    "statement": "设 $A$ 为 $3$ 阶可逆矩阵，将 $A$ 的第 $3$ 行乘以 $3$，再将第 $1$ 行与第 $3$ 行交换，得到矩阵 $B$，则 $B^{-1}$ 可表示为 $A^{-1}$ 右乘一个矩阵，该矩阵为（答案：$\\begin{pmatrix}0&0&1\\\\0&1&0\\\\1/3&0&0\\end{pmatrix}$）",
+    "statement": "设 $A$ 为 $3$ 阶可逆矩阵，将 $A$ 的第 $3$ 行乘以 $3$，再将第 $1$ 行与第 $3$ 行交换，得到矩阵 $B$，则 $B^{-1}$ 可表示为 $A^{-1}$ 右乘一个矩阵，该矩阵为",
     "tags": [
       "矩阵运算",
       "线性代数综合"
@@ -1811,7 +1811,7 @@
   },
   {
     "title": "矩阵方程 $AX=B$ 求 $X$（二阶）",
-    "statement": "已知 $A=\\begin{pmatrix}2&1\\\\1&1\\end{pmatrix}$，$B=\\begin{pmatrix}1&3\\\\2&0\\end{pmatrix}$，且 $AX=B$，求矩阵 $X$。（答案：$\\begin{pmatrix}-1&3\\\\3&-3\\end{pmatrix}$）",
+    "statement": "已知 $A=\\begin{pmatrix}2&1\\\\1&1\\end{pmatrix}$，$B=\\begin{pmatrix}1&3\\\\2&0\\end{pmatrix}$，且 $AX=B$，求矩阵 $X$。",
     "tags": [
       "矩阵运算",
       "线性代数综合"
@@ -1830,7 +1830,7 @@
   },
   {
     "title": "矩阵方程 $XA=A+2X$ 求 $X$",
-    "statement": "已知 $A=\\begin{pmatrix}1&-1\\\\1&1\\end{pmatrix}$，且 $XA=A+2X$，求矩阵 $X$。（答案：$\\begin{pmatrix}0&1\\\\-1&0\\end{pmatrix}$）",
+    "statement": "已知 $A=\\begin{pmatrix}1&-1\\\\1&1\\end{pmatrix}$，且 $XA=A+2X$，求矩阵 $X$。",
     "tags": [
       "矩阵运算",
       "线性代数综合"
@@ -1849,7 +1849,7 @@
   },
   {
     "title": "矩阵方程 $AX=B$ 求 $X$（三阶）",
-    "statement": "已知 $A=\\begin{pmatrix}1&0&0\\\\2&1&0\\\\0&3&1\\end{pmatrix}$，$B=\\begin{pmatrix}1&2\\\\0&1\\\\1&0\\end{pmatrix}$，且 $AX=B$，求矩阵 $X$。（答案：$\\begin{pmatrix}1&2\\\\-2&-3\\\\7&9\\end{pmatrix}$）",
+    "statement": "已知 $A=\\begin{pmatrix}1&0&0\\\\2&1&0\\\\0&3&1\\end{pmatrix}$，$B=\\begin{pmatrix}1&2\\\\0&1\\\\1&0\\end{pmatrix}$，且 $AX=B$，求矩阵 $X$。",
     "tags": [
       "矩阵运算",
       "线性代数综合"
@@ -1868,7 +1868,7 @@
   },
   {
     "title": "伴随矩阵方程求 $X$",
-    "statement": "已知 $A=\\begin{pmatrix}2&1\\\\1&1\\end{pmatrix}$，$A^{*}$ 是 $A$ 的伴随矩阵，且满足 $A^{*}X=A^{-1}+X$，求矩阵 $X$。（答案：$\\begin{pmatrix}0&-1\\\\-1&1\\end{pmatrix}$）",
+    "statement": "已知 $A=\\begin{pmatrix}2&1\\\\1&1\\end{pmatrix}$，$A^{*}$ 是 $A$ 的伴随矩阵，且满足 $A^{*}X=A^{-1}+X$，求矩阵 $X$。",
     "tags": [
       "矩阵运算",
       "线性代数综合"
@@ -1887,7 +1887,7 @@
   },
   {
     "title": "单位上三角矩阵方程 $AX=B$",
-    "statement": "已知 $A=\\begin{pmatrix}1&0&1\\\\0&1&0\\\\0&0&1\\end{pmatrix}$，$B=\\begin{pmatrix}1&2\\\\3&4\\\\5&6\\end{pmatrix}$，且 $AX=B$，求矩阵 $X$。（答案：$\\begin{pmatrix}-4&-4\\\\3&4\\\\5&6\\end{pmatrix}$）",
+    "statement": "已知 $A=\\begin{pmatrix}1&0&1\\\\0&1&0\\\\0&0&1\\end{pmatrix}$，$B=\\begin{pmatrix}1&2\\\\3&4\\\\5&6\\end{pmatrix}$，且 $AX=B$，求矩阵 $X$。",
     "tags": [
       "矩阵运算",
       "线性代数综合"
@@ -1906,7 +1906,7 @@
   },
   {
     "title": "向量线性表出唯一性讨论（一）",
-    "statement": "设向量组 $\\alpha_{1}=(1,1,0)^{T},\\ \\alpha_{2}=(0,1,1)^{T},\\ \\alpha_{3}=(1,2,a)^{T},\\ \\beta=(2,b,1)^{T}$。问 $a,b$ 为何值时，$\\beta$ 可由 $\\alpha_{1},\\alpha_{2},\\alpha_{3}$ 唯一线性表示？表示法不唯一？不能线性表示？（答案：唯一表示：$a\\neq1$；表示不唯一：$a=1$ 且 $b=3$；不能表示：$a=1$ 且 $b\\neq3$）",
+    "statement": "设向量组 $\\alpha_{1}=(1,1,0)^{T},\\ \\alpha_{2}=(0,1,1)^{T},\\ \\alpha_{3}=(1,2,a)^{T},\\ \\beta=(2,b,1)^{T}$。问 $a,b$ 为何值时，$\\beta$ 可由 $\\alpha_{1},\\alpha_{2},\\alpha_{3}$ 唯一线性表示？表示法不唯一？不能线性表示？",
     "tags": [
       "线性代数综合"
     ],
@@ -1925,7 +1925,7 @@
   },
   {
     "title": "向量线性表出唯一性讨论（二）",
-    "statement": "已知 $\\alpha_{1}=(1,-1,1)^{T},\\ \\alpha_{2}=(2,1,1)^{T},\\ \\alpha_{3}=(1,2,a)^{T},\\ \\beta=(3,0,b)^{T}$。讨论 $a,b$ 取何值时，$\\beta$ 可由 $\\alpha_{1},\\alpha_{2},\\alpha_{3}$ 唯一表示？无穷多种表示？不能表示的条件。（答案：唯一表示：$a\\neq-1$；表示不唯一：$a=-1$ 且 $b=1$；不能表示：$a=-1$ 且 $b\\neq1$）",
+    "statement": "已知 $\\alpha_{1}=(1,-1,1)^{T},\\ \\alpha_{2}=(2,1,1)^{T},\\ \\alpha_{3}=(1,2,a)^{T},\\ \\beta=(3,0,b)^{T}$。讨论 $a,b$ 取何值时，$\\beta$ 可由 $\\alpha_{1},\\alpha_{2},\\alpha_{3}$ 唯一表示？无穷多种表示？不能表示的条件。",
     "tags": [
       "线性代数综合"
     ],
@@ -1943,7 +1943,7 @@
   },
   {
     "title": "两组向量公共表出向量（一）",
-    "statement": "设 $\\alpha_{1}=(1,0,1)^{T},\\ \\alpha_{2}=(1,1,0)^{T}$；$\\beta_{1}=(0,1,1)^{T},\\ \\beta_{2}=(1,1,2)^{T}$。求既可由 $\\alpha_{1},\\alpha_{2}$ 线性表出，又可由 $\\beta_{1},\\beta_{2}$ 线性表出的所有向量。（答案：所有形如 $k(1,0,1)^{T}$ 的向量，$k$ 为任意常数）",
+    "statement": "设 $\\alpha_{1}=(1,0,1)^{T},\\ \\alpha_{2}=(1,1,0)^{T}$；$\\beta_{1}=(0,1,1)^{T},\\ \\beta_{2}=(1,1,2)^{T}$。求既可由 $\\alpha_{1},\\alpha_{2}$ 线性表出，又可由 $\\beta_{1},\\beta_{2}$ 线性表出的所有向量。",
     "tags": [
       "线性代数综合"
     ],
@@ -1962,7 +1962,7 @@
   },
   {
     "title": "两组向量公共表出向量（二）",
-    "statement": "设 $\\alpha_{1}=(1,2,1)^{T},\\ \\alpha_{2}=(2,1,0)^{T}$；$\\beta_{1}=(1,1,1)^{T},\\ \\beta_{2}=(0,1,-1)^{T}$。求所有既能由 $\\alpha_{1},\\alpha_{2}$ 表出，也能由 $\\beta_{1},\\beta_{2}$ 表出的向量。（答案：所有形如 $k(5,7,3)^{T}$ 的向量，$k$ 为任意常数）",
+    "statement": "设 $\\alpha_{1}=(1,2,1)^{T},\\ \\alpha_{2}=(2,1,0)^{T}$；$\\beta_{1}=(1,1,1)^{T},\\ \\beta_{2}=(0,1,-1)^{T}$。求所有既能由 $\\alpha_{1},\\alpha_{2}$ 表出，也能由 $\\beta_{1},\\beta_{2}$ 表出的向量。",
     "tags": [
       "线性代数综合"
     ],
@@ -1980,7 +1980,7 @@
   },
   {
     "title": "两组向量公共表出向量（三）",
-    "statement": "设 $\\alpha_{1}=(1,1,0)^{T},\\ \\alpha_{2}=(0,1,1)^{T}$；$\\beta_{1}=(1,0,1)^{T},\\ \\beta_{2}=(2,1,1)^{T}$。求能同时由 $\\{\\alpha_{1},\\alpha_{2}\\}$ 和 $\\{\\beta_{1},\\beta_{2}\\}$ 线性表出的所有向量。（答案：所有形如 $k(1,1,0)^{T}$ 的向量，$k$ 为任意常数）",
+    "statement": "设 $\\alpha_{1}=(1,1,0)^{T},\\ \\alpha_{2}=(0,1,1)^{T}$；$\\beta_{1}=(1,0,1)^{T},\\ \\beta_{2}=(2,1,1)^{T}$。求能同时由 $\\{\\alpha_{1},\\alpha_{2}\\}$ 和 $\\{\\beta_{1},\\beta_{2}\\}$ 线性表出的所有向量。",
     "tags": [
       "线性代数综合"
     ],
@@ -1998,7 +1998,7 @@
   },
   {
     "title": "线性相关性基本概念判断（一）",
-    "statement": "下列命题正确的是（　）（答案：D）\\nA. 若向量组（I）可由（II）线性表示，且（I）线性无关，则（I）中向量的个数必大于（II）中向量的个数\\nB. 设 $\\alpha_{1},\\alpha_{2},\\alpha_{3}$ 线性无关，则 $\\alpha_{1}+\\alpha_{2},\\ \\alpha_{2}+\\alpha_{3},\\ \\alpha_{3}+\\alpha_{1},\\ \\alpha_{3}-\\alpha_{1}$ 线性无关\\nC. 向量组中任意两个向量线性无关，则该向量组必线性无关\\nD. 设向量组 $\\alpha_{1},\\alpha_{2},\\cdots,\\alpha_{s}$ 的秩为 $r$，则任意 $r+1$ 个向量必线性相关",
+    "statement": "下列命题正确的是\\nA. 若向量组（I）可由（II）线性表示，且（I）线性无关，则（I）中向量的个数必大于（II）中向量的个数\\nB. 设 $\\alpha_{1},\\alpha_{2},\\alpha_{3}$ 线性无关，则 $\\alpha_{1}+\\alpha_{2},\\ \\alpha_{2}+\\alpha_{3},\\ \\alpha_{3}+\\alpha_{1},\\ \\alpha_{3}-\\alpha_{1}$ 线性无关\\nC. 向量组中任意两个向量线性无关，则该向量组必线性无关\\nD. 设向量组 $\\alpha_{1},\\alpha_{2},\\cdots,\\alpha_{s}$ 的秩为 $r$，则任意 $r+1$ 个向量必线性相关",
     "tags": [
       "线性代数综合"
     ],
@@ -2017,7 +2017,7 @@
   },
   {
     "title": "线性相关性基本概念判断（二）",
-    "statement": "下列命题正确的是（　）（答案：C）\\nA. 若向量组（I）与（II）等价，且均线性无关，则（I）所含向量个数必小于（II）的个数\\nB. 设 $\\alpha_{1},\\alpha_{2},\\alpha_{3}$ 线性无关，$\\beta=\\alpha_{1}+\\alpha_{2}+\\alpha_{3}$，则 $\\alpha_{1}+\\beta,\\ \\alpha_{2}+\\beta,\\ \\alpha_{3}+\\beta$ 线性相关\\nC. 设 $\\alpha_{1},\\alpha_{2},\\cdots,\\alpha_{s}\\ (s\\geq2)$ 线性无关，$\\beta=\\alpha_{1}+\\cdots+\\alpha_{s}$，则 $\\alpha_{1}-\\beta,\\ \\alpha_{2}-\\beta,\\ \\cdots,\\ \\alpha_{s}-\\beta$ 线性无关\\nD. 若向量组（I）可由（II）线性表示，且（II）线性无关，则（I）中向量个数不超过（II）的个数",
+    "statement": "下列命题正确的是\\nA. 若向量组（I）与（II）等价，且均线性无关，则（I）所含向量个数必小于（II）的个数\\nB. 设 $\\alpha_{1},\\alpha_{2},\\alpha_{3}$ 线性无关，$\\beta=\\alpha_{1}+\\alpha_{2}+\\alpha_{3}$，则 $\\alpha_{1}+\\beta,\\ \\alpha_{2}+\\beta,\\ \\alpha_{3}+\\beta$ 线性相关\\nC. 设 $\\alpha_{1},\\alpha_{2},\\cdots,\\alpha_{s}\\ (s\\geq2)$ 线性无关，$\\beta=\\alpha_{1}+\\cdots+\\alpha_{s}$，则 $\\alpha_{1}-\\beta,\\ \\alpha_{2}-\\beta,\\ \\cdots,\\ \\alpha_{s}-\\beta$ 线性无关\\nD. 若向量组（I）可由（II）线性表示，且（II）线性无关，则（I）中向量个数不超过（II）的个数",
     "tags": [
       "线性代数综合"
     ],
@@ -2036,7 +2036,7 @@
   },
   {
     "title": "线性相关性基本概念判断（三）",
-    "statement": "下列命题正确的是（　）（答案：B）\\nA. 设 $n$ 维列向量 $\\alpha_{1},\\alpha_{2},\\cdots,\\alpha_{n}$ 满足 $A\\alpha_{1}=\\alpha_{2},\\ A\\alpha_{2}=\\alpha_{3},\\ \\cdots,\\ A\\alpha_{n}=0$，且 $\\alpha_{1}\\neq0$，则 $\\alpha_{1},\\alpha_{2},\\cdots,\\alpha_{n}$ 线性相关\\nB. 设 $\\alpha_{1},\\alpha_{2},\\alpha_{3}$ 是 $n$ 维列向量，$\\alpha_{1}\\neq0$，满足 $A\\alpha_{1}=\\alpha_{1},\\ A\\alpha_{2}=\\alpha_{1}+\\alpha_{2},\\ A\\alpha_{3}=\\alpha_{2}+\\alpha_{3}$，则 $\\alpha_{1},\\alpha_{2},\\alpha_{3}$ 线性无关\\nC. 设向量组 $\\alpha_{1},\\alpha_{2},\\cdots,\\alpha_{s}$ 的秩为 $r$，则其中任意 $r$ 个向量必线性无关\\nD. 设 $\\alpha_{1},\\alpha_{2},\\alpha_{3}$ 是齐次线性方程组 $Ax=0$ 的基础解系，则 $\\alpha_{1}+\\alpha_{2},\\ \\alpha_{2}+\\alpha_{3},\\ \\alpha_{3}-\\alpha_{1}$ 也是基础解系",
+    "statement": "下列命题正确的是\\nA. 设 $n$ 维列向量 $\\alpha_{1},\\alpha_{2},\\cdots,\\alpha_{n}$ 满足 $A\\alpha_{1}=\\alpha_{2},\\ A\\alpha_{2}=\\alpha_{3},\\ \\cdots,\\ A\\alpha_{n}=0$，且 $\\alpha_{1}\\neq0$，则 $\\alpha_{1},\\alpha_{2},\\cdots,\\alpha_{n}$ 线性相关\\nB. 设 $\\alpha_{1},\\alpha_{2},\\alpha_{3}$ 是 $n$ 维列向量，$\\alpha_{1}\\neq0$，满足 $A\\alpha_{1}=\\alpha_{1},\\ A\\alpha_{2}=\\alpha_{1}+\\alpha_{2},\\ A\\alpha_{3}=\\alpha_{2}+\\alpha_{3}$，则 $\\alpha_{1},\\alpha_{2},\\alpha_{3}$ 线性无关\\nC. 设向量组 $\\alpha_{1},\\alpha_{2},\\cdots,\\alpha_{s}$ 的秩为 $r$，则其中任意 $r$ 个向量必线性无关\\nD. 设 $\\alpha_{1},\\alpha_{2},\\alpha_{3}$ 是齐次线性方程组 $Ax=0$ 的基础解系，则 $\\alpha_{1}+\\alpha_{2},\\ \\alpha_{2}+\\alpha_{3},\\ \\alpha_{3}-\\alpha_{1}$ 也是基础解系",
     "tags": [
       "线性代数综合"
     ],
@@ -2055,7 +2055,7 @@
   },
   {
     "title": "上三角 Jordan 块矩阵的相似判定",
-    "statement": "已知矩阵 $A=\\begin{pmatrix}2&1&0\\\\0&2&1\\\\0&0&2\\end{pmatrix}$，则下列矩阵中与 $A$ 相似的是（　）\\nA. $\\begin{pmatrix}2&0&0\\\\1&2&0\\\\0&1&2\\end{pmatrix}$\\nB. $\\begin{pmatrix}2&1&0\\\\0&2&0\\\\0&0&2\\end{pmatrix}$\\nC. $\\begin{pmatrix}2&0&0\\\\0&2&0\\\\0&0&2\\end{pmatrix}$\\nD. $\\begin{pmatrix}2&1&0\\\\0&2&1\\\\0&0&3\\end{pmatrix}$（答案：A）",
+    "statement": "已知矩阵 $A=\\begin{pmatrix}2&1&0\\\\0&2&1\\\\0&0&2\\end{pmatrix}$，则下列矩阵中与 $A$ 相似的是\\nA. $\\begin{pmatrix}2&0&0\\\\1&2&0\\\\0&1&2\\end{pmatrix}$\\nB. $\\begin{pmatrix}2&1&0\\\\0&2&0\\\\0&0&2\\end{pmatrix}$\\nC. $\\begin{pmatrix}2&0&0\\\\0&2&0\\\\0&0&2\\end{pmatrix}$\\nD. $\\begin{pmatrix}2&1&0\\\\0&2&1\\\\0&0&3\\end{pmatrix}$",
     "tags": [
       "特征值与特征向量",
       "矩阵运算"
@@ -2075,7 +2075,7 @@
   },
   {
     "title": "分块对角矩阵的相似判定",
-    "statement": "设矩阵 $A=\\begin{pmatrix}1&0&0\\\\0&2&1\\\\0&1&2\\end{pmatrix}$，则下列矩阵中与 $A$ 相似的是（　）\\nA. $\\begin{pmatrix}1&0&0\\\\0&2&1\\\\0&0&2\\end{pmatrix}$\\nB. $\\begin{pmatrix}3&0&0\\\\0&1&0\\\\0&0&1\\end{pmatrix}$\\nC. $\\begin{pmatrix}1&0&0\\\\0&2&0\\\\0&0&2\\end{pmatrix}$\\nD. $\\begin{pmatrix}1&1&0\\\\0&1&0\\\\0&0&3\\end{pmatrix}$（答案：B）",
+    "statement": "设矩阵 $A=\\begin{pmatrix}1&0&0\\\\0&2&1\\\\0&1&2\\end{pmatrix}$，则下列矩阵中与 $A$ 相似的是\\nA. $\\begin{pmatrix}1&0&0\\\\0&2&1\\\\0&0&2\\end{pmatrix}$\\nB. $\\begin{pmatrix}3&0&0\\\\0&1&0\\\\0&0&1\\end{pmatrix}$\\nC. $\\begin{pmatrix}1&0&0\\\\0&2&0\\\\0&0&2\\end{pmatrix}$\\nD. $\\begin{pmatrix}1&1&0\\\\0&1&0\\\\0&0&3\\end{pmatrix}$",
     "tags": [
       "特征值与特征向量",
       "矩阵运算"
@@ -2095,7 +2095,7 @@
   },
   {
     "title": "含 Jordan 块的矩阵相似判定",
-    "statement": "已知矩阵 $A=\\begin{pmatrix}1&1&1\\\\0&1&1\\\\0&0&2\\end{pmatrix}$，则与 $A$ 相似的矩阵是（　）\\nA. $\\begin{pmatrix}1&0&0\\\\0&1&0\\\\0&0&2\\end{pmatrix}$\\nB. $\\begin{pmatrix}1&1&0\\\\0&1&0\\\\0&0&2\\end{pmatrix}$\\nC. $\\begin{pmatrix}1&1&0\\\\0&2&0\\\\0&0&1\\end{pmatrix}$\\nD. $\\begin{pmatrix}1&0&0\\\\0&2&0\\\\0&0&1\\end{pmatrix}$（答案：B）",
+    "statement": "已知矩阵 $A=\\begin{pmatrix}1&1&1\\\\0&1&1\\\\0&0&2\\end{pmatrix}$，则与 $A$ 相似的矩阵是\\nA. $\\begin{pmatrix}1&0&0\\\\0&1&0\\\\0&0&2\\end{pmatrix}$\\nB. $\\begin{pmatrix}1&1&0\\\\0&1&0\\\\0&0&2\\end{pmatrix}$\\nC. $\\begin{pmatrix}1&1&0\\\\0&2&0\\\\0&0&1\\end{pmatrix}$\\nD. $\\begin{pmatrix}1&0&0\\\\0&2&0\\\\0&0&1\\end{pmatrix}$",
     "tags": [
       "特征值与特征向量",
       "矩阵运算"
@@ -2115,7 +2115,7 @@
   },
   {
     "title": "上三角矩阵相似判定（四）",
-    "statement": "设矩阵 $A=\\begin{pmatrix}2&1&0\\\\0&2&0\\\\0&0&3\\end{pmatrix}$，则下列矩阵中与 $A$ 相似的是（　）\\nA. $\\begin{pmatrix}2&0&0\\\\0&2&0\\\\0&0&3\\end{pmatrix}$\\nB. $\\begin{pmatrix}2&1&0\\\\0&2&0\\\\0&0&3\\end{pmatrix}$\\nC. $\\begin{pmatrix}2&0&0\\\\0&2&1\\\\0&0&3\\end{pmatrix}$\\nD. $\\begin{pmatrix}2&1&0\\\\0&3&0\\\\0&0&2\\end{pmatrix}$（答案：B）",
+    "statement": "设矩阵 $A=\\begin{pmatrix}2&1&0\\\\0&2&0\\\\0&0&3\\end{pmatrix}$，则下列矩阵中与 $A$ 相似的是\\nA. $\\begin{pmatrix}2&0&0\\\\0&2&0\\\\0&0&3\\end{pmatrix}$\\nB. $\\begin{pmatrix}2&1&0\\\\0&2&0\\\\0&0&3\\end{pmatrix}$\\nC. $\\begin{pmatrix}2&0&0\\\\0&2&1\\\\0&0&3\\end{pmatrix}$\\nD. $\\begin{pmatrix}2&1&0\\\\0&3&0\\\\0&0&2\\end{pmatrix}$",
     "tags": [
       "特征值与特征向量",
       "矩阵运算"
@@ -2135,7 +2135,7 @@
   },
   {
     "title": "幂零 Jordan 块的相似判定",
-    "statement": "设矩阵 $A=\\begin{pmatrix}0&1&0\\\\0&0&1\\\\0&0&0\\end{pmatrix}$，则下列矩阵中与 $A$ 相似的是（　）\\nA. $\\begin{pmatrix}0&0&0\\\\1&0&0\\\\0&1&0\\end{pmatrix}$\\nB. $\\begin{pmatrix}0&1&0\\\\0&0&0\\\\0&0&0\\end{pmatrix}$\\nC. $\\begin{pmatrix}0&0&0\\\\0&0&1\\\\0&0&0\\end{pmatrix}$\\nD. $\\begin{pmatrix}0&0&0\\\\0&0&0\\\\0&0&0\\end{pmatrix}$（答案：A）",
+    "statement": "设矩阵 $A=\\begin{pmatrix}0&1&0\\\\0&0&1\\\\0&0&0\\end{pmatrix}$，则下列矩阵中与 $A$ 相似的是\\nA. $\\begin{pmatrix}0&0&0\\\\1&0&0\\\\0&1&0\\end{pmatrix}$\\nB. $\\begin{pmatrix}0&1&0\\\\0&0&0\\\\0&0&0\\end{pmatrix}$\\nC. $\\begin{pmatrix}0&0&0\\\\0&0&1\\\\0&0&0\\end{pmatrix}$\\nD. $\\begin{pmatrix}0&0&0\\\\0&0&0\\\\0&0&0\\end{pmatrix}$",
     "tags": [
       "特征值与特征向量",
       "矩阵运算"
@@ -2155,7 +2155,7 @@
   },
   {
     "title": "相似矩阵定参数（一）",
-    "statement": "已知矩阵 $A=\\begin{pmatrix}2&1&0\\\\0&a&0\\\\0&0&a\\end{pmatrix}$ 与 $B=\\begin{pmatrix}2&0&0\\\\0&2&1\\\\0&0&2\\end{pmatrix}$ 相似，则 $a=$（答案：$2$）",
+    "statement": "已知矩阵 $A=\\begin{pmatrix}2&1&0\\\\0&a&0\\\\0&0&a\\end{pmatrix}$ 与 $B=\\begin{pmatrix}2&0&0\\\\0&2&1\\\\0&0&2\\end{pmatrix}$ 相似，则 $a=$",
     "tags": [
       "特征值与特征向量",
       "矩阵运算"
@@ -2175,7 +2175,7 @@
   },
   {
     "title": "相似矩阵定参数（二）",
-    "statement": "已知矩阵 $A=\\begin{pmatrix}1&1&0\\\\0&a&0\\\\0&0&a\\end{pmatrix}$ 与 $B=\\begin{pmatrix}1&0&0\\\\0&1&1\\\\0&0&1\\end{pmatrix}$ 相似，则 $a=$（答案：$1$）",
+    "statement": "已知矩阵 $A=\\begin{pmatrix}1&1&0\\\\0&a&0\\\\0&0&a\\end{pmatrix}$ 与 $B=\\begin{pmatrix}1&0&0\\\\0&1&1\\\\0&0&1\\end{pmatrix}$ 相似，则 $a=$",
     "tags": [
       "特征值与特征向量",
       "矩阵运算"
@@ -2195,7 +2195,7 @@
   },
   {
     "title": "相似矩阵定两个参数",
-    "statement": "设矩阵 $A=\\begin{pmatrix}a&1&0\\\\0&2&0\\\\0&0&b\\end{pmatrix}$ 与 $B=\\begin{pmatrix}2&1&0\\\\0&2&0\\\\0&0&3\\end{pmatrix}$ 相似，则 $a=\\ ,b=$（答案：$2,3$）",
+    "statement": "设矩阵 $A=\\begin{pmatrix}a&1&0\\\\0&2&0\\\\0&0&b\\end{pmatrix}$ 与 $B=\\begin{pmatrix}2&1&0\\\\0&2&0\\\\0&0&3\\end{pmatrix}$ 相似，则 $a=\\ ,b=$",
     "tags": [
       "特征值与特征向量",
       "矩阵运算"
@@ -2215,7 +2215,7 @@
   },
   {
     "title": "二阶矩阵相似定参数",
-    "statement": "已知矩阵 $A=\\begin{pmatrix}3&2\\\\0&a\\end{pmatrix}$ 与 $B=\\begin{pmatrix}1&0\\\\0&b\\end{pmatrix}$ 相似，则 $a=\\ ,b=$（答案：$1,3$）",
+    "statement": "已知矩阵 $A=\\begin{pmatrix}3&2\\\\0&a\\end{pmatrix}$ 与 $B=\\begin{pmatrix}1&0\\\\0&b\\end{pmatrix}$ 相似，则 $a=\\ ,b=$",
     "tags": [
       "特征值与特征向量",
       "矩阵运算"
@@ -2235,7 +2235,7 @@
   },
   {
     "title": "三阶矩阵相似定参数（四）",
-    "statement": "已知矩阵 $A=\\begin{pmatrix}1&1&0\\\\0&2&1\\\\0&0&x\\end{pmatrix}$ 与 $B=\\begin{pmatrix}1&0&0\\\\0&2&1\\\\0&0&2\\end{pmatrix}$ 相似，则 $x=$（答案：$2$）",
+    "statement": "已知矩阵 $A=\\begin{pmatrix}1&1&0\\\\0&2&1\\\\0&0&x\\end{pmatrix}$ 与 $B=\\begin{pmatrix}1&0&0\\\\0&2&1\\\\0&0&2\\end{pmatrix}$ 相似，则 $x=$",
     "tags": [
       "特征值与特征向量",
       "矩阵运算"

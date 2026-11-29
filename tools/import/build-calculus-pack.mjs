@@ -10,19 +10,34 @@
  * 题目用 ref 引用题库编号，题库更新后重跑即可。
  *
  * 选题优先级：微积分（B）> 微积分（一）> 其他华科卷；同优先级按题目编号。
- * 每个考点最多 MAX_PER_POINT 道，避免科目包体积失控（引用型题目在加载时才解析）。
+ * 每个考点挂 TARGET 道，避免科目包体积失控（引用型题目在加载时才解析）。
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createRequire } from 'node:module';
 
+const require = createRequire(import.meta.url);
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const DB_FILE = process.env.DB_FILE || path.join(ROOT, 'data', 'db.json');
 const OUT = path.join(ROOT, 'data', 'subjects', 'hust-calculus-b-2026.json');
 const WRITE = process.argv.includes('--write');
-const MAX_PER_POINT = Number(process.env.MAX_PER_POINT || 10);
+/* 每个考点挂几道：4 道足够「讲一个考点 + 练几道」，再多只是撑大包体积 */
+const TARGET = Number(process.env.MAX_PER_POINT || 4);
 
 const db = JSON.parse(fs.readFileSync(DB_FILE, 'utf8'));
+
+/* 题干指纹的归一化：直接复用「每日一积」那份，保证写进 sig 的字符串
+   与 lib/sprint.js 装载时算出来的指纹逐字节一致。 */
+const { compact } = require(path.join(ROOT, 'lib', 'daily-plan.js'));
+const crypto = require('node:crypto');
+/* 与 lib/sprint.js 的 fpOf 保持一致：归一化题干取 sha1 前 16 位。
+   用哈希而不是整段题干，是因为 sprint 的 str() 有字段长度上限，
+   长题干会被截断，截断后指纹就对不上了（自测时正是掉了一道矩阵题）。 */
+const fpOf = (text) => {
+  const c = compact(text);
+  return c ? crypto.createHash('sha1').update(c).digest('hex').slice(0, 16) : '';
+};
 const problems = (db.problems || []).filter((p) => p.status === 'approved');
 
 /* 章节 / 考点：tags 里的任一命中即归入该考点，mainTag 必须一致 */
@@ -44,7 +59,7 @@ const CHAPTERS = [
       { id: 'p2-1', title: '导数定义与可导性', main: '导数与微分', tags: ['导数定义'], core: '用定义判可导要算左右导数；分段点、绝对值点、含 |x-a| 的点必查。', keys: ['左右导数', '分段点'], examTypes: ['calc', 'proof'] },
       { id: 'p2-2', title: '复合函数与高阶求导', main: '导数与微分', tags: ['求导法则', '高阶导数'], core: '链式法则一层层剥；高阶导先找规律或用莱布尼茨公式。', keys: ['链式法则', '莱布尼茨公式'], examTypes: ['fill', 'calc'] },
       { id: 'p2-3', title: '隐函数与参数方程求导', main: '导数与微分', tags: ['隐函数与参数方程求导'], core: '隐函数两边对 x 求导后解 y′；参数方程 dy/dx=(dy/dt)/(dx/dt)。', keys: ['隐函数', '参数方程', '二阶导'], examTypes: ['calc'] },
-      { id: 'p2-4', title: '微分与近似', main: '导数与微分', tags: ['求导法则'], core: 'dy=f′(x)dx；近似计算 f(x0+Δx)≈f(x0)+f′(x0)Δx。', keys: ['微分', '线性近似'], examTypes: ['fill'] }
+      { id: 'p2-4', title: '微分与近似', main: '导数与微分', tags: ['求导法则', '导数应用'], core: 'dy=f′(x)dx；近似计算 f(x0+Δx)≈f(x0)+f′(x0)Δx。', keys: ['微分', '线性近似'], examTypes: ['fill'] }
     ]
   },
   {
@@ -70,7 +85,7 @@ const CHAPTERS = [
     id: 'c5', no: '第五章', title: '定积分及其应用', weight: 6,
     summary: '变限积分求导、对称性、反常积分是期末必考三件套。',
     points: [
-      { id: 'p5-1', title: '定积分的计算与性质', main: '积分', tags: ['定积分'], core: '牛顿-莱布尼茨公式是主干；分段函数、绝对值要拆区间。', keys: ['牛顿-莱布尼茨', '分段'], examTypes: ['fill', 'calc'] },
+      { id: 'p5-1', title: '定积分的计算与性质', main: '积分', tags: ['定积分', '对称性与周期性', '积分不等式'], core: '牛顿-莱布尼茨公式是主干；分段函数、绝对值要拆区间。', keys: ['牛顿-莱布尼茨', '分段'], examTypes: ['fill', 'calc'] },
       { id: 'p5-2', title: '变限积分求导', main: '积分', tags: ['变限积分'], core: 'd/dx ∫[a(x),b(x)] f = f(b)b′ - f(a)a′；被积函数含 x 时先把 x 提到积分号外。', keys: ['变限积分', '求导'], examTypes: ['calc', 'proof'] },
       { id: 'p5-3', title: '对称性与周期性', main: '积分', tags: ['对称性与周期性'], core: '奇函数在对称区间积分为 0；周期函数整周期积分相等。', keys: ['奇偶性', '周期'], examTypes: ['fill', 'calc'] },
       { id: 'p5-4', title: '反常积分敛散性', main: '积分', tags: ['反常积分'], core: '与 p 积分比较：∫1/x^p 在无穷区间 p>1 收敛，在 0 附近 p<1 收敛。', keys: ['p 积分', '比较判别'], examTypes: ['fill', 'calc'] },
@@ -116,15 +131,15 @@ const CHAPTERS = [
     summary: '判敛与幂级数展开，套路化程度高。',
     points: [
       { id: 'p10-1', title: '数项级数判敛', main: '级数', tags: ['数项级数', '收敛判别'], core: '先看通项是否趋于 0；正项级数用比值/根值/比较，交错级数用莱布尼茨。', keys: ['比值判别', '莱布尼茨', '绝对收敛'], examTypes: ['fill', 'calc'] },
-      { id: 'p10-2', title: '幂级数与展开', main: '级数', tags: ['幂级数', '函数展开'], core: '先求收敛半径，再逐项求导/积分求和函数；展开套 e^x、sin x、1/(1-x) 基本式。', keys: ['收敛半径', '逐项求导', '和函数'], examTypes: ['calc'] }
+      { id: 'p10-2', title: '幂级数与展开', main: '级数', tags: ['幂级数', '函数展开', '傅里叶级数'], core: '先求收敛半径，再逐项求导/积分求和函数；展开套 e^x、sin x、1/(1-x) 基本式。', keys: ['收敛半径', '逐项求导', '和函数'], examTypes: ['calc'] }
     ]
   },
   {
     id: 'c11', no: '第十一章', title: '微分方程', weight: 3,
     summary: '认类型选解法，最后别忘代初值。',
     points: [
-      { id: 'p11-1', title: '一阶微分方程', main: '微分方程', tags: ['一阶微分方程'], core: '可分离先分离；一阶线性用公式 y=e^{-∫P}(∫Qe^{∫P}dx+C)。', keys: ['可分离', '一阶线性', '常数变易'], examTypes: ['calc'] },
-      { id: 'p11-2', title: '二阶常系数线性方程', main: '微分方程', tags: ['二阶常系数方程'], core: '先解特征方程，再按右端项形式设特解；共振时乘 x。', keys: ['特征方程', '特解', '共振'], examTypes: ['calc'] }
+      { id: 'p11-1', title: '一阶微分方程', main: '微分方程', tags: ['一阶微分方程', '可降阶方程', '微分方程综合'], core: '可分离先分离；一阶线性用公式 y=e^{-∫P}(∫Qe^{∫P}dx+C)。', keys: ['可分离', '一阶线性', '常数变易'], examTypes: ['calc'] },
+      { id: 'p11-2', title: '二阶常系数线性方程', main: '微分方程', tags: ['二阶常系数方程', '欧拉方程', '微分方程综合'], core: '先解特征方程，再按右端项形式设特解；共振时乘 x。', keys: ['特征方程', '特解', '共振'], examTypes: ['calc'] }
     ]
   },
   {
@@ -154,30 +169,19 @@ function hashOffset(s, n) {
   return n ? h % n : 0;
 }
 
-function pickForPoint(point) {
-  const hust = problems.filter((p) => /华中科技大学/.test(String(p.source || '')));
-  const sortBy = (a, b) => sourceRank(a) - sourceRank(b) || String(a.code).localeCompare(String(b.code));
+/* 选题：**由题目反推考点**，而不是由考点去池子里抓题。
+   一个考点 tags 列表再全，也不可能枚举题库里的全部子标签（题库有 40 多个数学子标签），
+   按「考点 tags ← 题目 tags」匹配时只能靠「同主标签兜底」补位，补出来的就是隔壁考点的题
+   —— 2026-11-29 用户看到的「章节与题目完全不对应」正是这么来的。
 
-  const exact = hust.filter((p) => {
-    if (String(p.mainTag || '') !== point.main) return false;
-    const tags = Array.isArray(p.tags) ? p.tags : [];
-    return point.tags.some((t) => tags.includes(t));
-  }).sort(sortBy);
-
-  const picked = exact.slice(0, MAX_PER_POINT);
-  if (picked.length >= 3) return { picked: picked, exact: picked.length, fallback: 0 };
-
-  const have = new Set(picked.map((p) => p.code));
-  const pool = hust
-    .filter((p) => String(p.mainTag || '') === point.main && !have.has(p.code))
-    .sort(sortBy);
-  const need = Math.min(4, 6 - picked.length);
-  const start = hashOffset(point.id, Math.max(1, pool.length));
-  const extra = [];
-  for (let i = 0; i < pool.length && extra.length < need; i++) {
-    extra.push(pool[(start + i) % pool.length]);
-  }
-  return { picked: picked.concat(extra), exact: picked.length, fallback: extra.length };
+   现在的做法：
+     1. 按章收池子：题目 mainTag 必须等于本章某个考点声明的 main；
+     2. 逐题给本章所有考点打分（题目 tags ∩ 考点 tags 的个数），取分最高且 > 0 的那个；
+        一道题与本章任何考点都不沾边就不进本章 —— 宁可考点题少，也不跨考点乱配；
+     3. 同一考点内按「华科（B）> 华科（一）> 其他华科 > 题库精选」排序，取前 TARGET 道。
+   这样每道题都能回答「它为什么在这一章这一节」：因为它的标签就写着这个考点。 */
+function sortPool(list) {
+  return list.slice().sort((a, b) => sourceRank(a) - sourceRank(b) || String(a.code).localeCompare(String(b.code)));
 }
 
 const chapters = [];
@@ -185,10 +189,38 @@ const points = [];
 /* 同一道真题可能同时挂在多个考点下（补位时尤其常见）：
    按题目编号合并，points 取并集，避免 id 重复导致整个包校验失败。 */
 const questionMap = new Map();
+const seenFp = new Map();   // 题干指纹 → 保留的 code
 const report = [];
 
 for (const ch of CHAPTERS) {
   chapters.push({ id: ch.id, no: ch.no, title: ch.title, weight: ch.weight, summary: ch.summary });
+
+  const mains = new Set(ch.points.map((pt) => pt.main));
+  const pool = problems.filter((p) => mains.has(String(p.mainTag || '')));
+  const buckets = new Map(ch.points.map((pt) => [pt.id, []]));
+
+  /* 打分 + 配额均衡：分数高的优先，分数相同则给当前题少的考点。
+     不做均衡的话，同一主标签下两三个考点的 tags 高度重叠（多元函数微分、微分方程综合），
+     会全部落到第一个考点上，后面的考点永远 0 题。 */
+  for (const p of pool) {
+    const tags = Array.isArray(p.tags) ? p.tags : [];
+    let best = null;
+    let bestScore = 0;
+    let bestSize = Infinity;
+    for (const pt of ch.points) {
+      const score = tags.filter((t) => pt.tags.includes(t)).length;
+      if (!score) continue;
+      const size = buckets.get(pt.id).length;
+      if (score > bestScore || (score === bestScore && size < bestSize)) {
+        bestScore = score;
+        best = pt;
+        bestSize = size;
+      }
+    }
+    if (!best) continue;          // 与本章所有考点都不沾边：不塞进本章
+    buckets.get(best.id).push(p);
+  }
+
   for (const pt of ch.points) {
     points.push({
       id: pt.id,
@@ -198,13 +230,17 @@ for (const ch of CHAPTERS) {
       detail: pt.detail || '',
       keys: pt.keys,
       examTypes: pt.examTypes,
+      main: pt.main,
+      tags: pt.tags,
       frequency: pt.frequency || 4,
       traps: pt.traps || [],
       related: []
     });
-    const got = pickForPoint(pt);
-    const picked = got.picked;
-    report.push({ point: pt.id + ' ' + pt.title, count: picked.length, exact: got.exact, fallback: got.fallback });
+
+    const picked = sortPool(buckets.get(pt.id) || []).slice(0, TARGET);
+    const past = picked.filter((p) => /华中科技大学/.test(String(p.source || ''))).length;
+    report.push({ point: pt.id + ' ' + pt.title, count: picked.length, exact: past, fallback: picked.length - past });
+
     for (const p of picked) {
       const exists = questionMap.get(p.code);
       if (exists) {
@@ -217,18 +253,32 @@ for (const ch of CHAPTERS) {
       const isChoice = /选择题/.test(kindText) && /^[A-D]$/i.test(String(p.answer || '').trim());
       const type = isChoice ? 'single'
         : (/证明/.test(kindText) ? 'proof' : (/填空/.test(kindText) ? 'fill' : 'calc'));
+      /* 同一道题在库里可能有多份（换元积分那类重复题）：按题干指纹去重，
+         只留编号靠前的那份，否则包里会出现两道一模一样、id 却不同的题。 */
+      const fp = fpOf(p.statement);
+      if (fp && seenFp.has(fp)) {
+        const keep = seenFp.get(fp);
+        const q0 = questionMap.get(keep);
+        if (q0 && q0.points.indexOf(pt.id) < 0) q0.points.push(pt.id);
+        continue;
+      }
+      if (fp) seenFp.set(fp, p.code);
       questionMap.set(p.code, {
         id: 'q-' + p.code,
         type: type,
         chapter: ch.id,
         points: [pt.id],
         ref: p.code,
+        /* sig 是「重建后还能认人」的关键：题库每次从 batch 重建 code 都会重排，
+           只有 ref 的话整包指向别的题（2026-11-29 的事故）。 */
+        sig: fpOf(p.statement),
         source: p.source,
         difficulty: Math.max(1, Math.min(5, Math.round((Number(p.difficulty) || 6) / 3)))
       });
     }
   }
 }
+
 const questions = [...questionMap.values()];
 
 const pack = {
@@ -240,7 +290,7 @@ const pack = {
   year: '2026',
   term: '秋季学期',
   updatedAt: new Date().toISOString().slice(0, 10),
-  intro: '按微积分（B）上下册章节拆分考点，题目全部来自题库里的华科历年期中/期末真题（含微积分一与 B 卷），找类似题即命中真题。',
+  intro: '按微积分（B）上下册章节拆分考点，题目优先取题库里的华科历年期中/期末真题（含微积分一与 B 卷）；华科卷里没有对应题目的章节（重积分、曲线曲面积分、微分方程、幂级数）用题库同考点精选题补齐，每题来源如实标注。',
   exam: {
     durationMin: 120,
     totalPoints: 100,
@@ -252,7 +302,8 @@ const pack = {
     ]
   },
   sources: [
-    { kind: '真题', title: '华中科技大学 微积分（一）/（B）历年期中期末卷', note: '题库内 754 道，含 2024–2026 学年 B 卷' },
+    { kind: '真题', title: '华中科技大学 微积分（一）/（B）历年期中期末卷', note: '题库内 994 道，含 2024–2026 学年 B 卷' },
+    { kind: '题库', title: '同考点精选题（非华科卷）', note: '重积分 / 曲线曲面积分 / 微分方程 / 幂级数 等章节华科卷无题，从题库同主标签 + 同子标签的题补齐' },
     { kind: '教材', title: '《高等数学》（同济版）上下册', note: '章节顺序与 B 班教学大纲对齐' }
   ],
   chapters,
@@ -260,11 +311,39 @@ const pack = {
   questions
 };
 
+/* 硬断言：题目必须属于它被挂上去的那个考点的主标签。
+   这条断言比「引用是否命中题库」重要得多 —— 2026-11-29 就是 ref 全体漂移，
+   题目都还在库里（不报错），但章节内容全错位，靠引用存在性根本查不出来。 */
+const pointMain = new Map(points.map((p) => [p.id, p.main]));
+const codeToProblem = new Map(problems.map((p) => [p.code, p]));
+const misassigned = [];
+for (const q of questions) {
+  const p = codeToProblem.get(q.ref);
+  if (!p) { misassigned.push(q.id + '（题号不存在）'); continue; }
+  for (const pid of q.points) {
+    const want = pointMain.get(pid);
+    if (want && String(p.mainTag || '') !== want) {
+      misassigned.push(q.id + ' → ' + pid + ' 期望 ' + want + '，实际 ' + p.mainTag);
+    }
+  }
+}
+if (misassigned.length) {
+  console.error('✗ 章节与题目主标签不一致（' + misassigned.length + ' 处）：');
+  misassigned.slice(0, 10).forEach((m) => console.error('  · ' + m));
+  process.exit(1);
+}
+
+const emptyChapter = chapters.filter((c) => !questions.some((q) => q.chapter === c.id));
+if (emptyChapter.length) {
+  console.error('✗ 有章节一道题都没有：' + emptyChapter.map((c) => c.title).join('、'));
+  process.exit(1);
+}
+
 const missing = report.filter((r) => r.count === 0);
 const exactTotal = report.reduce((s, r) => s + r.exact, 0);
 const fallbackTotal = report.reduce((s, r) => s + r.fallback, 0);
 console.log('考点 ' + report.length + ' 个 → 挂题 ' + questions.length + ' 道'
-  + '（精确命中 ' + exactTotal + '，同章补位 ' + fallbackTotal + '）');
+  + '（华科真题 ' + exactTotal + '，题库同考点补充 ' + fallbackTotal + '）');
 console.log('零命中考点 ' + missing.length + (missing.length ? '：' + missing.map((m) => m.point).join('、') : ''));
 report.sort((a, b) => b.count - a.count).slice(0, 6)
   .forEach((r) => console.log('  ' + r.point + ' → ' + r.count + ' 题'));
