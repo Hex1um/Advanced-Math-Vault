@@ -95,7 +95,8 @@
     "title": "2006 数学一 · 解答题",
     "statement": "(本题满分 9 分)\n\n已知非齐次线性方程组 $\\left\\{ \\begin{array}{l} x_{1} + x_{2} + x_{3} + x_{4} = -1, \\\\ 4x_{1} + 3x_{2} + 5x_{3} - x_{4} = -1, \\\\ ax_{1} + x_{2} + 3x_{3} + bx_{4} = 1 \\end{array} \\right.$ 有3个线性无关的解.\n\n（I）证明方程组系数矩阵 $\\mathbf{A}$ 的秩 $r(A) = 2$\n（Ⅱ）求 $a,b$ 的值及方程组的通解",
     "tags": [
-      "微分方程综合"
+      "线性方程组",
+      "矩阵运算"
     ],
     "thinking": 6,
     "difficulty": 7,
@@ -104,7 +105,7 @@
     "hints": [],
     "answer": "",
     "solution": "（I）令 $\\mathbf{A} = \\begin{pmatrix} 1 & 1 & 1 & 1 \\\\ 4 & 3 & 5 & -1 \\\\ a & 1 & 3 & b \\end{pmatrix}, \\mathbf{X} = \\begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \\\\ x_4 \\end{bmatrix}, \\mathbf{b} = \\begin{pmatrix} -1 \\\\ -1 \\\\ 1 \\end{pmatrix}$ ，原方程组可表示为 $\\mathbf{AX} = \\mathbf{b}$ .\n\n因为 $\\mathbf{A}$ 至少有两行不成比例，所以 $r(A)\\geqslant 2$\n\n设 $\\alpha_{1},\\alpha_{2},\\alpha_{3}$ 为 $AX = b$ 的三个线性无关解，则 $\\alpha_{1} - \\alpha_{2},\\alpha_{1} - \\alpha_{3}$ 为 $AX = 0$ 的两个解.令 $k_{1}(\\pmb{\\alpha}_{1} - \\pmb{\\alpha}_{2}) + k_{2}(\\pmb{\\alpha}_{1} - \\pmb{\\alpha}_{3}) = 0$ ，则 $(k_{1} + k_{2})\\pmb{\\alpha}_{1} - k_{1}\\pmb{\\alpha}_{2} - k_{2}\\pmb{\\alpha}_{3} = 0$ ，因为 $\\alpha_{1},\\alpha_{2},\\alpha_{3}$ 线性无关，所以 $k_{1} = k_{2} = 0$ ，从而 $\\alpha_{1} - \\alpha_{2},\\alpha_{1} - \\alpha_{3}$ 线性无关，即 $AX = 0$ 至少有两个线性无关解，于是 $4 - r(A)\\geqslant 2$ 或 $r(A)\\leqslant 2$ ，故 $r(A) = 2$\n\n（Ⅱ）方法一 $\\overline{\\mathbf{A}} = \\begin{pmatrix} 1 & 1 & 1 & 1 \\\\ 4 & 3 & 5 & -1 \\\\ a & 1 & 3 & b \\end{pmatrix} \\rightarrow \\begin{pmatrix} 1 & 1 & 1 & 1 \\\\ 0 & -1 & 1 & -5 \\\\ 0 & 1 - a & 3 - a & b - a \\end{pmatrix} \\rightarrow 1 + a,$\n\n因为 $r(\\mathbf{A}) = r(\\overline{\\mathbf{A}}) = 2$ ，所以 $\\frac{-1}{1 - a} = \\frac{1}{3 - a} = \\frac{-5}{b - a} = \\frac{3}{1 + a}$ 解得 $a = 2, b = -3$\n\n由 $\\overline{\\mathbf{A}}\\rightarrow \\left( \\begin{array}{cccccc}1 & 1 & 1 & 1 & -1\\\\ 0 & -1 & 1 & -5 & 3\\\\ 0 & 0 & 0 & 0 & 0 \\end{array} \\right)\\rightarrow \\left( \\begin{array}{cccccc}1 & 1 & 1 & 1 & -1\\\\ 0 & 1 & -1 & 5 & -3\\\\ 0 & 0 & 0 & 0 & 0 \\end{array} \\right)\\rightarrow \\left( \\begin{array}{cccccc}1 & 0 & 2 & -4 & 2\\\\ 0 & 1 & -1 & 5 & -3\\\\ 0 & 0 & 0 & 0 & 0 \\end{array} \\right),$\n\n得原方程的通解为 $X = C_{1}\\left[ \\begin{array}{c} - 2\\\\ 1\\\\ 1\\\\ 0 \\end{array} \\right] + C_{2}\\left[ \\begin{array}{c}4\\\\ -5\\\\ 0\\\\ 1 \\end{array} \\right] + \\left[ \\begin{array}{c}2\\\\ -3\\\\ 0\\\\ 0 \\end{array} \\right](C_{1},C_{2}$ 为任意常数）.\n\n方法二 因为 $r(\\mathbf{A}) = 2$ ，所以 $\\mathbf{A}$ 的所有三阶子式都为零.\n\n由 $\\left| \\begin{array}{lll}1 & 1 & 1\\\\ 4 & 3 & 5\\\\ a & 1 & 3 \\end{array} \\right| = 0,\\left| \\begin{array}{lll}1 & 1 & 1\\\\ 3 & 5 & -1\\\\ 1 & 3 & b \\end{array} \\right| = 0$ 得 $a = 2,b = -3.$\n\n由 $\\overline{\\mathbf{A}} = \\begin{pmatrix} 1 & 1 & 1 & 1 \\\\ 4 & 3 & 5 & -1 \\\\ 2 & 1 & 3 & -3 \\end{pmatrix} \\to \\begin{pmatrix} 1 & 1 & 1 & 1 \\\\ 0 & -1 & 1 & -5 \\\\ 0 & -1 & 1 & -5 \\end{pmatrix} \\to \\begin{pmatrix} 1 & 1 & 1 & 1 \\\\ 0 & 1 & -1 & 5 \\\\ 0 & 0 & 0 & 0 \\end{pmatrix}$\n\n$$\n\\rightarrow \\left(\\begin{array}{c c c c c}1&0&2&- 4&2\\\\0&1&- 1&5&- 3\\\\0&0&0&0&0\\end{array}\\right),\n$$\n\n得原方程组的通解为 $\\mathbf{X} = k_{1}\\left[ \\begin{array}{c} - 2\\\\ 1\\\\ 1\\\\ 0 \\end{array} \\right] + k_{2}\\left[ \\begin{array}{c}4\\\\ -5\\\\ 0\\\\ 1 \\end{array} \\right] + \\left[ \\begin{array}{c}2\\\\ -3\\\\ 0\\\\ 0 \\end{array} \\right](k_{1},k_{2}$ 为任意常数）.\n\n方法点评：设 $\\mathbf{A}$ 为 $m\\times n$ 矩阵，若 $r(A) = r(A\\vdots b)$ 时， $AX = b$ 有解.\n\n若 $r(\\mathbf{A}) = r$ ，则 $\\mathbf{AX} = \\mathbf{0}$ 的基础解系含 $n - r(\\mathbf{A})$ 个解向量，但 $\\mathbf{AX} = \\mathbf{b}$ 线性无关的解向量组所含解向量的个数最多含 $n - r(\\mathbf{A}) + 1$ 个.",
-    "mainTag": "微分方程"
+    "mainTag": "线性代数"
   },
   {
     "title": "2006 数学一 · 解答题",
@@ -710,7 +711,8 @@
     "title": "2008 数学一 · 填空题",
     "statement": "设 $A$ 为 2 阶矩阵, $\\alpha_{1}, \\alpha_{2}$ 为线性无关的 2 维列向量, $A\\alpha_{1} = 0, A\\alpha_{2} = 2\\alpha_{1} + \\alpha_{2}$ , 则 $A$ 的非零特征值为",
     "tags": [
-      "等价无穷小"
+      "特征值与特征向量",
+      "矩阵运算"
     ],
     "thinking": 5,
     "difficulty": 5,
@@ -719,7 +721,7 @@
     "hints": [],
     "answer": "1",
     "solution": "方法一 令 $P = (\\pmb{\\alpha}_1, \\pmb{\\alpha}_2)$ ，因为 $\\pmb{\\alpha}_1, \\pmb{\\alpha}_2$ 线性无关，所以 $P$ 可逆.\n\n由 $\\mathbf{A}\\mathbf{P} = (\\mathbf{A}\\pmb{\\alpha}_{1},\\mathbf{A}\\pmb{\\alpha}_{2}) = (\\mathbf{0},2\\pmb{\\alpha}_{1} + \\pmb{\\alpha}_{2}) = \\mathbf{P}\\left( \\begin{array}{cc}0 & 2\\\\ 0 & 1 \\end{array} \\right)$ 得 $\\pmb{P}^{-1}\\pmb {A}\\pmb {P} = \\left( \\begin{array}{ll}0 & 2\\\\ 0 & 1 \\end{array} \\right)$ 即 $\\mathbf{A}\\sim \\left( \\begin{array}{ll}0 & 2\\\\ 0 & 1 \\end{array} \\right)$ 于是 $|\\lambda E - A| = \\left| \\begin{array}{ll}\\lambda & \\lambda -2\\\\ 0 & \\lambda -1 \\end{array} \\right| = \\lambda (\\lambda -1) = 0$ ，得 $\\mathbf{A}$ 的非零特征值为 $\\lambda = 1$\n\n方法二 由 $A\\pmb{\\alpha}_{1} = \\mathbf{0} = 0\\pmb{\\alpha}_{1}$ ，得 $\\lambda_1 = 0$ 为 $\\mathbf{A}$ 的一个特征值.\n\n又由 $A\\alpha_{1} = 0$ ， $A\\alpha_{2} = 2\\alpha_{1} + \\alpha_{2}$ ，得 $A(2\\alpha_{1} + \\alpha_{2}) = 1(2\\alpha_{1} + \\alpha_{2})$ ，注意到 $2\\alpha_{1} + \\alpha_{2}$ 为非零向量，从而 $\\lambda_{2} = 1$ 为 $A$ 的另一个特征值，故 $A$ 的非零特征值为1.\n\n方法点评：求矩阵 $\\mathbf{A}$ 的特征值通常有三种方法：\n\n（1）公式法，即通过 $|\\lambda E - A| = 0$ 求特征值，但前提是矩阵已知；\n(2) 定义法, 即令 $AX = \\lambda X$ , 利用所给矩阵关系等式求特征值;\n（3）关联矩阵法，即通过 $P^{-1}AP = B$ 得 $\\mathbf{A}\\sim \\mathbf{B}$ ，从而得 $\\mathbf{A},\\mathbf{B}$ 的特征值相同，求 $\\pmb{B}$ 的特征值即可得 $\\mathbf{A}$ 的特征值.",
-    "mainTag": "极限与连续"
+    "mainTag": "线性代数"
   },
   {
     "title": "2008 数学一 · 填空题",
@@ -832,7 +834,8 @@
     "title": "2008 数学一 · 解答题",
     "statement": "(本题满分 12 分)\n\n设 $n$ 元线性方程组 $\\mathbf{A}\\mathbf{x} = \\mathbf{b}$ ，其中\n\n$$\n\\boldsymbol {A} = \\left( \\begin{array}{c c c c c} 2 a & 1 & & & \\\\ a ^ {2} & 2 a & 1 & & \\\\ & \\ddots & \\ddots & \\ddots & \\\\ & & a ^ {2} & 2 a & 1 \\\\ & & & a ^ {2} & 2 a \\end{array} \\right), \\quad \\boldsymbol {x} = \\left( \\begin{array}{c} x _ {1} \\\\ x _ {2} \\\\ \\vdots \\\\ x _ {n} \\end{array} \\right), \\quad \\boldsymbol {b} = \\left( \\begin{array}{c} 1 \\\\ 0 \\\\ \\vdots \\\\ 0 \\end{array} \\right).\n$$\n\n(I) 证明行列式 $|\\mathbf{A}| = (n + 1)a^{n}$ ;\n（Ⅱ）当 $a$ 为何值时，该方程组有唯一解，并求 $x_{1}$\n（Ⅲ）当 $a$ 为何值时，该方程组有无穷多解，并求通解",
     "tags": [
-      "微分方程综合"
+      "行列式",
+      "线性方程组"
     ],
     "thinking": 6,
     "difficulty": 7,
@@ -841,7 +844,7 @@
     "hints": [],
     "answer": "",
     "solution": "（I）方法一 数学归纳法\n\n当 $n = 1$ 时， $\\left|\\mathbf{A}\\right| = D_{1} = 2a$ ，结论显然成立；\n\n设当 $n = k$ 时， $\\left|\\mathbf{A}\\right| = D_k = (k + 1)a^k$\n\n当 $n = k + 1$ 时， $\\left|\\mathbf{A}\\right| = D_{k + 1} = 2aD_k - a^2 D_{k - 1} = 2a(k + 1)a^k -ka^{k + 1}$\n\n$$\n= 2 (k + 1) a ^ {k + 1} - k a ^ {k + 1} = (k + 2) a ^ {k + 1},\n$$\n\n由数学归纳法，对一切的自然数 $n$ ，有 $\\mid A\\mid = (n + 1)a^n$\n\n方法二 $|\\mathbf{A}| = \\left| \\begin{array}{ccccc}2a & 1 & 0 & \\dots & 0\\\\ a^2 & 2a & 1 & \\dots & 0\\\\ 0 & a^2 & 2a & \\dots & 0\\\\ \\vdots & \\vdots & \\vdots & & \\vdots \\\\ 0 & 0 & 0 & \\dots & 1\\\\ 0 & 0 & 0 & \\dots & 2a \\end{array} \\right| = \\left| \\begin{array}{ccccc}2a & 1 & 0 & \\dots & 0\\\\ 0 & \\frac{3a}{2} & 1 & \\dots & 0\\\\ 0 & a^2 & 2a & \\dots & 0\\\\ \\vdots & \\vdots & \\vdots & & \\vdots \\\\ 0 & 0 & 0 & \\dots & 1\\\\ 0 & 0 & 0 & \\dots & 2a \\end{array} \\right|$\n\n$$\n= \\dots = \\left| \\begin{array}{c c c c c} 2 a & 1 & 0 & \\dots & 0 \\\\ 0 & \\frac {3 a}{2} & 1 & \\dots & 0 \\\\ 0 & 0 & \\frac {4 a}{3} & \\dots & 0 \\\\ \\vdots & \\vdots & \\vdots & & \\vdots \\\\ 0 & 0 & 0 & \\dots & 1 \\\\ 0 & 0 & 0 & \\dots & \\frac {(n + 1) a}{n} \\end{array} \\right| = (n + 1) a ^ {n}.\n$$\n\n方法三 令 $D_{n} = |\\mathbf{A}|$ ，将 $D_{n}$ 按第一列展开，得 $D_{n} = 2aD_{n - 1} - a^{2}D_{n - 2}$\n\n从而 $D_{n} - aD_{n - 1} = a(D_{n - 1} - aD_{n - 2})$ ，由递推关系得\n\n$$\nD _ {n} - a D _ {n - 1} = a \\left(D _ {n - 1} - a D _ {n - 2}\\right) = \\dots = a ^ {n - 2} \\left(D _ {2} - a D _ {1}\\right) = a ^ {n},\n$$\n\n于是 $D_{n} = aD_{n - 1} + a^{n} = a(aD_{n - 2} + a^{n - 1}) + a^{n} = a^{2}D_{n - 2} + 2a^{n}$\n\n$$\n= \\dots = a ^ {n - 1} D _ {1} + (n - 1) a ^ {n} = (n + 1) a ^ {n}.\n$$\n\n（Ⅱ）当 $r(\\mathbf{A}) = n$ 或 $|\\mathbf{A}| \\neq 0$ ，即 $a \\neq 0$ 时，方程组有唯一解，\n\n由 $D_{1} = \\left| \\begin{array}{ccccc}1 & 1 & 0 & \\dots & 0\\\\ 0 & 2a & 1 & \\dots & 0\\\\ 0 & a^{2} & 2a & \\dots & 0\\\\ \\vdots & \\vdots & \\vdots & & \\vdots \\\\ 0 & 0 & 0 & \\dots & 2a \\end{array} \\right| = na^{n - 1}$ ，得 $x_{1} = \\frac{D_{1}}{D} = \\frac{n}{(n + 1)a}.$\n\n（Ⅲ）当 $r(\\mathbf{A}) < n$ 或 $|\\mathbf{A}| = 0$ ，即 $a = 0$ 时，方程组 $\\mathbf{AX} = \\mathbf{b}$ 有无数个解，\n\n由 $\\overline{\\mathbf{A}} = \\begin{bmatrix} 0 & 1 & 0 & \\dots & 0 & 1 \\\\ 0 & 0 & 1 & \\dots & 0 & 0 \\\\ \\vdots & \\vdots & \\vdots & & \\vdots & \\vdots \\\\ 0 & 0 & 0 & \\dots & 1 & 0 \\\\ 0 & 0 & 0 & \\dots & 0 & 0 \\end{bmatrix}$ , 得通解为 $\\mathbf{X} = C\\begin{bmatrix} 1 \\\\ 0 \\\\ 0 \\\\ \\vdots \\\\ 0 \\end{bmatrix} + \\begin{bmatrix} 0 \\\\ 1 \\\\ 0 \\\\ \\vdots \\\\ 0 \\end{bmatrix}$ (C为任意常数).\n\n方法点评：本题需要特别注意三对角行列式的计算方法，通常三对角行列式的计算方法有按行（或列）展开、归纳法等.",
-    "mainTag": "微分方程"
+    "mainTag": "线性代数"
   },
   {
     "title": "2008 数学一 · 解答题",
@@ -1899,7 +1902,8 @@
     "title": "2011 数学一 · 解答题",
     "statement": "(本题满分 11 分)\n\n设 $A$ 为3阶实对称矩阵， $A$ 的秩为2，且\n\n$$\n\\boldsymbol {A} \\left( \\begin{array}{c c} 1 & 1 \\\\ 0 & 0 \\\\ - 1 & 1 \\end{array} \\right) = \\left( \\begin{array}{c c} - 1 & 1 \\\\ 0 & 0 \\\\ 1 & 1 \\end{array} \\right).\n$$\n\n(I)求 $\\mathbf{A}$ 的所有特征值与特征向量；\n（Ⅱ）求矩阵 $A$",
     "tags": [
-      "等价无穷小"
+      "特征值与特征向量",
+      "矩阵运算"
     ],
     "thinking": 6,
     "difficulty": 7,
@@ -1908,13 +1912,14 @@
     "hints": [],
     "answer": "",
     "solution": "（I）由 $r(\\mathbf{A}) = 2 < 3$ ，得 $\\left|\\mathbf{A}\\right| = 0$ ，于是 $\\lambda_{1} = 0$ 为 $\\mathbf{A}$ 的一个特征值.\n\n又由已知条件，得 $A\\left( \\begin{array}{l}1\\\\ 0\\\\ -1 \\end{array} \\right) = -\\left( \\begin{array}{l}1\\\\ 0\\\\ -1 \\end{array} \\right),A\\left( \\begin{array}{l}1\\\\ 0\\\\ 1 \\end{array} \\right) = \\left( \\begin{array}{l}1\\\\ 0\\\\ 1 \\end{array} \\right)$ 根据特征值与特征向量的定义得 $\\lambda_{2} = -1$ 为 $\\mathbf{A}$ 的特征值，其对应的特征向量为 $\\xi_{2} = \\left( \\begin{array}{l}1\\\\ 0\\\\ -1 \\end{array} \\right)$\n\n$\\lambda_{3} = 1$ 为 $\\mathbf{A}$ 的特征值，其对应的特征向量为 $\\xi_{3} = \\begin{pmatrix} 1 \\\\ 0 \\\\ 1 \\end{pmatrix}$ .\n\n令 $\\xi_{1} = \\begin{pmatrix} x_{1}\\\\ x_{2}\\\\ x_{3} \\end{pmatrix}$ 为 $\\lambda_1 = 0$ 对应的一个特征向量，由实对称矩阵不同特征值对应的特征向量正\n\n交得 $\\left\\{ \\begin{array}{l} \\xi_1^{\\mathrm{T}} \\xi_2 = 0, \\\\ \\xi_1^{\\mathrm{T}} \\xi_3 = 0, \\end{array} \\right.$ 即 $\\left\\{ \\begin{array}{l} x_1 - x_3 = 0, \\\\ x_1 + x_3 = 0, \\end{array} \\right.$ 基础解系为 $\\xi_1 = \\binom{0}{1}$ , 即 $\\xi_1 = \\binom{0}{1}$ 为 $\\lambda_1 = 0$ 对应的一个特征向量. 故 $A$ 的特征值为 $\\lambda_1 = 0, \\lambda_2 = -1, \\lambda_3 = 1$ , 其对应的所有特征向量为 $C_1 \\xi_1, C_2 \\xi_2, C_3 \\xi_3 (C_1, C_2, C_3$ 为不为零的任意常数).\n\n（Ⅱ）方法一 令 $P = (\\xi_{1},\\xi_{2},\\xi_{3}) = \\begin{pmatrix} 0 & 1 & 1\\\\ 1 & 0 & 0\\\\ 0 & -1 & 1 \\end{pmatrix}$ ，由 $P^{-1}AP = \\begin{pmatrix} 0 & 0 & 0\\\\ 0 & -1 & 0\\\\ 0 & 0 & 1 \\end{pmatrix}$ ，得\n\n$$\n\\mathbf {A} = \\mathbf {P} \\left( \\begin{array}{c c c} 0 & 0 & 0 \\\\ 0 & - 1 & 0 \\\\ 0 & 0 & 1 \\end{array} \\right) \\mathbf {P} ^ {- 1} = \\left( \\begin{array}{c c c} 0 & 0 & 1 \\\\ 0 & 0 & 0 \\\\ 1 & 0 & 0 \\end{array} \\right).\n$$\n\n方法二 由 $A(\\xi_1, \\xi_2, \\xi_3) = (A\\xi_1, A\\xi_2, A\\xi_3) = (0, -\\xi_2, \\xi_3)$ ，得\n\n$$\n\\mathbf {A} = (\\mathbf {0}, - \\xi_ {2}, \\xi_ {3}) (\\xi_ {1}, \\xi_ {2}, \\xi_ {3}) ^ {- 1} = \\left( \\begin{array}{c c c} 0 & - 1 & 1 \\\\ 0 & 0 & 0 \\\\ 0 & 1 & 1 \\end{array} \\right) \\left( \\begin{array}{c c c} 0 & 1 & 1 \\\\ 1 & 0 & 0 \\\\ 0 & - 1 & 1 \\end{array} \\right) ^ {- 1} = \\left( \\begin{array}{c c c} 0 & 0 & 1 \\\\ 0 & 0 & 0 \\\\ 1 & 0 & 0 \\end{array} \\right).\n$$\n\n方法点评：本题注重考查特征值与特征向量的定义，很多考生忽视了定义而不知道本题所给已知条件如何解读。事实上求特征值常用方法有：\n\n（1）公式法，即由 $|\\lambda E - A| = 0$ 求出特征值；\n\n（2）定义法，即令 $AX = \\lambda X$ ，根据矩阵的关系式，求出矩阵 $\\mathbf{A}$ 的特征值；\n\n（3）关联矩阵法，即找矩阵 $\\pmb{B}$ ，使得 $P^{-1}AP = B$ ，即 $\\mathbf{A}\\sim \\mathbf{B}$ ，从而 $|\\lambda E - A| = |\\lambda E - B|$ ，于是求出 $\\mathbf{A}$ 的特征值.\n\n求特征向量常用方法有：\n\n（1）设 $\\lambda_0$ 为 $\\mathbf{A}$ 的特征值，则属于 $\\lambda_0$ 的特征向量为 $(\\lambda_0 E - A) X = 0$ 的非零解；\n\n（2）定义法，满足 $AX = \\lambda_0X$ 的非零 $X$ 即为 $\\lambda_0$ 对应的特征向量；\n\n（3）利用矩阵关系求特征向量，如 $A^{-1}\\pmb {\\alpha} = \\lambda_0\\pmb{\\alpha}$ ，则 $\\pmb{\\alpha}$ 为 $\\mathbf{A}$ 的属于特征值 $\\frac{1}{\\lambda_0}$ 的特征向量.",
-    "mainTag": "极限与连续"
+    "mainTag": "线性代数"
   },
   {
     "title": "2011 数学一 · 解答题",
     "statement": "(本题满分 11 分)\n\n设随机变量 $X$ 与 $Y$ 的概率分布分别为\n\n<table><tr><td>X</td><td>0</td><td>1</td></tr><tr><td>P</td><td>1/3</td><td>2/3</td></tr></table>\n\n<table><tr><td>Y</td><td>-1</td><td>0</td><td>1</td></tr><tr><td>P</td><td>1/3</td><td>1/3</td><td>1/3</td></tr></table>\n\n且 $P\\{X^2 = Y^2\\} = 1$\n\n(I) 求二维随机变量 $(X, Y)$ 的概率分布；\n（Ⅱ）求 $Z = XY$ 的概率分布；\n(III) 求 $X$ 与 $Y$ 的相关系数 $\\rho_{XY}$ .",
     "tags": [
-      "等价无穷小"
+      "多维随机变量",
+      "数字特征"
     ],
     "thinking": 6,
     "difficulty": 7,
@@ -1923,7 +1928,7 @@
     "hints": [],
     "answer": "",
     "solution": "（I）由 $P\\{X^2 = Y^2\\} = 1$ ，得 $P\\{X^2 \\neq Y^2\\} = 0$\n\n于是 $P\\{X = 0,Y = -1\\} = P\\{X = 0,Y = 1\\} = P\\{X = 1,Y = 0\\} = 0$\n\n故 $(X,Y)$ 的联合分布律为\n\n<table><tr><td rowspan=\"2\">X</td><td colspan=\"3\">Y</td></tr><tr><td>-1</td><td>0</td><td>1</td></tr><tr><td>0</td><td>0</td><td>1/3</td><td>0</td></tr><tr><td>1</td><td>1/3</td><td>0</td><td>1/3</td></tr></table>\n\n（Ⅱ） $Z = XY$ 的可能取值为 $-1,0,1$ ，且\n\n$$\nP \\{Z = - 1 \\} = P \\{X = 1, Y = - 1 \\} = \\frac {1}{3},\n$$\n\n$$\n\\begin{array}{l} P \\{Z = 0 \\} = P \\{X = 0, Y = - 1 \\} + P \\{X = 0, Y = 0 \\} + \\\\ P \\{X = 0, Y = 1 \\} + P \\{X = 1, Y = 0 \\} \\\\ = \\frac {1}{3}, \\\\ \\end{array}\n$$\n\n$P\\{Z = 1\\} = 1 - P\\{Z = -1\\} - P\\{Z = 0\\} = \\frac{1}{3}$ , 则 $Z$ 的分布律为 $Z \\sim \\left( \\begin{array}{ccc} -1 & 0 & 1 \\\\ \\frac{1}{3} & \\frac{1}{3} & \\frac{1}{3} \\end{array} \\right)$ .\n\n（Ⅲ）由 $E(X) = \\frac{2}{3}, E(Y) = 0, E(XY) = E(Z) = 0,$\n\n得 $\\operatorname{Cov}(X, Y) = E(XY) - E(X)E(Y) = 0$ ，于是 $\\rho_{XY} = 0$",
-    "mainTag": "极限与连续"
+    "mainTag": "概率统计"
   },
   {
     "title": "2011 数学一 · 解答题",
@@ -2605,7 +2610,8 @@
     "title": "2013 数学一 · 解答题",
     "statement": "(本题满分 11 分)\n\n设二次型 $f(x_{1},x_{2},x_{3}) = 2(a_{1}x_{1} + a_{2}x_{2} + a_{3}x_{3})^{2} + (b_{1}x_{1} + b_{2}x_{2} + b_{3}x_{3})^{2}$ ，记\n\n$$\n\\boldsymbol {\\alpha} = \\left( \\begin{array}{c} a _ {1} \\\\ a _ {2} \\\\ a _ {3} \\end{array} \\right), \\qquad \\boldsymbol {\\beta} = \\left( \\begin{array}{c} b _ {1} \\\\ b _ {2} \\\\ b _ {3} \\end{array} \\right).\n$$\n\n(I) 证明二次型 $f$ 对应的矩阵为 $2\\alpha \\alpha^{\\mathrm{T}} + \\beta \\beta^{\\mathrm{T}}$ ;\n(II) 若 $\\alpha, \\beta$ 正交且均为单位向量，证明 $f$ 在正交变换下的标准形为 $2y_{1}^{2} + y_{2}^{2}$ .",
     "tags": [
-      "定积分"
+      "二次型",
+      "矩阵运算"
     ],
     "thinking": 6,
     "difficulty": 7,
@@ -2614,7 +2620,7 @@
     "hints": [],
     "answer": "",
     "solution": "$(\\mathrm{I})E(X) = \\int_{-\\infty}^{+\\infty}xf(x)\\mathrm{d}x = \\int_{0}^{+\\infty}\\frac{\\theta^{2}}{x^{2}}\\mathrm{e}^{-\\frac{\\theta}{x}}\\mathrm{d}x$\n\n$$\n= - \\theta \\int_ {0} ^ {+ \\infty} \\mathrm {e} ^ {- \\frac {\\theta}{x}} \\mathrm {d} \\left(\\frac {\\theta}{x}\\right) \\frac {\\frac {\\theta}{x} = t}{- \\theta \\int_ {+ \\infty} ^ {0} \\mathrm {e} ^ {- t} \\mathrm {d} t} = \\theta \\int_ {0} ^ {+ \\infty} \\mathrm {e} ^ {- t} \\mathrm {d} t = \\theta ,\n$$\n\n令 $E(X) = \\overline{X}$ ，则参数 $\\theta$ 的矩估计量为 $\\hat{\\theta} = \\overline{X}$\n\n（Ⅱ）最大似然函数 $L(\\theta) = f(x_{1};\\theta)f(x_{2};\\theta)\\dots f(x_{n};\\theta)$\n\n$$\n= \\frac {\\theta^ {2 n}}{\\left(x _ {1} x _ {2} \\cdots x _ {n}\\right) ^ {3}} \\mathrm {e} ^ {- \\theta \\left(\\frac {1}{x _ {1}} + \\frac {1}{x _ {2}} + \\dots + \\frac {1}{x _ {n}}\\right)} \\left(x _ {i} > 0, i = 1, 2, \\dots , n\\right),\n$$\n\n$$\n\\ln L (\\theta) = 2 n \\ln \\theta - 3 \\sum_ {i = 1} ^ {n} \\ln x _ {i} - \\theta \\sum_ {i = 1} ^ {n} \\frac {1}{x _ {i}},\n$$\n\n由 $\\frac{\\mathrm{d}}{\\mathrm{d}\\theta}\\ln L(\\theta) = \\frac{2n}{\\theta} -\\sum_{i = 1}^{n}\\frac{1}{x_i} = 0$ ，得 $\\theta$ 的最大似然估计值为 $\\hat{\\theta} = \\frac{2n}{\\sum_{i = 1}^{n}\\frac{1}{x_i}}$\n\n最大似然估计量为 $\\hat{\\theta} = \\frac{2n}{\\sum_{i=1}^{n} \\frac{1}{X_i}}$",
-    "mainTag": "积分"
+    "mainTag": "线性代数"
   },
   {
     "title": "2013 数学一 · 解答题",
@@ -2943,7 +2949,8 @@
     "title": "2014 数学一 · 解答题",
     "statement": "(本题满分11分)\n\n设 $\\mathbf{A} = \\begin{pmatrix} 1 & -2 & 3 & -4 \\\\ 0 & 1 & -1 & 1 \\\\ 1 & 2 & 0 & -3 \\end{pmatrix}, \\mathbf{E}$ 为3阶单位矩阵.\n\n(I) 求方程组 $Ax = 0$ 的一个基础解系；\n(II) 求满足 $AB = E$ 的所有矩阵 $\\mathbf{B}$ .",
     "tags": [
-      "微分方程综合"
+      "线性方程组",
+      "矩阵运算"
     ],
     "thinking": 6,
     "difficulty": 7,
@@ -2952,7 +2959,7 @@
     "hints": [],
     "answer": "",
     "solution": "$(\\mathrm{I})\\mathbf{A} = \\begin{pmatrix} 1 & -2 & 3 & -4 \\\\ 0 & 1 & -1 & 1 \\\\ 1 & 2 & 0 & -3 \\end{pmatrix} \\rightarrow \\begin{pmatrix} 1 & -2 & 3 & -4 \\\\ 0 & 1 & -1 & 1 \\\\ 0 & 4 & -3 & 1 \\end{pmatrix} \\rightarrow \\begin{pmatrix} 1 & -2 & 3 & -4 \\\\ 0 & 1 & -1 & 1 \\\\ 0 & 0 & 1 & -3 \\end{pmatrix}$\n\n$$\n\\rightarrow \\left(\\begin{array}{c c c c}1&- 2&0&5\\\\0&1&0&- 2\\\\0&0&1&- 3\\end{array}\\right)\\rightarrow \\left(\\begin{array}{c c c c}1&0&0&1\\\\0&1&0&- 2\\\\0&0&1&- 3\\end{array}\\right),\n$$\n\n则方程组 $\\mathbf{A}\\mathbf{X} = \\mathbf{0}$ 的一个基础解系为 $\\xi = (-1,2,3,1)^{\\mathrm{T}}$\n\n（Ⅱ）方法一\n\n由 $(\\mathbf{A}:\\mathbf{E}) = \\begin{pmatrix} 1 & -2 & 3 & -4 & 1 & 0 & 0 \\\\ 0 & 1 & -1 & 1 & 0 & 1 & 0 \\\\ 1 & 2 & 0 & -3 & 0 & 0 & 1 \\end{pmatrix} \\to \\begin{pmatrix} 1 & -2 & 3 & -4 & 1 & 0 & 0 \\\\ 0 & 1 & -1 & 1 & 0 & 1 & 0 \\\\ 0 & 4 & -3 & 1 & -1 & 0 & 1 \\end{pmatrix}$\n\n$$\n\\begin{array}{l} \\rightarrow \\left(\\begin{array}{c c c c c c c}1&- 2&3&- 4&1&0&0\\\\0&1&- 1&1&0&1&0\\\\0&0&1&- 3&- 1&- 4&1\\end{array}\\right)\\rightarrow \\left(\\begin{array}{c c c c c c c}1&- 2&0&5&4&1 2&- 3\\\\0&1&0&- 2&- 1&- 3&1\\\\0&0&1&- 3&- 1&- 4&1\\end{array}\\right) \\\\ \\rightarrow \\left(\\begin{array}{c c c c c c c}1&0&0&1&2&6&- 1\\\\0&1&0&- 2&- 1&- 3&1\\\\0&0&1&- 3&- 1&- 4&1\\end{array}\\right), \\\\ \\end{array}\n$$\n\n得 $\\pmb{B} = \\begin{bmatrix} 2 - k_1 & 6 - k_2 & -k_3 - 1 \\\\ 2k_1 - 1 & 2k_2 - 3 & 2k_3 + 1 \\\\ 3k_1 - 1 & 3k_2 - 4 & 3k_3 + 1 \\\\ k_1 & k_2 & k_3 \\end{bmatrix} (k_1, k_2, k_3$ 为任意常数）.\n\n方法二 令 $\\pmb{B} = (\\pmb{X}_1, \\pmb{X}_2, \\pmb{X}_3)$ ， $\\pmb{E} = (e_1, e_2, e_3)$\n\n则 $\\mathbf{AB} = \\mathbf{E}$ 等价于 $\\mathbf{AX}_1 = \\mathbf{e}_1$ ， $\\mathbf{AX}_2 = \\mathbf{e}_2$ ， $\\mathbf{AX}_3 = \\mathbf{e}_3$\n\n方程组 $\\mathbf{A}\\mathbf{X}_1 = \\mathbf{e}_1$ 的通解为\n\n$$\n\\pmb {X} _ {1} = k _ {1} \\left[ \\begin{array}{c} {- 1} \\\\ {2} \\\\ {3} \\\\ {1} \\end{array} \\right] + \\left[ \\begin{array}{c} {2} \\\\ {- 1} \\\\ {- 1} \\\\ {0} \\end{array} \\right] = \\left[ \\begin{array}{c} {- k _ {1} + 2} \\\\ {2 k _ {1} - 1} \\\\ {3 k _ {1} - 1} \\\\ {k _ {1}} \\end{array} \\right] (k _ {1} \\text {为 任 意 常 数}),\n$$\n\n方程组 $\\mathbf{A}\\mathbf{X}_2 = \\mathbf{e}_2$ 的通解为\n\n$$\n\\pmb {X} _ {2} = k _ {2} \\left[ \\begin{array}{c} {- 1} \\\\ {2} \\\\ {3} \\\\ {1} \\end{array} \\right] + \\left[ \\begin{array}{c} {6} \\\\ {- 3} \\\\ {- 4} \\\\ {0} \\end{array} \\right] = \\left[ \\begin{array}{c} {- k _ {2} + 6} \\\\ {2 k _ {2} - 3} \\\\ {3 k _ {2} - 4} \\\\ {k _ {2}} \\end{array} \\right] (k _ {2} \\text {为 任 意 常 数}),\n$$\n\n方程组 $\\mathbf{A}\\mathbf{X}_3 = \\mathbf{e}_3$ 的通解为\n\n$$\n\\pmb {X} _ {3} = k _ {3} \\left[ \\begin{array}{c} {- 1} \\\\ {2} \\\\ {3} \\\\ {1} \\end{array} \\right] + \\left[ \\begin{array}{c} {- 1} \\\\ {1} \\\\ {1} \\\\ {0} \\end{array} \\right] = \\left[ \\begin{array}{c} {- k _ {3} - 1} \\\\ {2 k _ {3} + 1} \\\\ {3 k _ {3} + 1} \\\\ {k _ {3}} \\end{array} \\right] (k _ {3} \\text {为 任 意 常 数}),\n$$\n\n故 $\\pmb{B} = \\begin{bmatrix} -k_{1} + 2 & -k_{2} + 6 & -k_{3} - 1\\\\ 2k_{1} - 1 & 2k_{2} - 3 & 2k_{3} + 1\\\\ 3k_{1} - 1 & 3k_{2} - 4 & 3k_{3} + 1\\\\ k_{1} & k_{2} & k_{3} \\end{bmatrix} (k_{1},k_{2},k_{3}$ 为任意常数）.\n\n方法三\n\n令 $\\mathbf{B} = \\begin{bmatrix} x_{1} & x_{2} & x_{3}\\\\ x_{4} & x_{5} & x_{6}\\\\ x_{7} & x_{8} & x_{9}\\\\ x_{10} & x_{11} & x_{12} \\end{bmatrix}$ ，由 $\\mathbf{AB} = \\mathbf{E}$ 得 $x_{1} - x_{4} + 3x_{7} - 4x_{10} = 1,$ $x_{2} - 2x_{5} + 3x_{8} - 4x_{11} = 0,$ $x_{3} - 2x_{6} + 3x_{9} - 4x_{12} = 0,$ $x_{4} - x_{7} + x_{10} = 0,$ $x_{5} - x_{8} + x_{11} = 1,$ $x_{6} - x_{9} + x_{12} = 0,$ $x_{1} + 2x_{4} - 3x_{10} = 0,$ $x_{2} + 2x_{5} - 3x_{11} = 0,$ $x_{3} + 2x_{6} - 3x_{12} = 1,$\n\n解得 $\\begin{bmatrix} x_{1}\\\\ x_{4}\\\\ x_{7}\\\\ x_{10} \\end{bmatrix} = k_{1}\\begin{bmatrix} -1\\\\ 2\\\\ 3\\\\ 1 \\end{bmatrix} + \\begin{bmatrix} 2\\\\ -1\\\\ -1\\\\ 0 \\end{bmatrix} = \\begin{bmatrix} -k_{1} + 2\\\\ 2k_{1} - 1\\\\ 3k_{1} - 1\\\\ k_{1} \\end{bmatrix},$\n\n$$\n\\left[ \\begin{array}{l} x _ {2} \\\\ x _ {5} \\\\ x _ {8} \\\\ x _ {1 1} \\end{array} \\right] = k _ {2} \\left[ \\begin{array}{c} - 1 \\\\ 2 \\\\ 3 \\\\ 1 \\end{array} \\right] + \\left[ \\begin{array}{l} 6 \\\\ - 3 \\\\ - 4 \\\\ 0 \\end{array} \\right] = \\left[ \\begin{array}{l} - k _ {2} + 6 \\\\ 2 k _ {2} - 3 \\\\ 3 k _ {2} - 4 \\\\ k _ {2} \\end{array} \\right],\n$$\n\n$$\n\\left[ \\begin{array}{l} x _ {3} \\\\ x _ {6} \\\\ x _ {9} \\\\ x _ {1 2} \\end{array} \\right] = k _ {3} \\left[ \\begin{array}{c} - 1 \\\\ 2 \\\\ 3 \\\\ 1 \\end{array} \\right] + \\left[ \\begin{array}{c} - 1 \\\\ 1 \\\\ 1 \\\\ 0 \\end{array} \\right] = \\left[ \\begin{array}{l} - k _ {3} - 1 \\\\ 2 k _ {3} + 1 \\\\ 3 k _ {3} + 1 \\\\ k _ {3} \\end{array} \\right],\n$$\n\n故 $\\pmb{B} = \\left[ \\begin{array}{ccc} - k_{1} + 2 & -k_{2} + 6 & -k_{3} - 1\\\\ 2k_{1} - 1 & 2k_{2} - 3 & 2k_{3} + 1\\\\ 3k_{1} - 1 & 3k_{2} - 4 & 3k_{3} + 1\\\\ k_{1} & k_{2} & k_{3} \\end{array} \\right](k_{1},k_{2},k_{3}$ 为任意常数）.\n\n方法点评：求未知矩阵一般有如下三种情形：\n\n（1）矩阵方程经过化简得 $AX = B$ 或 $XA = B$ ，其中 $\\mathbf{A}$ 可逆，则 $X = A^{-1}B$ 或 $X = BA^{-1}$\n\n（2）矩阵方程经过化简得 $AX = B$ ，其中 $\\mathbf{A}$ 不可逆或 $\\mathbf{A}$ 不是方阵，则一般将 $AX = B$ 拆成几个方程组，求每个方程组的通解，将通解合成矩阵 $X$\n\n（3）矩阵对角化法\n\n设 $\\mathbf{A}$ 的特征值为 $\\lambda_1, \\lambda_2, \\dots, \\lambda_n$ ，其对应的线性无关的特征向量为 $\\alpha_1, \\alpha_2, \\dots, \\alpha_n$\n\n令 $\\pmb{P} = (\\pmb{\\alpha}_{1},\\pmb{\\alpha}_{2},\\dots ,\\pmb{\\alpha}_{n}),\\pmb{P}$ 可逆，且 $\\pmb{P}^{-1}\\pmb {A}\\pmb{P} = \\left[ \\begin{array}{cccc}\\lambda_{1} & 0 & \\dots & 0\\\\ 0 & \\lambda_{2} & \\dots & 0\\\\ \\vdots & \\vdots & & \\vdots \\\\ 0 & 0 & \\dots & \\lambda_{n} \\end{array} \\right],$\n\n于是 $\\mathbf{A} = \\mathbf{P}\\left[ \\begin{array}{cccc}\\lambda_{1} & 0 & \\dots & 0\\\\ 0 & \\lambda_{2} & \\dots & 0\\\\ \\vdots & \\vdots & & \\vdots \\\\ 0 & 0 & \\dots & \\lambda_{n} \\end{array} \\right]\\mathbf{P}^{-1}.$\n\n（21）【证明】\n\n令 $\\mathbf{A} = \\begin{bmatrix} 1 & 1 & \\dots & 1\\\\ 1 & 1 & \\dots & 1\\\\ \\vdots & \\vdots & & \\vdots \\\\ 1 & 1 & \\dots & 1 \\end{bmatrix}$ ， $\\pmb {B} = \\left[ \\begin{array}{cccc}0 & \\dots & 0 & 1\\\\ 0 & \\dots & 0 & 2\\\\ \\vdots & & \\vdots & \\vdots \\\\ 0 & \\dots & 0 & n \\end{array} \\right]$\n\n由 $|\\lambda E - A| = 0$ 得 $\\mathbf{A}$ 的特征值为 $\\lambda_{1} = \\dots = \\lambda_{n - 1} = 0, \\lambda_{n} = n$\n\n由 $|\\lambda \\pmb {E} - \\pmb {B}| = 0$ 得 $\\pmb{B}$ 的特征值为 $\\lambda_1 = \\dots = \\lambda_{n - 1} = 0,\\lambda_n = n$\n\n因为 $A^{\\mathrm{T}} = A$ ，所以 $\\mathbf{A}$ 可对角化；\n\n因为 $r(0\\pmb {E} - \\pmb {B}) = r(\\pmb {B}) = 1$ ，所以 $\\pmb{B}$ 可对角化，\n\n因为 $\\mathbf{A},\\mathbf{B}$ 特征值相同且都可对角化，所以 $A\\sim B$\n\n方法点评：本题考查矩阵相似.\n\n设 $A, B$ 为两个 $n$ 阶矩阵，若 $A \\sim B$ ，则 $A, B$ 的特征值相同；反之，若 $A, B$ 的特征值相同，两矩阵不一定相似，即特征值相同是两个矩阵相似的必要而非充分条件。\n\n注意如下结论：\n\n（1）若 $A, B$ 特征值相同，且 $A, B$ 都可相似对角化，则 $A \\sim B$ ；\n\n（2）若 $A, B$ 特征值相同，但 $A, B$ 中一个可相似对角化，另一个不可相似对角化，则两矩阵一定不相似.",
-    "mainTag": "微分方程"
+    "mainTag": "线性代数"
   },
   {
     "title": "2014 数学一 · 解答题",

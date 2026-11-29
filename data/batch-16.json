@@ -157,7 +157,8 @@
     "title": "1997 数学一 · 解答题",
     "statement": "设 $a_1 = 2, a_{n+1} = \\frac{1}{2}\\left(a_n + \\frac{1}{a_n}\\right) (n = 1, 2, \\dots)$ , 证明:\n\n(1) $\\lim_{n\\to \\infty}a_n$ 存在；\n(2) 级数 $\\sum_{n=1}^{\\infty}\\left(\\frac{a_{n}}{a_{n+1}}-1\\right)$ 收敛.\n\n# 七、(本题共2小题，第(1)小题5分，第(2)小题6分，满分11分)\n\n(1) 设 $\\pmb{B}$ 是秩为 2 的 $5 \\times 4$ 矩阵, $\\pmb{\\alpha}_{1} = (1,1,2,3)^{\\mathrm{T}}, \\pmb{\\alpha}_{2} = (-1,1,4,-1)^{\\mathrm{T}}, \\pmb{\\alpha}_{3} = (5,-1,-8,9)^{\\mathrm{T}}$ 是齐次线性方程组 $\\pmb{Bx} = \\mathbf{0}$ 的解向量, 求 $\\pmb{Bx} = \\mathbf{0}$ 的解空间的一个标准正交基.\n(2) 已知 $\\pmb{\\xi} = \\begin{pmatrix} 1 \\\\ 1 \\\\ -1 \\end{pmatrix}$ 是矩阵 $\\mathbf{A} = \\begin{pmatrix} 2 & -1 & 2 \\\\ 5 & a & 3 \\\\ -1 & b & -2 \\end{pmatrix}$ 的一个特征向量.\n\n（I）试确定参数 $a, b$ 及特征向量 $\\pmb{\\xi}$ 所对应的特征值；\n\n（Ⅱ）问 $\\mathbf{A}$ 能否相似于对角阵?说明理由.",
     "tags": [
-      "数项级数"
+      "特征值与特征向量",
+      "线性方程组"
     ],
     "thinking": 7,
     "difficulty": 7,
@@ -166,7 +167,7 @@
     "hints": [],
     "answer": "",
     "solution": "（I）由 $\\left( \\begin{array}{rrr}2 & -1 & 2\\\\ 5 & a & 3\\\\ -1 & b & -2 \\end{array} \\right)\\left( \\begin{array}{l}1\\\\ 1\\\\ -1 \\end{array} \\right) = \\lambda \\left( \\begin{array}{l}1\\\\ 1\\\\ -1 \\end{array} \\right)$ 得 $\\left\\{ \\begin{array}{l} - 1 = \\lambda ,\\\\ a + 2 = \\lambda ,\\\\ b + 1 = -\\lambda , \\end{array} \\right.$\n\n解得 $a = -3, b = 0$ ，特征向量 $\\xi$ 对应的特征值为 $\\lambda = -1$ .\n\n（Ⅱ） $\\left|\\lambda E - A\\right| = \\left| \\begin{array}{ccc}\\lambda -2 & 1 & -2\\\\ -5 & \\lambda +3 & -3\\\\ 1 & 0 & \\lambda +2 \\end{array} \\right| = (\\lambda +1)^3 = 0$ 得 $\\lambda_{1} = \\lambda_{2} = \\lambda_{3} = -1$\n\n$$\n- \\boldsymbol {E} - \\boldsymbol {A} = \\left(\\begin{array}{c c c}- 3&1&- 2\\\\- 5&2&- 3\\\\1&0&1\\end{array}\\right)\\rightarrow \\left(\\begin{array}{c c c}1&0&1\\\\0&1&1\\\\0&0&0\\end{array}\\right),\n$$\n\n因为 $r(-\\mathbf{E} - \\mathbf{A}) = 2$ ，所以 $\\mathbf{A}$ 不可相似对角化\n\n八、\n\n(1)【证明】 显然 $\\pmb {B} = \\pmb {E}(i,j)\\pmb{A}$ 且 $|\\pmb {E}(i,j)| = -1$\n\n因为 $\\mathbf{A}$ 可逆，所以 $|\\mathbf{A}| \\neq 0$\n\n于是 $|\\pmb {B}| = -|\\pmb {A}|\\neq 0$ ，故 $\\pmb{B}$ 可逆",
-    "mainTag": "级数"
+    "mainTag": "线性代数"
   },
   {
     "title": "1997 数学一 · 解答题",
@@ -1488,7 +1489,8 @@
     "title": "2001 数学一 · 解答题",
     "statement": "已知3阶矩阵 $A$ 与3维向量 $\\pmb{x}$ ，使得向量组 $x,Ax,A^2 x$ 线性无关，且满足\n\n$$\n\\boldsymbol {A} ^ {3} \\boldsymbol {x} = 3 \\boldsymbol {A} \\boldsymbol {x} - 2 \\boldsymbol {A} ^ {2} \\boldsymbol {x}.\n$$\n\n(1) 记 $P = (x, Ax, A^2 x)$ , 求 3 阶矩阵 $\\pmb{B}$ , 使 $A = PBP^{-1}$ ;\n(2) 计算行列式 $|A + E|$ .",
     "tags": [
-      "微分方程综合"
+      "行列式",
+      "矩阵运算"
     ],
     "thinking": 6,
     "difficulty": 7,
@@ -1497,7 +1499,7 @@
     "hints": [],
     "answer": "",
     "solution": "（I）由 $\\mathbf{A}\\mathbf{P} = (\\mathbf{A}\\mathbf{x},\\mathbf{A}^2\\mathbf{x},\\mathbf{A}^3\\mathbf{x}) = (\\mathbf{A}\\mathbf{x},\\mathbf{A}^2\\mathbf{x},3\\mathbf{A}\\mathbf{x} - 2\\mathbf{A}^2\\mathbf{x}) = \\mathbf{P}\\left( \\begin{array}{ccc}0 & 0 & 0\\\\ 1 & 0 & 3\\\\ 0 & 1 & -2 \\end{array} \\right) = \\mathbf{PB}$ ，\n\n得 $\\mathbf{A} = \\mathbf{P}\\mathbf{B}\\mathbf{P}^{-1}$ ，其中 $\\pmb {B} = \\left( \\begin{array}{lll}0 & 0 & 0\\\\ 1 & 0 & 3\\\\ 0 & 1 & -2 \\end{array} \\right).$\n\n（Ⅱ）由 $|\\lambda \\pmb {E} - \\pmb {B}| = \\left| \\begin{array}{ccc}\\lambda & 0 & 0\\\\ -1 & \\lambda & -3\\\\ 0 & -1 & \\lambda +2 \\end{array} \\right| = (\\lambda +3)\\lambda (\\lambda -1) = 0,$\n\n得 $\\pmb{B}$ 的特征值为 $\\lambda_{1} = -3, \\lambda_{2} = 0, \\lambda_{3} = 1$\n\n因为 $\\mathbf{A} \\sim \\mathbf{B}$ , 所以 $\\mathbf{A}$ 的特征值为 $\\lambda_{1} = -3, \\lambda_{2} = 0, \\lambda_{3} = 1$ , 于是 $\\mathbf{A} + \\mathbf{E}$ 的特征值为 $\\mu_{1} = -2$ , $\\mu_{2} = 1, \\mu_{3} = 2$ , 故 $|\\mathbf{A} + \\mathbf{E}| = -4$ .\n\n方法点评：求矩阵的特征值通常有如下三个方法：\n\n（1）定义法，即令 $AX = \\lambda X(X\\neq 0)$ ，通过矩阵满足的方程求出矩阵的特征值.\n\n【例】设 $\\mathbf{A}$ 为方阵，且 $A^2 = 2A$ ，求 $\\mathbf{A}$ 的特征值.\n\n【解】令 $AX = \\lambda X$ ，由 $A^2 = 2A$ 得 $(\\lambda^2 - 2\\lambda)X = 0$ ，因为 $X \\neq 0$ ，所以 $\\lambda = 0$ 或 $\\lambda = 2$\n\n（2）公式法，即通过特征方程 $|\\lambda E - A| = 0$ 求出特征值.\n（3）关联矩阵法，即若 $\\mathbf{A}\\sim \\mathbf{B}$ ，则 $|\\lambda E - A| = |\\lambda E - B|$ ，从而 $\\mathbf{A},\\mathbf{B}$ 特征值相同.",
-    "mainTag": "微分方程"
+    "mainTag": "线性代数"
   },
   {
     "title": "2001 数学一 · 解答题",
@@ -1747,7 +1749,8 @@
     "title": "2002 数学一 · 解答题",
     "statement": "(1) 验证函数 $y(x) = 1 + \\frac{x^3}{3!} + \\frac{x^6}{6!} + \\frac{x^9}{9!} + \\dots + \\frac{x^{3n}}{(3n)!} + \\dots (-\\infty < x < +\\infty)$ 满足微分方程 $y'' + y' + y = e^x$ ;\n(2) 利用 (1) 的结果求幂级数 $\\sum_{n=0}^{\\infty} \\frac{x^{3n}}{(3n)!}$ 的和函数.",
     "tags": [
-      "数项级数"
+      "二阶常系数方程",
+      "微分方程综合"
     ],
     "thinking": 6,
     "difficulty": 7,
@@ -1756,7 +1759,7 @@
     "hints": [],
     "answer": "",
     "solution": "因为级数 $\\sum_{n=0}^{\\infty} \\frac{x^{3n}}{(3n)!}$ 的收敛半径为 $R = +\\infty$ ，所以其收敛域为 $(- \\infty, +\\infty)$ .\n\n（I）由 $y^\\prime (x) = \\frac{x^2}{2!} +\\frac{x^5}{5!} +\\frac{x^8}{8!} +\\dots +\\frac{x^{3n - 1}}{(3n - 1)!} +\\dots ,$\n\n$$\n\\begin{array}{l} y ^ {\\prime \\prime} (x) = x + \\frac {x ^ {4}}{4 !} + \\frac {x ^ {7}}{7 !} + \\dots + \\frac {x ^ {3 n - 2}}{(3 n - 2) !} + \\dots , \\\\ y ^ {\\prime \\prime} (x) = 1 + \\frac {x ^ {3}}{3 !} + \\frac {x ^ {6}}{6 !} + \\dots + \\frac {x ^ {3 n - 3}}{(3 n - 3) !} + \\dots , \\\\ \\end{array}\n$$\n\n得 $y^{\\prime \\prime} + y^{\\prime} + y = 1 + x + \\frac{x^{2}}{2!} +\\frac{x^{3}}{3!} +\\frac{x^{4}}{4!} +\\dots +\\frac{x^{n}}{n!} +\\dots = \\mathrm{e}^{x}$\n\n（Ⅱ）令 $y(x) = \\sum_{n = 0}^{\\infty}\\frac{x^{3n}}{(3n)!}$ ，由(1）得 $y(x)$ 满足 $y'' + y' + y = \\mathrm{e}^x$\n\n$y^{\\prime \\prime} + y^{\\prime} + y = 0$ 的特征方程为 $\\lambda^2 +\\lambda +1 = 0$ ，特征根为 $\\lambda_{1,2} = -\\frac{1}{2}\\pm \\frac{\\sqrt{3}}{2}\\mathrm{i},$\n\n$y^{\\prime \\prime} + y^{\\prime} + y = 0$ 的通解为 $y = \\mathrm{e}^{-\\frac{x}{2}}\\left(C_1\\cos \\frac{\\sqrt{3}}{2} x + C_2\\sin \\frac{\\sqrt{3}}{2} x\\right)$\n\n又 $y^{\\prime \\prime} + y^{\\prime} + y = \\mathrm{e}^{x}$ 有特解 $y = \\frac{1}{3}\\mathrm{e}^{x}$ ，故 $y^{\\prime \\prime} + y^{\\prime} + y = \\mathrm{e}^{x}$ 的通解为\n\n$$\ny = \\mathrm {e} ^ {- \\frac {x}{2}} \\left(C _ {1} \\cos \\frac {\\sqrt {3}}{2} x + C _ {2} \\sin \\frac {\\sqrt {3}}{2} x\\right) + \\frac {1}{3} \\mathrm {e} ^ {x}.\n$$\n\n由 $y(0) = 1, y'(0) = 0$ 得 $C_1 = \\frac{2}{3}, C_2 = 0$ 故 $\\sum_{n=0}^{\\infty} \\frac{x^{3n}}{(3n)!}$ 的和函数为\n\n$$\ny (x) = \\frac {2}{3} \\mathrm {e} ^ {- \\frac {x}{2}} \\cos \\frac {\\sqrt {3}}{2} x + \\frac {1}{3} \\mathrm {e} ^ {x} (- \\infty <   x <   + \\infty).\n$$",
-    "mainTag": "级数"
+    "mainTag": "微分方程"
   },
   {
     "title": "2002 数学一 · 解答题",
@@ -1792,7 +1795,8 @@
     "title": "2002 数学一 · 解答题",
     "statement": "设 $A, B$ 为同阶方阵，\n\n（1）如果 $A, B$ 相似，试证 $A, B$ 的特征多项式相等\n(2) 举一个 2 阶方阵的例子说明 (1) 的逆命题不成立.\n(3) 当 $A, B$ 均为实对称矩阵时, 试证 (1) 的逆命题成立.",
     "tags": [
-      "等价无穷小"
+      "特征值与特征向量",
+      "矩阵运算"
     ],
     "thinking": 6,
     "difficulty": 7,
@@ -1801,7 +1805,7 @@
     "hints": [],
     "answer": "",
     "solution": "（I）设 $A\\sim B$ ，则存在可逆矩阵 $\\pmb{P}$ ，使得 $P^{-1}AP = B$\n\n于是 $|\\lambda \\pmb {E} - \\pmb {B}| = |\\lambda \\pmb {E} - \\pmb{P}^{-1}\\pmb {A}\\pmb {P}| = |\\lambda \\pmb{P}^{-1}\\pmb {P} - \\pmb{P}^{-1}\\pmb {A}\\pmb{P}|$\n\n$$\n= | \\boldsymbol {P} ^ {- 1} | | \\lambda \\boldsymbol {E} - \\boldsymbol {A} | | \\boldsymbol {P} | = | \\lambda \\boldsymbol {E} - \\boldsymbol {A} |.\n$$\n\n（Ⅱ）令 $\\mathbf{A} = \\begin{pmatrix} 0 & 0 \\\\ 0 & 0 \\end{pmatrix}, \\mathbf{B} = \\begin{pmatrix} 0 & 1 \\\\ 0 & 0 \\end{pmatrix}$ ，显然 $|\\lambda \\mathbf{E} - \\mathbf{A}| = |\\lambda \\mathbf{E} - \\mathbf{B}| = \\lambda^2$ .\n\n因为 $r(\\mathbf{A}) = 0 \\neq r(\\mathbf{B}) = 1$ ，所以 $\\mathbf{A}$ 与 $\\mathbf{B}$ 不相似\n\n（Ⅲ）设 $\\mathbf{A}^{\\mathrm{T}} = \\mathbf{A},\\mathbf{B}^{\\mathrm{T}} = \\mathbf{B}$\n\n若 $|\\lambda E - A| = |\\lambda E - B|$ ，则 $\\mathbf{A},\\mathbf{B}$ 有相同的特征值，设为 $\\lambda_1,\\lambda_2,\\dots ,\\lambda_n$\n\n因为 $\\mathbf{A},\\mathbf{B}$ 可对角化，所以存在可逆矩阵 $P_{1},P_{2}$ ，使得\n\n$$\n\\pmb {P} _ {1} ^ {- 1} \\pmb {A} \\pmb {P} _ {1} = \\left[ \\begin{array}{c c c c} \\lambda_ {1} & 0 & \\dots & 0 \\\\ 0 & \\lambda_ {2} & \\dots & 0 \\\\ \\vdots & \\vdots & & \\vdots \\\\ 0 & 0 & \\dots & \\lambda_ {n} \\end{array} \\right], \\quad \\pmb {P} _ {2} ^ {- 1} \\pmb {B} \\pmb {P} _ {2} = \\left[ \\begin{array}{c c c c} \\lambda_ {1} & 0 & \\dots & 0 \\\\ 0 & \\lambda_ {2} & \\dots & 0 \\\\ \\vdots & \\vdots & & \\vdots \\\\ 0 & 0 & \\dots & \\lambda_ {n} \\end{array} \\right],\n$$\n\n从而 $P_{1}^{-1}AP_{1} = P_{2}^{-1}BP_{2}$ 或 $(P_{1}P_{2}^{-1})^{-1}AP_{1}P_{2}^{-1} = B$ ，令 $P = P_{1}P_{2}^{-1}$ ，则 $P^{-1}AP = B$ ，即 $A\\sim B$",
-    "mainTag": "极限与连续"
+    "mainTag": "线性代数"
   },
   {
     "title": "2002 数学一 · 解答题",
@@ -2114,7 +2118,8 @@
     "title": "2003 数学一 · 解答题",
     "statement": "设矩阵 $A = \\begin{pmatrix} 3 & 2 & 2\\\\ 2 & 3 & 2\\\\ 2 & 2 & 3 \\end{pmatrix}$ , $P = \\begin{pmatrix} 0 & 1 & 0\\\\ 1 & 0 & 1\\\\ 0 & 0 & 1 \\end{pmatrix}$ , $B = P^{-1}A^{*}P$ , 求 $B + 2E$ 的特征值与特征向量, 其中 $A^{*}$ 为 $A$ 的伴随矩阵, $E$ 为3阶单位矩阵.",
     "tags": [
-      "等价无穷小"
+      "特征值与特征向量",
+      "矩阵运算"
     ],
     "thinking": 6,
     "difficulty": 7,
@@ -2123,7 +2128,7 @@
     "hints": [],
     "answer": "",
     "solution": "方法一 $|\\mathbf{A}| = \\begin{vmatrix} 3 & 2 & 2\\\\ 2 & 3 & 2\\\\ 2 & 2 & 3 \\end{vmatrix} = 7,$\n\n$$\n\\text {由} \\left(\\begin{array}{c c c c c c}3&2&2&1&0&0\\\\2&3&2&0&1&0\\\\2&2&3&0&0&1\\end{array}\\right)\\rightarrow \\left(\\begin{array}{c c c c c c}1&1&1&\\frac {1}{7}&\\frac {1}{7}&\\frac {1}{7}\\\\0&1&0&- \\frac {2}{7}&\\frac {5}{7}&- \\frac {2}{7}\\\\0&0&1&- \\frac {2}{7}&- \\frac {2}{7}&\\frac {5}{7}\\end{array}\\right)\\rightarrow \\left(\\begin{array}{c c c c c c}1&0&0&\\frac {5}{7}&- \\frac {2}{7}&- \\frac {2}{7}\\\\0&1&0&- \\frac {2}{7}&\\frac {5}{7}&- \\frac {2}{7}\\\\0&0&1&- \\frac {2}{7}&- \\frac {2}{7}&\\frac {5}{7}\\end{array}\\right)\n$$\n\n得 $\\mathbf{A}^{*} = |\\mathbf{A}| \\mathbf{A}^{-1} = \\begin{pmatrix} 5 & -2 & -2 \\\\ -2 & 5 & -2 \\\\ -2 & -2 & 5 \\end{pmatrix}$ ,\n\n由 $\\left( \\begin{array}{ccccc}0 & 1 & 0 & 1 & 0 & 0\\\\ 1 & 0 & 1 & 0 & 1 & 0\\\\ 0 & 0 & 1 & 0 & 0 & 1 \\end{array} \\right)\\to \\left( \\begin{array}{ccccc}1 & 0 & 1 & 0 & 1 & 0\\\\ 0 & 1 & 0 & 1 & 0 & 0\\\\ 0 & 0 & 1 & 0 & 0 & 1 \\end{array} \\right)\\to \\left( \\begin{array}{ccccc}1 & 0 & 0 & 0 & 1 & -1\\\\ 0 & 1 & 0 & 1 & 0 & 0\\\\ 0 & 0 & 1 & 0 & 0 & 1 \\end{array} \\right),$\n\n得 $P^{-1} = \\begin{pmatrix} 0 & 1 & -1 \\\\ 1 & 0 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ ,\n\n于是 $\\pmb {B} = \\pmb{P}^{-1}\\pmb{A}^{*}\\pmb {P} = \\left( \\begin{array}{rrr}0 & 1 & -1\\\\ 1 & 0 & 0\\\\ 0 & 0 & 1 \\end{array} \\right)\\left( \\begin{array}{rrr}5 & -2 & -2\\\\ -2 & 5 & -2\\\\ -2 & -2 & 5 \\end{array} \\right)\\left( \\begin{array}{rrr}0 & 1 & 0\\\\ 1 & 0 & 1\\\\ 0 & 0 & 1 \\end{array} \\right) = \\left( \\begin{array}{rrr}7 & 0 & 0\\\\ -2 & 5 & -4\\\\ -2 & -2 & 3 \\end{array} \\right),$\n\n$$\n\\boldsymbol {B} + 2 \\boldsymbol {E} = \\left( \\begin{array}{c c c} 9 & 0 & 0 \\\\ - 2 & 7 & - 4 \\\\ - 2 & - 2 & 5 \\end{array} \\right).\n$$\n\n由 $|\\lambda E - (B + 2E)| = \\left| \\begin{array}{ccc}\\lambda -9 & 0 & 0\\\\ 2 & \\lambda -7 & 4\\\\ 2 & 2 & \\lambda -5 \\end{array} \\right| = (\\lambda -3)(\\lambda -9)^{2} = 0,$\n\n得 $\\pmb{B} + 2\\pmb{E}$ 的特征值为 $\\lambda_1 = 3, \\lambda_2 = \\lambda_3 = 9$\n\n当 $\\lambda_{1} = 3$ 时，解方程组 $[3E - (B + 2E)]X = 0$\n\n由 $3\\pmb {E} - (\\pmb {B} + 2\\pmb {E}) = \\left( \\begin{array}{rrr} - 6 & 0 & 0\\\\ 2 & -4 & 4\\\\ 2 & 2 & -2 \\end{array} \\right)\\rightarrow \\left( \\begin{array}{rrr}1 & 0 & 0\\\\ 0 & 1 & -1\\\\ 0 & 0 & 0 \\end{array} \\right),$ 得 $\\pmb {B} + 2\\pmb{E}$ 的属于特征值 $\\lambda_1 = 3$\n\n的特征向量为 $\\pmb{\\xi}_{1} = \\begin{pmatrix} 0 \\\\ 1 \\\\ 1 \\end{pmatrix}$\n\n当 $\\lambda_{2} = \\lambda_{3} = 9$ 时，解方程组 $[9\\mathbf{E} - (\\mathbf{B} + 2\\mathbf{E})]\\mathbf{X} = \\mathbf{0}$\n\n由 $9\\pmb {E} - (\\pmb {B} + 2\\pmb {E}) = \\left( \\begin{array}{lll}0 & 0 & 0\\\\ 2 & 2 & 4\\\\ 2 & 2 & 4 \\end{array} \\right)\\rightarrow \\left( \\begin{array}{lll}1 & 1 & 2\\\\ 0 & 0 & 0\\\\ 0 & 0 & 0 \\end{array} \\right),$ 得 $\\pmb {B} + 2\\pmb{E}$ 的属于特征值 $\\lambda_{2} = \\lambda_{3} = 9$ 的线\n\n性无关的特征向量为 $\\pmb{\\xi}_{2} = \\left( \\begin{array}{c} - 1\\\\ 1\\\\ 0 \\end{array} \\right),\\pmb{\\xi}_{3} = \\left( \\begin{array}{c} - 2\\\\ 0\\\\ 1 \\end{array} \\right).$\n\n故 $B + 2E$ 的特征值为 $\\lambda_{1} = 3, \\lambda_{2} = \\lambda_{3} = 9$ ，属于 $\\lambda_{1} = 3$ 的全部特征向量为 $k_{1}\\xi_{1}(k_{1}$ 为任意非零常数）；属于 $\\lambda_{2} = \\lambda_{3} = 9$ 的全部特征向量为 $k_{2}\\xi_{2} + k_{3}\\xi_{3}(k_{2},k_{3}$ 为不全为零的任意常数）.\n\n方法二 由 $|\\lambda E - A| = \\left| \\begin{array}{ccc}\\lambda -3 & -2 & -2\\\\ -2 & \\lambda -3 & -2\\\\ -2 & -2 & \\lambda -3 \\end{array} \\right| = (\\lambda -1)^{2}(\\lambda -7) = 0$ 得矩阵 $\\mathbf{A}$ 的特\n\n征值为 $\\lambda_{1} = \\lambda_{2} = 1, \\lambda_{3} = 7$\n\n$\\lambda_{1} = \\lambda_{2} = 1$ 代入 $(\\lambda E - A)X = 0$\n\n由 $\\pmb {E} - \\pmb {A}\\rightarrow \\left( \\begin{array}{lll}1 & 1 & 1\\\\ 0 & 0 & 0\\\\ 0 & 0 & 0 \\end{array} \\right)$ 得 $\\mathbf{A}$ 的属于 $\\lambda_1 = \\lambda_2 = 1$ 的线性无关的特征向量为\n\n$$\n\\boldsymbol {\\alpha} _ {1} = \\left( \\begin{array}{c} - 1 \\\\ 1 \\\\ 0 \\end{array} \\right), \\boldsymbol {\\alpha} _ {2} = \\left( \\begin{array}{c} - 1 \\\\ 0 \\\\ 1 \\end{array} \\right);\n$$\n\n$\\lambda_{3} = 7$ 代入 $(\\lambda E - A)X = 0$\n\n由 $7\\pmb {E} - \\pmb {A}\\rightarrow \\left( \\begin{array}{ccc}1 & 0 & -1\\\\ 0 & 1 & -1\\\\ 0 & 0 & 0 \\end{array} \\right)$ 得 $\\mathbf{A}$ 的属于 $\\lambda_3 = 7$ 的特征向量为 $\\pmb{\\alpha}_{3} = \\binom{1}{1}$\n\n$|A| = 7, A^{*}$ 的特征值为 $\\frac{|A|}{\\lambda_1} = 7, \\frac{|A|}{\\lambda_2} = 7, \\frac{|A|}{\\lambda_3} = 1$\n\n因为 $\\pmb{B} \\sim \\pmb{A}^{*}$ ，所以 $\\pmb{B}$ 的特征值为 $\\lambda_{1} = \\lambda_{2} = 7, \\lambda_{3} = 1$ ，从而 $\\pmb{B} + 2\\pmb{E}$ 的特征值为9，9，3. $\\pmb{B} + 2\\pmb{E}$ 的相应于特征值9，9，3对应的线性无关的特征向量为\n\n$$\n\\begin{array}{l} \\boldsymbol {\\beta} _ {1} = \\boldsymbol {P} ^ {- 1} \\boldsymbol {\\alpha} _ {1} = \\left( \\begin{array}{c c c} 0 & 1 & - 1 \\\\ 1 & 0 & 0 \\\\ 0 & 0 & 1 \\end{array} \\right) \\left( \\begin{array}{c} - 1 \\\\ 1 \\\\ 0 \\end{array} \\right) = \\left( \\begin{array}{c} 1 \\\\ - 1 \\\\ 0 \\end{array} \\right), \\\\ \\boldsymbol {\\beta} _ {2} = \\boldsymbol {P} ^ {- 1} \\boldsymbol {\\alpha} _ {2} = \\left( \\begin{array}{c c c} 0 & 1 & - 1 \\\\ 1 & 0 & 0 \\\\ 0 & 0 & 1 \\end{array} \\right) \\left( \\begin{array}{c} - 1 \\\\ 0 \\\\ 1 \\end{array} \\right) = \\left( \\begin{array}{c} - 1 \\\\ - 1 \\\\ 1 \\end{array} \\right), \\\\ \\boldsymbol {\\beta} _ {3} = \\boldsymbol {P} ^ {- 1} \\boldsymbol {\\alpha} _ {3} = \\left( \\begin{array}{c c c} 0 & 1 & - 1 \\\\ 1 & 0 & 0 \\\\ 0 & 0 & 1 \\end{array} \\right) \\left( \\begin{array}{c} 1 \\\\ 1 \\\\ 1 \\end{array} \\right) = \\left( \\begin{array}{c} 0 \\\\ 1 \\\\ 1 \\end{array} \\right). \\\\ \\end{array}\n$$\n\n方法点评：本题考查矩阵的特征值与特征向量.\n\n矩阵与其关联的矩阵特征值与特征向量之间有一定的关系，主要有如下结论：\n\n（1）设 $A\\pmb {\\alpha} = \\lambda_0\\pmb{\\alpha}$ ，则 $f(\\mathbf{A})\\pmb {\\alpha} = f(\\lambda_0)\\pmb{\\alpha}$\n\n特别地，若 $\\mathbf{A}$ 可逆，则 $\\left\\{ \\begin{array}{l} \\mathbf{A}^{-1}\\pmb{\\alpha} = \\frac{1}{\\lambda_0}\\pmb{\\alpha}, \\\\ \\mathbf{A}^*\\pmb{\\alpha} = \\frac{|A|}{\\lambda_0}\\pmb{\\alpha}, \\end{array} \\right.$ 即 $\\mathbf{A}$ 与 $\\mathbf{A}^{-1}, \\mathbf{A}^*$ 特征向量相同.\n\n（2）设 $A\\alpha = \\lambda_0\\alpha$ 且 $P^{-1}AP = B$ ，则 $B\\cdot P^{-1}\\alpha = \\lambda_0P^{-1}\\alpha$ ，即 $\\mathbf{A}$ 与 $\\pmb{B}$ 特征值相同， $\\pmb{B}$ 的属于特征值 $\\lambda_0$ 的特征向量为 $P^{-1}\\alpha$\n\n# （20）【证明】 方法一\n\n必要性：设三条直线交于一点 $(x_0,y_0)$ ，即方程组 $AX = 0$ 有非零解 $(x_0,y_0,1)^{\\mathrm{T}}$ ，其中\n\n$$\n\\begin{array}{r} {\\pmb {A} = \\left( \\begin{array}{c c c} {a} & {2 b} & {3 c} \\\\ {b} & {2 c} & {3 a} \\\\ {c} & {2 a} & {3 b} \\end{array} \\right), \\text {则}   |   \\pmb {A}   | = 0,} \\end{array}\n$$\n\n而 $|\\mathbf{A}| = \\begin{vmatrix} a & 2b & 3c \\\\ b & 2c & 3a \\\\ c & 2a & 3b \\end{vmatrix} = (a + b + c)\\begin{vmatrix} 1 & 2 & 3 \\\\ b & 2c & 3a \\\\ c & 2a & 3b \\end{vmatrix} = (a + b + c)\\begin{vmatrix} 1 & 2 & 3 \\\\ 0 & 2c - 2b & 3a - 3b \\\\ 0 & 2a - 2c & 3b - 3c \\end{vmatrix}$\n\n$$\n\\begin{array}{l} = - 6 (a + b + c) \\left(a ^ {2} + b ^ {2} + c ^ {2} - a b - a c - b c\\right) \\\\ = - 3 (a + b + c) \\left[ (a - b) ^ {2} + (b - c) ^ {2} + (c - a) ^ {2} \\right] \\text {且} (a - b) ^ {2} + (b - c) ^ {2} + (c - a) ^ {2} \\neq 0, \\\\ \\end{array}\n$$\n\n故 $a + b + c = 0$\n\n充分性：设 $a + b + c = 0$ ，将方程组前两个方程相加得方程组的同解方程组为\n\n$$\n\\left\\{ \\begin{array}{l} a x + 2 b y = - 3 c, \\\\ b x + 2 c y = - 3 a. \\end{array} \\right.\n$$\n\n因为 $\\left| \\begin{array}{ll}a & 2b\\\\ b & 2c \\end{array} \\right| = 2(ac - b^2) = -2\\bigl [a(a + b) + b^2\\bigr ] = -\\bigl [a^2 +b^2 +(a + b)^2\\bigr ]\\neq 0,$\n\n所以方程组有唯一解，即三条直线交于一点\n\n方法二\n\n必要性：设三条直线交于一点，即方程组 $\\left\\{ \\begin{array}{l} ax + 2by = -3c, \\\\ bx + 2cy = -3a, \\\\ cx + 2ay = -3b \\end{array} \\right.$ 有唯一解，\n\n令 $\\overline{\\mathbf{A}} = \\begin{pmatrix} a & 2b & -3c \\\\ b & 2c & -3a \\\\ c & 2a & -3b \\end{pmatrix}$ ，则 $r(\\mathbf{A}) = r(\\overline{\\mathbf{A}}) = 2$\n\n从而 $|\\overline{\\mathbf{A}}| = -3(a + b + c)[(a - b)^2 + (b - c)^2 + (c - a)^2] = 0$\n\n而 $(a - b)^2 + (b - c)^2 + (c - a)^2 \\neq 0$ ，故 $a + b + c = 0$ .\n\n充分性：设 $a + b + c = 0$ ，则 $r(\\overline{\\mathbf{A}}) < 3$\n\n又 $\\left| \\begin{array}{ll}a & 2b\\\\ b & 2c \\end{array} \\right| = 2(ac - b^2) = -2[a(a + b) + b^2 ] = -[a^2 +b^2 +(a + b)^2 ]\\neq 0,$\n\n则 $r(\\mathbf{A}) = 2$ ，从而 $r(\\mathbf{A}) = r(\\overline{\\mathbf{A}}) = 2$ ，即方程组 $\\left\\{ \\begin{array}{l} ax + 2by = -3c, \\\\ bx + 2cy = -3a, \\\\ cx + 2ay = -3b \\end{array} \\right.$ 有唯一解，\n\n故三条直线交于一点.",
-    "mainTag": "极限与连续"
+    "mainTag": "线性代数"
   },
   {
     "title": "2003 数学一 · 解答题",
@@ -2495,7 +2500,8 @@
     "title": "2004 数学一 · 解答题",
     "statement": "(本题满分 9 分)\n\n设 $A, B$ 为随机事件，且 $P(A) = \\frac{1}{4}, P(B|A) = \\frac{1}{3}, P(A|B) = \\frac{1}{2}$ ，令\n\n$$\nX = \\left\\{ \\begin{array}{l l} 1, A & \\text {发 生}, \\\\ 0, A & \\text {不 发 生}; \\end{array} \\right. \\quad Y = \\left\\{ \\begin{array}{l l} 1, B & \\text {发 生}, \\\\ 0, B & \\text {不 发 生}. \\end{array} \\right.\n$$\n\n求：（I）二维随机变量 $(X,Y)$ 的概率分布；\n\n(II) $X$ 与 $Y$ 的相关系数 $\\rho_{XY}$ .",
     "tags": [
-      "等价无穷小"
+      "多维随机变量",
+      "数字特征"
     ],
     "thinking": 6,
     "difficulty": 7,
@@ -2504,7 +2510,7 @@
     "hints": [],
     "answer": "",
     "solution": "由 $P(B \\mid A) = \\frac{P(AB)}{P(A)}$ ，得 $P(AB) = P(A)P(B \\mid A) = \\frac{1}{12}$ .\n\n又由 $P(A\\mid B) = \\frac{P(AB)}{P(B)}$ ，得 $P(B) = \\frac{P(AB)}{P(A\\mid B)} = \\frac{1}{6}$\n\n（I） $(X,Y)$ 的可能取值为 $(0,0),(0,1),(1,0),(1,1)$\n\n$$\n\\begin{array}{l} P \\{X = 0, Y = 0 \\} = P (\\overline {{A}} \\overline {{B}}) = P (\\overline {{A + B}}) = 1 - P (A + B) \\\\ = 1 - P (A) - P (B) + P (A B) = \\frac {2}{3}; \\\\ \\end{array}\n$$\n\n$$\n\\begin{array}{l} P \\{X = 0, Y = 1 \\} = P (\\overline {{A}} B) = P (B) - P (A B) = \\frac {1}{1 2}; \\\\ P \\{X = 1, Y = 0 \\} = P (A \\overline {{B}}) = P (A) - P (A B) = \\frac {1}{6}; \\\\ P \\{X = 1, Y = 1 \\} = P (A B) = \\frac {1}{1 2}. \\\\ \\end{array}\n$$\n\n$$\n\\begin{array}{l} (\\text {I I}) X \\sim \\left( \\begin{array}{l l} 0 & 1 \\\\ \\frac {3}{4} & \\frac {1}{4} \\end{array} \\right), \\quad Y \\sim \\left( \\begin{array}{l l} 0 & 1 \\\\ \\frac {5}{6} & \\frac {1}{6} \\end{array} \\right), \\quad X Y \\sim \\left( \\begin{array}{l l} 0 & 1 \\\\ \\frac {1 1}{1 2} & \\frac {1}{1 2} \\end{array} \\right), \\\\ E (X) = \\frac {1}{4}, \\quad E \\left(X ^ {2}\\right) = \\frac {1}{4}, \\quad D (X) = E \\left(X ^ {2}\\right) - [ E (X) ] ^ {2} = \\frac {3}{1 6}, \\\\ E (Y) = \\frac {1}{6}, \\quad E \\left(Y ^ {2}\\right) = \\frac {1}{6}, \\quad D (Y) = E \\left(Y ^ {2}\\right) - \\left[ E (Y) \\right] ^ {2} = \\frac {5}{3 6}, \\\\ \\end{array}\n$$\n\n由 $E(XY) = \\frac{1}{12}$ 得 $\\operatorname {Cov}(X,Y) = E(XY) - E(X)E(Y) = \\frac{1}{12} -\\frac{1}{24} = \\frac{1}{24},$\n\n则 $\\rho_{XY} = \\frac{\\operatorname{Cov}(X,Y)}{\\sqrt{D(X)}\\cdot\\sqrt{D(Y)}} = \\frac{\\frac{1}{24}}{\\frac{\\sqrt{3}}{4}\\times\\frac{\\sqrt{5}}{6}} = \\frac{\\sqrt{15}}{15}.$",
-    "mainTag": "极限与连续"
+    "mainTag": "概率统计"
   },
   {
     "title": "2004 数学一 · 解答题",
@@ -2836,7 +2842,8 @@
     "title": "2005 数学一 · 解答题",
     "statement": "(本题满分 9 分)\n\n已知3阶矩阵 $\\mathbf{A}$ 的第一行是 $(a,b,c),a,b,c$ 不全为零，矩阵 $\\pmb {B} = \\begin{pmatrix} 1 & 2 & 3\\\\ 2 & 4 & 6\\\\ 3 & 6 & k \\end{pmatrix} (k$ 为常数），且 $\\mathbf{AB} = \\mathbf{O}$ ，求线性方程组 $Ax = 0$ 的通解.",
     "tags": [
-      "微分方程综合"
+      "线性方程组",
+      "矩阵运算"
     ],
     "thinking": 6,
     "difficulty": 7,
@@ -2845,7 +2852,7 @@
     "hints": [],
     "answer": "",
     "solution": "由 $\\mathbf{AB} = \\mathbf{0}$ ，得 $r(\\mathbf{A}) + r(\\mathbf{B})\\leqslant 3$\n\n因为 $\\mathbf{A}$ 为非零矩阵，所以 $r(\\mathbf{A})\\geqslant 1$\n\n当 $k \\neq 9$ 时，由 $r(\\mathbf{B}) = 2$ 得 $r(\\mathbf{A}) = 1$\n\n因为 $AB = 0$ ，所以 $\\pmb{B}$ 的列向量为方程组 $AX = 0$ 的解，于是方程组 $AX = 0$ 的通解为\n\n$$\n\\pmb {X} = C _ {1} \\binom {1} {2} + C _ {2} \\binom {3} {6} (C _ {1}, C _ {2} \\text {为 任 意 常 数}).\n$$\n\n当 $k = 9$ 时， $r(\\mathbf{B}) = 1$ ，则 $1 \\leqslant r(\\mathbf{A}) \\leqslant 2$ .\n\n当 $r(\\mathbf{A}) = 2$ 时，因为 $\\mathbf{AB} = \\mathbf{0}$ ，所以 $\\mathbf{B}$ 的列向量为 $\\mathbf{AX} = \\mathbf{0}$ 的解，于是方程组 $\\mathbf{AX} = \\mathbf{0}$ 的通解为 $\\mathbf{X} = C\\left( \\begin{array}{l}1\\\\ 2\\\\ 3 \\end{array} \\right)$ （ $C$ 为任意常数）.\n\n当 $r(\\mathbf{A}) = 1$ 时，不妨设 $a \\neq 0$ ，由 $\\mathbf{A} \\rightarrow \\left( \\begin{array}{ccc} a & b^* & c \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{array} \\right) \\rightarrow \\left( \\begin{array}{ccc} 1 & \\frac{b}{a} & \\frac{c}{a} \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{array} \\right)$ ，得方程组 $\\mathbf{AX} = \\mathbf{0}$ 的通\n\n解为 $\\mathbf{X} = C_{1}\\left[ \\begin{array}{c} - \\frac{b}{a}\\\\ 1\\\\ 0 \\end{array} \\right] + C_{2}\\left[ \\begin{array}{c} - \\frac{c}{a}\\\\ 0\\\\ 1 \\end{array} \\right](C_{1},C_{2}$ 为任意常数）.\n\n方法点评：设 $\\mathbf{A},\\mathbf{B}$ 分别为 $m\\times n$ 与 $n\\times s$ 两个矩阵，对 $\\mathbf{AB} = \\mathbf{O}$ 有两种解读：\n\n(1) $r(\\mathbf{A}) + r(\\mathbf{B}) \\leqslant n$ ;\n(2) 矩阵 $\\pmb{B}$ 的列向量为齐次线性方程组 $\\mathbf{A}\\mathbf{X} = \\mathbf{0}$ 的一组解.",
-    "mainTag": "微分方程"
+    "mainTag": "线性代数"
   },
   {
     "title": "2005 数学一 · 解答题",

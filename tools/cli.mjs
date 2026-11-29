@@ -60,6 +60,7 @@ const COMMANDS = {
 
   // 体检：人工看的那种（CI 里跑的是 package.json 里的 check:*）
   'check audit': 'tools/verify/audit-all.mjs',
+  'check labels': 'tools/verify/audit-labels.mjs',
   'check diagrams': 'tools/diagrams/make-svg.mjs',
   'check ocr-eval': 'tools/verify/eval-ocr.mjs'
 };

@@ -2433,7 +2433,8 @@
     "title": "微积分（一）（下）期中考试",
     "statement": "已知微分方程$y''+a(x)y'+b(x)y=f(x)$，$f(x)\\neq0$有三个解$y_{1}=x,y_{2}\n =\\mathrm{e}^{x},y_{3}=\\mathrm{e}^{3x}$，求此微分方程满足初始条件$y(0)=2,y'(0)\n =3$的特解.",
     "tags": [
-      "求导法则"
+      "二阶常系数方程",
+      "微分方程综合"
     ],
     "thinking": 4,
     "difficulty": 5,
@@ -2442,13 +2443,14 @@
     "hints": [],
     "answer": "\\textbf{Solution}. 因$\\mathrm{e}^{x}-x,\\mathrm{e}^{3x}-x$是齐次方程$y''\n +a(x)y'+b(x)y=0$的两个线性无关解，\n\n 所以原微分方程的通解为\n \\[\n y=C_{1}(\\mathrm{e}^{x}-x)+C_{2}(\\mathrm{e}^{3x}-x)+x.\n \\]\n 将$y(0)=2,y'(0)=3$代入上式，得$C_{1}=C_{2}=1$，故所求特解为\n \\[\n y=\\mathrm{e}^{x}+\\mathrm{e}^{3x}-x.\n \\]",
     "solution": "",
-    "mainTag": "导数与微分"
+    "mainTag": "微分方程"
   },
   {
     "title": "微积分（一）（下）期中考试",
     "statement": "设$y=y(x)$在区间$|x|<\\frac{\\pi}{2}$满足微分方程$y''-(y')^{2}=1$，$y|_{x=0}\n =0$，$y'|_{x=0}=0$，求特解.",
     "tags": [
-      "求导法则"
+      "二阶常系数方程",
+      "微分方程综合"
     ],
     "thinking": 4,
     "difficulty": 5,
@@ -2457,7 +2459,7 @@
     "hints": [],
     "answer": "\\textbf{Solution}. 令$p(x)=y'$，则原方程化为$p'=p^{2}+1,p|_{x=0}=0$.\n\n 分离变量得\n \\[\n \\frac{\\mathrm{d}p}{1+p^{2}}=\\mathrm{d}x.\n \\]\n 积分得$\\arctan p=x+C$，由初始条件得$C=0$，所以$p=y'(x)=\\tan x$.\n 再积分，并代入$y|_{x=0}=0$，得\n \\[\n y(x)=-\\ln(\\cos x),\\qquad |x|<\\frac{\\pi}{2}.\n \\]",
     "solution": "",
-    "mainTag": "导数与微分"
+    "mainTag": "微分方程"
   },
   {
     "title": "微积分（一）（下）期中考试",
@@ -2723,7 +2725,8 @@
     "title": "微积分（一）（下）期末考试",
     "statement": "二阶常系数线性微分方程$y''-3y'-4y=x+\\mathrm{e}^{-x}$的特解的待定形式为（\\qquad）.\n\n \\begin{tasks}[label=\\textbf{\\Alph*.}, label-width=1.5em, column-sep=1em](2)\n \\task $y^{*}=ax+b+c\\mathrm{e}^{-x}$\n \\task $y^{*}=x(ax+b)+(cx+d)\\mathrm{e}^{-x}$\n \\task $y^{*}=ax+b+c x\\mathrm{e}^{-x}$\n \\task $y^{*}=x(ax+b)+c x\\mathrm{e}^{-x}$\n \\end{tasks}",
     "tags": [
-      "求导法则"
+      "二阶常系数方程",
+      "微分方程综合"
     ],
     "thinking": 4,
     "difficulty": 4,
@@ -2732,7 +2735,7 @@
     "hints": [],
     "answer": "\\textbf{Solution}. C.\n\n 方程对应齐次方程的特征方程为\n \\[\n r^2-3r-4=(r-4)(r+1)=0.\n \\]\n 所以齐次方程的通解为$y_h=C_1\\mathrm{e}^{4x}+C_2\\mathrm{e}^{-x}$.\n\n 对于非齐次项$y_1=x$，由于$\\lambda=0$不是齐次方程的根，所以特解为$y_1^*=ax+b$；\n\n 对于非齐次项$y_2=\\mathrm{e}^{-x}$，由于$\\lambda=-1$是齐次方程的单根，所以特解为$y_2^*=cx\\mathrm{e}^{-x}$.\n\n 由解的叠加原理，特解的待定形式为$y^*=y_1^*+y_2^*=ax+b+cx\\mathrm{e}^{-x}$.",
     "solution": "",
-    "mainTag": "导数与微分"
+    "mainTag": "微分方程"
   },
   {
     "title": "微积分（一）（下）期末考试",
@@ -2875,7 +2878,8 @@
     "title": "微积分（一）（下）期末考试",
     "statement": "设$S$为曲面$z=-\\sqrt{1-x^{2}-y^{2}}$的上侧，求曲面积分\n \\[\n I=\\iint\\limits_{S}xyz \\mathrm{d}y \\mathrm{d}z+x^{2}y \\mathrm{d}z \\mathrm{d}x+\\left(\\frac{z^{3}}{3}+1\\right) \\mathrm{d}x \\mathrm{d}y.\n \\]",
     "tags": [
-      "函数极限"
+      "曲面积分",
+      "二重积分"
     ],
     "thinking": 4,
     "difficulty": 5,
@@ -2884,7 +2888,7 @@
     "hints": [],
     "answer": "\\textbf{Solution}. 记底面$S_1:z=0,\\ x^2+y^2\\le1$取下侧，区域$\\Sigma:\\{(x,y,z)|x^2+y^2+z^2\\le1, z\\le0\\}$，\n\n 则$S+S_1$封闭并指向内侧. 所以由Gauss公式可知\n \\[\n \\begin{aligned}\n I={} & \\oiint\\limits_{S+S_1}xyz \\mathrm{d}y \\mathrm{d}z+x^{2}y \\mathrm{d}z \\mathrm{d}x+\\left(\\frac{z^{3}}{3}+1\\right) \\mathrm{d}x \\mathrm{d}y-\\iint\\limits_{S_1}\\left(\\frac{z^{3}}{3}+1\\right) \\mathrm{d}x \\mathrm{d}y \\\\\n ={} & -\\iiint\\limits_{\\Sigma} \\left(yz+x^2+z^2\\right) \\mathrm{d}x \\mathrm{d}y \\mathrm{d}z+\\iint\\limits_{x^2+y^2\\le1} \\mathrm{d}x \\mathrm{d}y \\\\\n ={} & -\\iiint\\limits_{\\Sigma} \\left(yz+x^2+z^2\\right) \\mathrm{d}x \\mathrm{d}y \\mathrm{",
     "solution": "",
-    "mainTag": "极限与连续"
+    "mainTag": "积分"
   },
   {
     "title": "微积分（一）（下）期末考试",
@@ -4537,7 +4541,8 @@
     "title": "微积分（一）（上）期末考试",
     "statement": "求微分方程$y''=\\frac{\\sin y}{\\cos^{3} y}$满足初值条件$y(2)=0$，$y'\n (2)=1$的特解.",
     "tags": [
-      "求导法则"
+      "二阶常系数方程",
+      "微分方程综合"
     ],
     "thinking": 4,
     "difficulty": 5,
@@ -4546,7 +4551,7 @@
     "hints": [],
     "answer": "\\textbf{Solution}. 令$y'=p$，则$y''=\\frac{\\mathrm{d}p}{\\mathrm{d}x}\n =\\frac{\\mathrm{d}p}{\\mathrm{d}y}\\cdot \\frac{\\mathrm{d}y}{\\mathrm{d}x}=p\\frac{\\mathrm{d}p}{\\mathrm{d}y}$，\n\n 微分方程$y''=\\frac{\\sin y}{\\cos^{3} y}$变形为\n \\[\n p \\mathrm{d}p=\\frac{\\sin y}{\\cos^{3}y} \\mathrm{d}y.\n \\]\n\n 方程两边积分得$\\frac{1}{2}p^{2}=\\frac{1}{2}\\sec^{2} y+C_{1}$，将初值条件$y(\n 2)=0$，$y'(2)=1$代入上式得$C_{1}=0$，\n\n 所以$p=\\sec y$，即$\\frac{\\mathrm{d}y}{\\mathrm{d}x}=\\sec y$或$\\cos y \\mathrm{d}\n y=\\mathrm{d}x$.\n\n 方程两边积分得$x=\\sin y+C_{2}$，将初值条件$y(2)=0$代入上式得$C_{2}=2$，\n\n 所以特解为$x=\\sin y+2$或$y=\\arcsin(x-2)$.",
     "solution": "",
-    "mainTag": "导数与微分"
+    "mainTag": "微分方程"
   },
   {
     "title": "微积分（一）（上）期末考试",
@@ -4613,7 +4618,8 @@
     "title": "微积分（一）（下）期中考试",
     "statement": "求微分方程$yy''+(y')^{2} = 0$满足初始条件$y(0)=1$，$y'(0)=\\frac{1}{2}$的特解.",
     "tags": [
-      "求导法则"
+      "二阶常系数方程",
+      "微分方程综合"
     ],
     "thinking": 4,
     "difficulty": 5,
@@ -4622,13 +4628,14 @@
     "hints": [],
     "answer": "\\textbf{Solution}. 令$y'=p$，则$y''=\\frac{\\mathrm{d}p}{\\mathrm{d}x}=\\frac{\\mathrm{d}p}{\\mathrm{d}y}\n \\cdot \\frac{\\mathrm{d}y}{\\mathrm{d}x}= p\\frac{\\mathrm{d}p}{\\mathrm{d}y}$，\n\n 所以方程变形为$y p \\cdot \\frac{\\mathrm{d}p}{\\mathrm{d}y}+p^{2}=0$.\n\n 显然$p\\neq0$，故$y\\frac{\\mathrm{d}p}{\\mathrm{d}y}+p=0$，即$y \\mathrm{d}p + p\n \\mathrm{d}y = \\mathrm{d}(yp) = 0$.\n\n 两边积分，得$yp = C_{1}$，将$y(0)=1$，$y'(0)=p(0)=\\frac{1}{2}$代入上式，得$C\n _{1}= \\frac{1}{2}$，所以$y\\frac{\\mathrm{d}y}{\\mathrm{d}x}= \\frac{1}{2}$，\n\n 即$y \\mathrm{d}y = \\frac{1}{2} \\mathrm{d}x$，两边积分，得$\\frac{y^{2}}{2}= \\frac{x}{2}\n + C_{2}$.\n\n 将$y(0)=1$代入上式，得$C_{2}= \\frac",
     "solution": "",
-    "mainTag": "导数与微分"
+    "mainTag": "微分方程"
   },
   {
     "title": "微积分（一）（下）期中考试",
     "statement": "设$y=\\mathrm{e}^{x}\\left(C_{1}\\sin 2x+C_{2}\\cos 2x\\right)$为某二阶常系数齐次微分方程的通解，求此微分方程.",
     "tags": [
-      "求导法则"
+      "二阶常系数方程",
+      "微分方程综合"
     ],
     "thinking": 4,
     "difficulty": 5,
@@ -4637,7 +4644,7 @@
     "hints": [],
     "answer": "\\textbf{Solution}. 由通解的形式可知特征方程的两个解为$1\\pm 2i$，所以特征方程为$r\n ^{2}-2r+5=0$，\n\n 因此二阶常系数齐次微分方程为$y''-2y'+5y=0$.",
     "solution": "",
-    "mainTag": "导数与微分"
+    "mainTag": "微分方程"
   },
   {
     "title": "微积分（一）（下）期中考试",
@@ -4765,7 +4772,8 @@
     "title": "微积分（一）（下）期中考试",
     "statement": "求解微分方程$y''-3y'+2y = \\mathrm{e}^{2x}+\\mathrm{e}^{3x}$.",
     "tags": [
-      "求导法则"
+      "二阶常系数方程",
+      "微分方程综合"
     ],
     "thinking": 5,
     "difficulty": 7,
@@ -4774,7 +4782,7 @@
     "hints": [],
     "answer": "\\textbf{Solution}. 齐次方程$y''-3y'+2y = 0$的特征方程为$\\lambda^{2}-3\\lambda\n +2=0$，解得$\\lambda = 1,2$，\n\n 所以齐次方程的通解为$y = C_{1}\\mathrm{e}^{x}+ C_{2}\\mathrm{e}^{2x}$.\n\n 分别求解非齐次项$\\mathrm{e}^{2x}$和$\\mathrm{e}^{3x}$对应的特解，\n\n 对于$y_{1}=\\mathrm{e}^{2x}$，$\\lambda = 2$是齐次方程的特征根，所以可设特解为$y\n _{1}^{*}= Ax\\mathrm{e}^{2x}$，\n\n 将其代入$y''-3y'+2y = \\mathrm{e}^{2x}$，得$4A\\mathrm{e}^{2x}(1+x)-3A\\mathrm{e}\n ^{2x}(1+2x)+2A x\\mathrm{e}^{2x}= \\mathrm{e}^{2x}$，\n\n 解得$A = 1$，所以$y_{1}^{*}= x\\mathrm{e}^{2x}$.\n\n 对于$y_{2}=\\mathrm{e}^{3x}$，$\\lambda = 3$不是齐次方程的特征根，所以可设特解为$y\n _{2}^{*}= B\\mathrm{e}^{3x}$，\n\n 将其代入$y''-3y'+2y = \\mathrm{e}^{3x}$，得",
     "solution": "",
-    "mainTag": "导数与微分"
+    "mainTag": "微分方程"
   },
   {
     "title": "微积分（一）（下）期中考试",
@@ -4840,7 +4848,8 @@
     "title": "微积分（一）（下）期末考试",
     "statement": "设$y_{1}(x),y_{2}(x),y_{3}(x)$都是微分方程$y''+a(x)y'+b(x)y=x^{2}$的解，则以下函数中也是该微分方程的解的是（\\qquad）.\n\n \\begin{tasks}[label=\\textbf{\\Alph*.}, label-width=1.5em, column-sep=1em](2)\n \\task $y_{1}+y_{2}+y_{3}$\n \\task $\\frac{3}{2} y_{1}- y_{2}+\\frac{1}{2}y_{3}$\n \\task $y_{1}-y_{2}$\n \\task $2y_{3}$\n \\end{tasks}",
     "tags": [
-      "求导法则"
+      "二阶常系数方程",
+      "微分方程综合"
     ],
     "thinking": 4,
     "difficulty": 4,
@@ -4849,7 +4858,7 @@
     "hints": [],
     "answer": "\\textbf{Solution}. B.\n\n 对于非齐次方程$y''+a(x)y'+b(x)y=f(x)$的解$y_1,y_2,y_3$，\n\n 其线性组合$c_1y_1+c_2y_2+c_3y_3$也是该方程的解当且仅当\n \\[\n c_1+c_2+c_3=1,\n \\]\n 四个选项中只有 B 满足\n \\[\n \\frac32-1+\\frac12=1.\n \\]",
     "solution": "",
-    "mainTag": "导数与微分"
+    "mainTag": "微分方程"
   },
   {
     "title": "微积分（一）（下）期末考试",
@@ -4930,7 +4939,8 @@
     "title": "微积分（一）（下）期末考试",
     "statement": "微分方程$y''+2y'+y=x+2$的通解为\\underline{ }.",
     "tags": [
-      "求导法则"
+      "二阶常系数方程",
+      "微分方程综合"
     ],
     "thinking": 4,
     "difficulty": 5,
@@ -4939,7 +4949,7 @@
     "hints": [],
     "answer": "\\textbf{Solution}. $y=(C_1+C_2x)\\mathrm{e}^{-x}+x$.\n\n 方程对应的齐次方程$y''+2y'+y=0$的特征方程为\n \\[\n r^2+2r+1=(r+1)^2=0,\n \\]\n 故齐次解为 \\((C_1+C_2x)\\mathrm{e}^{-x}\\). 由于$\\lambda=0$不是特征方程的根，所以可设特解为 \\(y^*=ax+b\\)，代入得\n \\[\n ax+b+2a=x+2,\n \\]\n 所以 \\(a=1,\\ b=0\\).",
     "solution": "",
-    "mainTag": "导数与微分"
+    "mainTag": "微分方程"
   },
   {
     "title": "微积分（一）（下）期末考试",
@@ -5987,7 +5997,8 @@
     "title": "微积分（一）（下）期中考试",
     "statement": "求微分方程$y''-xy'^{2}=0$满足初始条件$y(0)=1$，$y'(0)=-2$的特解.",
     "tags": [
-      "求导法则"
+      "二阶常系数方程",
+      "微分方程综合"
     ],
     "thinking": 4,
     "difficulty": 5,
@@ -5996,7 +6007,7 @@
     "hints": [],
     "answer": "\\textbf{Solution}. 令$y'=p$，则方程变形为$p'-xp^{2}=0$，分离变量，得$\\frac{\\mathrm{d}p}{p^{2}}\n =x \\mathrm{d}x$.\n\n 两边积分，得$\\int\\frac{\\mathrm{d}p}{p^{2}}=-\\frac{1}{p}=\\int x \\mathrm{d}x=\\frac{x^{2}}{2}\n +C_{1}$.\n\n 将$y'(0)=p(0)=-2$代入上式，得$\\frac{1}{2}=C_{1}$，所以$p=-\\frac{1}{\\frac{x^{2}}{2}+\\frac{1}{2}}\n =-\\frac{2}{x^{2}+1}$.\n\n 因此$\\int p \\mathrm{d}x =y = \\int -\\frac{2}{x^{2}+1} \\mathrm{d}x = -2\\arctan\n x + C_{2}$.\n\n 将$y(0)=1$代入上式，得$C_{2}=1$，所以特解为$y=-2\\arctan x + 1$.",
     "solution": "",
-    "mainTag": "导数与微分"
+    "mainTag": "微分方程"
   },
   {
     "title": "微积分（一）（下）期中考试",
@@ -6201,7 +6212,8 @@
     "title": "微积分（一）（下）期末考试",
     "statement": "微分方程 \\( y'' - 3y' + 2y = 2x - 2e^x \\) 的特解 \\( y^* \\) 的形式是（\\qquad）.\n\n \\begin{tasks}[label=\\textbf{\\Alph*.}, label-width=1.5em, column-sep=1em](2)\n \\task \\( y^* = (Ax + B)e^x \\)\n \\task \\( y^* = x(Ax + B)e^x \\)\n \\task \\( y^* = Ax + B + Ce^x \\)\n \\task \\( y^* = Ax + B + Cxe^x \\)\n \\end{tasks}",
     "tags": [
-      "求导法则"
+      "二阶常系数方程",
+      "微分方程综合"
     ],
     "thinking": 4,
     "difficulty": 4,
@@ -6210,7 +6222,7 @@
     "hints": [],
     "answer": "\\textbf{Solution}. D.\n\n 方程对应的齐次方程$y''-3y'+2y=0$的特征方程为\n \\[\n r^2-3r+2=(r-1)(r-2)=0,\n \\]\n 有两个不同的实根 \\(r_1=1\\)，\\(r_2=2\\).\n\n 对于非齐次项 \\(2x\\)，因为$\\lambda=0$不是特征方程的根，所以可以设特解为 \\(y_1^* = Ax + B\\).\n\n 对于非齐次项 \\(-2e^x\\)，因为 \\(\\lambda=1\\) 是特征方程的根，所以可以设特解为 \\(y_2^* = Cxe^x\\).\n\n 由解的叠加原理，非齐次方程的特解可以设为\n \\[\n y^* = y_1^* + y_2^* = Ax + B + Cxe^x.\n \\]",
     "solution": "",
-    "mainTag": "导数与微分"
+    "mainTag": "微分方程"
   },
   {
     "title": "微积分（一）（下）期末考试",
@@ -7060,7 +7072,8 @@
     "title": "微积分（一）（下）期中考试",
     "statement": "求微分方程$y''+9y=x\\cos 3x$对应齐次方程的通解，并写出非齐次特解的待定特解形式.",
     "tags": [
-      "求导法则"
+      "二阶常系数方程",
+      "微分方程综合"
     ],
     "thinking": 4,
     "difficulty": 5,
@@ -7069,13 +7082,14 @@
     "hints": [],
     "answer": "\\textbf{Solution}. 方程对应的齐次方程为$y''+9y=0$，其特征方程为$r^{2}+9\n =0$，解得$r=\\pm 3\\mathrm{i}$，\n\n 所以齐次方程的通解为$C_{1}\\cos 3x + C_{2}\\sin 3x$.\n\n 对于$y=x\\cos 3x$，$\\lambda = 3i$是特征方程的单根，\n\n 所以非齐次特解的待定特解形式为$y^{*}=x\\left[(Ax+B)\\cos 3x + (Cx+D)\\sin 3x\\right\n ]$，\n\n 其中$A,B,C,D$为待定常数.",
     "solution": "",
-    "mainTag": "导数与微分"
+    "mainTag": "微分方程"
   },
   {
     "title": "微积分（一）（下）期中考试",
     "statement": "设二阶线性微分方程$y''+a(x)y'+b(x)y=f(x)$有三个特解$y_{1}=x$，$y_{2}=x+\n 2\\mathrm{e}^{x}$，$y_{3}=x+(2+3x)\\mathrm{e}^{x}$，求其通解.",
     "tags": [
-      "求导法则"
+      "二阶常系数方程",
+      "微分方程综合"
     ],
     "thinking": 4,
     "difficulty": 5,
@@ -7084,7 +7098,7 @@
     "hints": [],
     "answer": "\\textbf{Solution}. 由题意可知$y_{2}-y_{1}=2\\mathrm{e}^{x}$，$y_{3}-y_{2}\n =3x\\mathrm{e}^{x}$是齐次方程$y''+a(x)y'+b(x)y=0$的两个特解，\n\n 将其代入，得\n \\[\n \\begin{cases}\n 2\\mathrm{e}^{x}+2a(x)\\mathrm{e}^{x}+2b(x)\\mathrm{e}^{x}=0, \\\\\n 3(x+2)\\mathrm{e}^{x}+3a(x)(x+1)\\mathrm{e}^{x}+3xb(x)\\mathrm{e}^{x}=0.\n \\end{cases}\n \\]\n 解得$\\begin{cases}\n a(x)\\equiv -2, \\\\\n b(x)\\equiv 1.\n \\end{cases}$ 所以齐次方程为$y''-2y'+y=0$，\n\n 对应的特征方程为$r^{2}-2r+1=0$，解得二重根$r=1$，因此通解为$(Ax+B)\\mathrm{e}^{x}$，\n\n 故原方程的通解为$y = (Ax+B)\\mathrm{e}^{x}+ x$，其中$A,B$为任意常数.",
     "solution": "",
-    "mainTag": "导数与微分"
+    "mainTag": "微分方程"
   },
   {
     "title": "微积分（一）（下）期中考试",
@@ -7289,7 +7303,8 @@
     "title": "微积分（一）（下）期末考试",
     "statement": "微分方程 \\( y'' + y = x^2 + 1 + \\sin x \\) 的待定特解形式可设为（\\qquad）.\n\n \\begin{tasks}[label=\\textbf{\\Alph*.}, label-width=1.5em, column-sep=1em](2)\n \\task \\( y^* = ax^2 + bx + c + x(A\\sin x + B\\cos x) \\)\n \\task \\( y^* = ax^2 + bx + c + A\\sin x \\)\n \\task \\( y^* = x(ax^2 + bx + c + A\\sin x + B\\cos x) \\)\n \\task \\( y^* = ax^2 + bx + c + A\\cos x \\)\n \\end{tasks}",
     "tags": [
-      "求导法则"
+      "二阶常系数方程",
+      "微分方程综合"
     ],
     "thinking": 4,
     "difficulty": 4,
@@ -7298,7 +7313,7 @@
     "hints": [],
     "answer": "\\textbf{Solution}. A.\n\n 方程对应的齐次方程 \\( y'' + y = 0 \\) 的特征方程 \\( r^2 + 1 = 0 \\) 有两个单根 \\( r = i, -i \\)，所以齐次方程的通解为\n \\[\n y = C_1 \\cos x + C_2 \\sin x.\n \\]\n 对于非齐次项$x^2+1$，特解可以设为$y_1=ax^2+bx+c$；\n\n 对于非齐次项$\\sin x$，由于$\\lambda=i$是特征方程的根，所以特解可以设为$y_2=x(A\\sin x+B\\cos x)$，\n\n 由解的叠加原理，非齐次方程的特解可以设为\n \\[\n y^* = ax^2 + bx + c + x(A\\sin x + B\\cos x).\n \\]",
     "solution": "",
-    "mainTag": "导数与微分"
+    "mainTag": "微分方程"
   },
   {
     "title": "微积分（一）（下）期末考试",
@@ -7530,7 +7545,8 @@
     "title": "微积分（一）（下）期末考试",
     "statement": "若二阶常系数线性齐次微分方程 \\( y'' + ay' + by = 0 \\) 的通解为 \\( y = (C_1 + C_2 x)\\mathrm{e}^x \\)，求非齐次方程 \\( y'' + ay' + by = x \\) 满足条件 \\( y(0) = 2 \\)，\\( y'(0) = 0 \\) 的解.",
     "tags": [
-      "求导法则"
+      "二阶常系数方程",
+      "微分方程综合"
     ],
     "thinking": 5,
     "difficulty": 7,
@@ -7539,7 +7555,7 @@
     "hints": [],
     "answer": "\\textbf{Solution}. 由齐次方程通解\n \\[\n y=(C_1+C_2x)\\mathrm{e}^x\n \\]\n 可知特征方程有二重根 \\(r=1\\)，于是\n \\[\n y''-2y'+y=0.\n \\]\n 因而原非齐次方程为\n \\[\n y''-2y'+y=x.\n \\]\n 设特解为 \\(y^*=Ax+B\\)，代入得\n \\[\n Ax+B-2A=x,\n \\]\n 比较系数得 \\(A=1,\\ B=2\\). 所以通解为\n \\[\n y=(C_1+C_2x)\\mathrm{e}^x+x+2.\n \\]\n 由条件\n \\[\n y(0)=2,\\qquad y'(0)=0\n \\]\n 解得 \\(C_1=0,\\ C_2=-1\\). 因而\n \\[\n y=-x\\mathrm{e}^x+x+2.\n \\]",
     "solution": "",
-    "mainTag": "导数与微分"
+    "mainTag": "微分方程"
   },
   {
     "title": "微积分（一）（下）期末考试",
@@ -7876,7 +7892,8 @@
     "title": "微积分（一）（上）期末考试",
     "statement": "通解为$y=(C_{1}+C_{2} x)\\mathrm{e}^{x}+x$（其中$C_{1},C_{2}$为任意常数）的微分方程为（\\qquad）.\n\n \\begin{tasks}[label=\\textbf{\\Alph*.}, label-width=1.5em, column-sep=1em](2)\n \\task $y''-y'=1$\n \\task $y''-y=0$\n \\task $y''-2y'+y=\\mathrm{e}^{x}$\n \\task $y''-2y'+y=x-2$\n \\end{tasks}",
     "tags": [
-      "求导法则"
+      "二阶常系数方程",
+      "微分方程综合"
     ],
     "thinking": 4,
     "difficulty": 4,
@@ -7885,7 +7902,7 @@
     "hints": [],
     "answer": "\\textbf{Solution}. D.\n\n 由通解结构可以看出$(C_{1}+C_{2} x)\\mathrm{e}^{x}$是一个齐次方程的通解，$y^{*}\n =x$是一个相应非齐次方程的特解.\n\n 通解$(C_{1}+C_{2} x)\\mathrm{e}^{x}$对应齐次方程的二重特征根$r=1$，所以齐次方程为$y\n ''-2y'+y=0$.\n\n 将特解$y^{*}=x$代入非齐次方程验证可得D选项$y''-2y'+y=x-2$满足题意.",
     "solution": "",
-    "mainTag": "导数与微分"
+    "mainTag": "微分方程"
   },
   {
     "title": "微积分（一）（上）期末考试",
@@ -8196,7 +8213,8 @@
     "title": "微积分（一）（下）期中考试",
     "statement": "已知$y_{1}=x+\\cos x$，$y_{2}=x+\\sin x$，$y_{3}=x$是某个二阶常系数非齐次线性微分方程的三个解，求该微分方程及其通解.",
     "tags": [
-      "求导法则"
+      "二阶常系数方程",
+      "微分方程综合"
     ],
     "thinking": 4,
     "difficulty": 5,
@@ -8205,7 +8223,7 @@
     "hints": [],
     "answer": "\\textbf{Solution}. 由题意可知$y_{1}-y_{3}=\\cos x$，$y_{2}-y_{3}=\\sin x$是方程对应的齐次方程的两个线性无关的解，\n\n 它们构成了齐次方程的一个基础解系，且齐次方程的特征根为$\\pm i$，所以齐次方程为$y\n ''+y=0$.\n\n 设该微分方程的非齐次项为$f(x)$，将特解$y_{3} = x$代入方程$y''+y=f(x)$，得$f\n (x)=x$.\n\n 所以该二阶常系数非齐次线性微分方程为$y''+y=x$，\n\n 其通解为$y = C_{1}\\cos x + C_{2}\\sin x + x$，其中$C_{1},C_{2}$为任意常数.",
     "solution": "",
-    "mainTag": "导数与微分"
+    "mainTag": "微分方程"
   },
   {
     "title": "微积分（一）（下）期中考试",
@@ -10103,7 +10121,8 @@
     "title": "微积分（B）（上）期末考试",
     "statement": "微分方程$y''-2y'+2y=\\mathrm{e}^{x}\\sin x+\\mathrm{e}^{-x}$的特解形式应设为$y\n ^{*}=$（\\qquad）.\n\n \\begin{tasks}[label=\\textbf{\\Alph*.}, label-width=1.5em, column-sep=1em](2)\n \\task $x\\mathrm{e}^{x}(a\\cos x+b\\sin x)+c\\mathrm{e}^{-x}$\n \\task $\\mathrm{e}^{x}(a\\cos x+b\\sin x)+c\\mathrm{e}^{-x}$\n \\task $\\mathrm{e}^{x}(ax+b)\\cos x+c\\mathrm{e}^{-x}$\n \\task $\\mathrm{e}^{x}(a\\cos x+b\\sin x)+cx\\mathrm{e}^{-x}$\n \\end{tasks}",
     "tags": [
-      "求导法则"
+      "二阶常系数方程",
+      "微分方程综合"
     ],
     "thinking": 4,
     "difficulty": 4,
@@ -10112,7 +10131,7 @@
     "hints": [],
     "answer": "\\textbf{Solution}. A.\n\n 齐次方程$y''-2y'+2y=0$的特征方程为$r^{2}-2r+2=0$，解得$r=1\\pm i$.\n\n 对于$f_{1}(x)=\\mathrm{e}^{x}\\sin x$，$\\lambda+i\\omega = 1+i$是特征方程的单根，故可设特解为$y\n _{1}^{*}=x\\mathrm{e}^{x}(a\\cos x+b\\sin x)$；\n\n 对于$f_{2}(x)=\\mathrm{e}^{-x}$，$\\lambda = -1$不是特征方程的根，故可设特解为$y\n _{2}^{*}=c\\mathrm{e}^{-x}$.\n\n 由解的叠加原理，原方程的特解形式应设为\n \\[\n y^{*}=y_{1}^{*}+y_{2}^{*}=x\\mathrm{e}^{x}\n (a\\cos x+b\\sin x)+c\\mathrm{e}^{-x}.\n \\]",
     "solution": "",
-    "mainTag": "导数与微分"
+    "mainTag": "微分方程"
   },
   {
     "title": "微积分（B）（上）期末考试",
@@ -10638,7 +10657,8 @@
     "title": "微积分（B）（下）期末考试",
     "statement": "设幂级数$ \\displaystyle\\sum \\limits_{n=0}^{\\infty} a_n(x-1)^n $ 在 $ x = 3 $ 处条件收敛，则级数 $ \\displaystyle\\sum \\limits_{n=1}^{\\infty} \\dfrac{a_n}{2^n}(x+1)^n$在$x=-3$处（\\qquad）.\n\n \\begin{tasks}[label=\\textbf{\\Alph*.}, label-width=1.5em, column-sep=1em](2)\n \\task 绝对收敛\n \\task 条件收敛\n \\task 发散\n \\task 敛散性不确定\n \\end{tasks}",
     "tags": [
-      "函数极限"
+      "幂级数",
+      "数项级数"
     ],
     "thinking": 4,
     "difficulty": 4,
@@ -10647,7 +10667,7 @@
     "hints": [],
     "answer": "\\textbf{Solution}. A.\n\n 原级数在 \\(x=3\\) 处条件收敛，即$\\sum_{n=0}^{\\infty}a_n2^n$条件收敛，\n\n 特别地 \\(a_n2^n\\to0\\)，故 \\(\\{a_n2^n\\}\\) 有界. 于是存在常数 \\(M\\)，使得\n \\[\n |a_n|\\le \\frac{M}{2^n}.\n \\]\n\n 级数$\\sum_{n=1}^{\\infty}\\frac{a_n}{2^n}(x+1)^n$在 \\(x=-3\\) 处为\n \\[\n \\sum_{n=1}^{\\infty}\\frac{a_n}{2^n}(-2)^n=\\sum_{n=1}^{\\infty}(-1)^n a_n,\n \\]\n 且\n \\[\n \\sum |a_n|\\le M\\sum\\frac1{2^n}<\\infty.\n \\]\n 因此绝对收敛.",
     "solution": "",
-    "mainTag": "极限与连续"
+    "mainTag": "级数"
   },
   {
     "title": "微积分（B）（下）期末考试",

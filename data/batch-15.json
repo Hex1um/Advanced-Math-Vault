@@ -1512,7 +1512,8 @@
     "title": "1991 数学一 · 解答题",
     "statement": "将函数 $f(x) = 2 + |x| (-1 \\leqslant x \\leqslant 1)$ 展开成以2为周期的傅里叶级数，并由此求级数 $\\sum_{n=1}^{\\infty} \\frac{1}{n^2}$ 的和.",
     "tags": [
-      "二重积分"
+      "傅里叶级数",
+      "数项级数"
     ],
     "thinking": 6,
     "difficulty": 7,
@@ -1521,7 +1522,7 @@
     "hints": [],
     "answer": "$\\frac{1}{2} +\\frac{1}{\\pi}$",
     "solution": "所求概率 $p = \\frac{\\iint_{D} \\mathrm{d}x \\, \\mathrm{d}y}{\\frac{\\pi a^2}{2}} = \\frac{2}{\\pi a^2} \\int_{0}^{\\frac{\\pi}{4}} \\mathrm{d}\\theta \\int_{0}^{2a\\cos \\theta} r \\, \\mathrm{d}r$\n\n$$\n= \\frac {4}{\\pi} \\int_ {0} ^ {\\frac {\\pi}{4}} \\cos^ {2} \\theta d \\theta = \\frac {2}{\\pi} \\int_ {0} ^ {\\frac {\\pi}{4}} (1 + \\cos 2 \\theta) d \\theta = \\frac {1}{2} + \\frac {1}{\\pi}.\n$$\n\n十一、【解】 $F_{Z}(z) = P\\{Z \\leqslant z\\} = P\\{X + 2Y \\leqslant z\\} = \\iint_{x + 2y \\leqslant z} f(x, y) \\, \\mathrm{d}x \\, \\mathrm{d}y,$\n\n当 $z \\leqslant 0$ 时， $F_Z(z) = 0$\n\n当 $z > 0$ 时， $F_{Z}(z) = \\int_{0}^{z}\\mathrm{d}x\\int_{0}^{\\frac{z - x}{2}}2\\mathrm{e}^{-(x + 2y)}\\mathrm{d}y = \\int_{0}^{z}\\mathrm{e}^{-x}\\mathrm{d}x\\int_{0}^{\\frac{z - x}{2}}2\\mathrm{e}^{-2y}\\mathrm{d}y$\n\n$$\n= \\int_ {0} ^ {z} \\left(\\mathrm {e} ^ {- x} - \\mathrm {e} ^ {- z}\\right) \\mathrm {d} x = 1 - \\mathrm {e} ^ {- z} - z \\mathrm {e} ^ {- z},\n$$\n\n故随机变量 $Z$ 的分布函数为 $F_{Z}(z) = \\left\\{ \\begin{array}{ll}1 - \\mathrm{e}^{-z} - z\\mathrm{e}^{-z}, & z > 0,\\\\ 0, & z\\leqslant 0. \\end{array} \\right.$",
-    "mainTag": "积分"
+    "mainTag": "级数"
   },
   {
     "title": "1991 数学一 · 解答题",
@@ -1990,7 +1991,8 @@
     "title": "1993 数学一 · 填空题",
     "statement": "由曲线 $\\left\\{ \\begin{array}{l}3x^2 + 2y^2 = 12, \\\\ z = 0 \\end{array} \\right.$ 绕 $y$ 轴旋转一周而得到的旋转曲面在点 $(0, \\sqrt{3}, \\sqrt{2})$ 处的指向外侧的单位法向量为",
     "tags": [
-      "线性代数综合"
+      "平面与直线",
+      "曲面与曲线"
     ],
     "thinking": 5,
     "difficulty": 5,
@@ -1999,7 +2001,7 @@
     "hints": [],
     "answer": "$\\left\\{0, \\frac{\\sqrt{10}}{5}, \\frac{\\sqrt{15}}{5}\\right\\}$",
     "solution": "旋转曲面方程为 $\\Sigma:3x^{2} + 2y^{2} + 3z^{2} = 12$\n\n法向量为 $n = \\{6x,4y,6z\\}_{(0,\\sqrt{3},\\sqrt{2})} = \\{0,4\\sqrt{3},6\\sqrt{2}\\}$\n\n所求的单位法向量为 $n^0 = \\left\\{0, \\frac{\\sqrt{10}}{5}, \\frac{\\sqrt{15}}{5}\\right\\}$ .",
-    "mainTag": "线性代数"
+    "mainTag": "空间解析几何"
   },
   {
     "title": "1993 数学一 · 填空题",
@@ -2035,7 +2037,8 @@
     "title": "1993 数学一 · 填空题",
     "statement": "设 $n$ 阶矩阵 $\\mathbf{A}$ 的各行元素之和均为零，且 $\\mathbf{A}$ 的秩为 $n - 1$ ，则线性方程组 $\\mathbf{AX} = \\mathbf{0}$ 的通解为",
     "tags": [
-      "微分方程综合"
+      "线性方程组",
+      "矩阵运算"
     ],
     "thinking": 5,
     "difficulty": 5,
@@ -2044,7 +2047,7 @@
     "hints": [],
     "answer": "$X = k(1,1,\\dots ,1)^{\\mathrm{T}}(k$ 为任意常数)",
     "solution": "因为 $r(\\mathbf{A}) = n - 1$ ，所以 $\\mathbf{AX} = \\mathbf{0}$ 的基础解系含一个线性无关的解向量，又因为 $\\mathbf{A}\\left[ \\begin{array}{l}1\\\\ 1\\\\ \\vdots \\\\ 1 \\end{array} \\right] = \\mathbf{0}$ ，所以 $\\mathbf{AX} = \\mathbf{0}$ 的通解为 $\\mathbf{X} = k(1,1,\\dots ,1)^{\\mathrm{T}}(k$ 为任意常数）.\n\n# 二、选择题",
-    "mainTag": "微分方程"
+    "mainTag": "线性代数"
   },
   {
     "title": "1993 数学一 · 选择题",

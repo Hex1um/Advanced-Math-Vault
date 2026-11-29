@@ -928,7 +928,8 @@
     "title": "2017 数学一 · 解答题",
     "statement": "(本题满分 11 分)\n\n设3阶矩阵 $A = (\\pmb{\\alpha}_1, \\pmb{\\alpha}_2, \\pmb{\\alpha}_3)$ 有3个不同的特征值，且 $\\pmb{\\alpha}_3 = \\pmb{\\alpha}_1 + 2\\pmb{\\alpha}_2$\n\n（I）证明 $r(\\mathbf{A}) = 2$\n（Ⅱ）设 $\\pmb {\\beta} = \\pmb{\\alpha}_{1} + \\pmb{\\alpha}_{2} + \\pmb{\\alpha}_{3}$ ，求方程组 $Ax = \\beta$ 的通解",
     "tags": [
-      "微分方程综合"
+      "特征值与特征向量",
+      "矩阵运算"
     ],
     "thinking": 6,
     "difficulty": 7,
@@ -937,7 +938,7 @@
     "hints": [],
     "answer": "",
     "solution": "$(\\mathrm{I})E(Y) = \\int_{0}^{1}y\\cdot 2y\\mathrm{d}y = \\frac{2}{3},$\n\n$$\nP \\left\\{Y \\leqslant E (Y) \\right\\} = P \\left\\{Y \\leqslant \\frac {2}{3} \\right\\} = \\int_ {0} ^ {\\frac {2}{3}} 2 y \\mathrm {d} y = \\frac {4}{9}.\n$$\n\n（Ⅱ）方法一 $F_{Z}(z) = P\\{Z \\leqslant z\\} = P\\{X + Y \\leqslant z\\}$ ，\n\n当 $z < 0$ 时， $F_{Z}(z) = 0$\n\n当 $z \\geq 3$ 时， $F_Z(z) = 1$\n\n当 $0 \\leqslant z < 1$ 时， $F_Z(z) = P\\{X = 0, Y \\leqslant z\\} = P\\{X = 0, Y \\leqslant z\\}$\n\n$$\n= P \\{X = 0 \\} P \\{Y \\leqslant z \\} = \\frac {1}{2} \\int_ {0} ^ {z} 2 y \\mathrm {d} y = \\frac {z ^ {2}}{2};\n$$\n\n当 $1 \\leqslant z < 2$ 时， $F_{Z}(z) = P\\{X = 0, Y \\leqslant z\\} = P\\{X = 0\\} P\\{Y \\leqslant 1\\} = \\frac{1}{2}$\n\n当 $2 \\leqslant z < 3$ 时， $F_{Z}(z) = P\\{X = 0, Y \\leqslant z\\} + P\\{X = 2, Z \\leqslant z - 2\\}$\n\n$$\n\\begin{array}{l} = P \\{X = 0 \\} P \\{Y \\leqslant 1 \\} + P \\{X = 2 \\} P \\{Y \\leqslant z - 2 \\} \\\\ = \\frac {1}{2} + \\frac {1}{2} \\int_ {0} ^ {z - 2} 2 y d y = \\frac {1}{2} + \\frac {1}{2} (z - 2) ^ {2}, \\\\ \\end{array}\n$$\n\n即 $F_{Z}(z) = \\left\\{ \\begin{array}{ll}0, & z <   0,\\\\ \\frac{z^{2}}{2}, & 0\\leqslant z <   1,\\\\ \\frac{1}{2} +\\frac{1}{2} (z - 2)^{2}, & 2\\leqslant z <   3,\\\\ 1, & z\\geqslant 3, \\end{array} \\right.$\n\n概率密度为 $f_{Z}(z) = \\left\\{ \\begin{array}{ll} z, & 0 < z < 1, \\\\ z - 2, & 2 < z < 3, \\\\ 0, & \\text{其他}. \\end{array} \\right.$\n\n方法二 由全概率公式得\n\n$$\n\\begin{array}{l} F _ {Z} (z) = P \\{Z \\leqslant z \\} = P \\{X + Y \\leqslant z \\} \\\\ = P \\{X = 0 \\} P \\{X + Y \\leqslant z \\mid X = 0 \\} + P \\{X = 2 \\} P \\{X + Y \\leqslant z \\mid X = 2 \\} \\\\ = \\frac {1}{2} P \\{Y \\leqslant z \\} + \\frac {1}{2} P \\{Y \\leqslant z - 2 \\}, \\\\ \\end{array}\n$$\n\n当 $z < 0$ 时， $F_{Z}(z) = 0$\n\n当 $0 \\leqslant z < 1$ 时， $F_{Z}(z) = \\frac{1}{2} P\\{Y \\leqslant z\\} = \\frac{1}{2} \\int_{0}^{z} 2y \\, \\mathrm{d}y = \\frac{z^2}{2}$\n\n当 $1 \\leqslant z < 2$ 时， $F_{Z}(z) = \\frac{1}{2} P\\{Y \\leqslant 1\\} = \\frac{1}{2}$\n\n当 $2 \\leqslant z < 3$ 时， $F_{Z}(z) = \\frac{1}{2} + \\frac{1}{2} P\\{Y \\leqslant z - 2\\}$\n\n$$\n= \\frac {1}{2} + \\frac {1}{2} \\int_ {0} ^ {z - 2} 2 y d y = \\frac {1}{2} + \\frac {(z - 2) ^ {2}}{2};\n$$\n\n当 $z \\geqslant 3$ 时， $F_Z(z) = 1$\n\n故 $f_{Z}(z) = F^{\\prime}(z) = \\left\\{ \\begin{array}{ll}z, & 0 <   z <   1,\\\\ z - 2, & 2 <   z <   3,\\\\ 0, & \\text{其他}. \\end{array} \\right.$",
-    "mainTag": "微分方程"
+    "mainTag": "线性代数"
   },
   {
     "title": "2017 数学一 · 解答题",
@@ -1530,7 +1531,8 @@
     "title": "2019 数学一 · 填空题",
     "statement": "设 $A = (\\pmb{\\alpha}_1, \\pmb{\\alpha}_2, \\pmb{\\alpha}_3)$ 为 3 阶矩阵. 若 $\\pmb{\\alpha}_1, \\pmb{\\alpha}_2$ 线性无关，且 $\\pmb{\\alpha}_3 = -\\pmb{\\alpha}_1 + 2\\pmb{\\alpha}_2$ ，则线性方程组 $Ax = 0$ 的通解为",
     "tags": [
-      "微分方程综合"
+      "线性方程组",
+      "矩阵运算"
     ],
     "thinking": 5,
     "difficulty": 5,
@@ -1539,7 +1541,7 @@
     "hints": [],
     "answer": "$X = k\\binom{1}{-2} (k$ 为任意常数）",
     "solution": "因为 $\\alpha_{1},\\alpha_{2}$ 线性无关，且 $\\pmb{\\alpha}_{3} = -\\pmb{\\alpha}_{1} + 2\\pmb{\\alpha}_{2}$ ，所以 $r(A) = 2$\n\n于是方程组 $AX = 0$ 的基础解系含一个线性无关的解向量，\n\n由 $\\pmb{\\alpha}_{3} = -\\pmb{\\alpha}_{1} + 2\\pmb{\\alpha}_{2}$ 得 $\\pmb{\\alpha}_{1} - 2\\pmb{\\alpha}_{2} + \\pmb{\\alpha}_{3} = \\mathbf{0}$\n\n即 $\\binom{1}{-2}$ 为 $AX = 0$ 的一个非零解，故 $AX = 0$ 的通解为 $X = k\\binom{1}{-2} (k$ 为任意常数）.",
-    "mainTag": "微分方程"
+    "mainTag": "线性代数"
   },
   {
     "title": "2019 数学一 · 填空题",
@@ -1987,7 +1989,8 @@
     "title": "2020 数学一 · 解答题",
     "statement": "（本题满分11分）\n\n设二次型 $f(x_{1},x_{2}) = x_{1}^{2} - 4x_{1}x_{2} + 4x_{2}^{2}$ 经正交变换 $\\binom{x_1}{x_2}=\\mathbf{Q}\\binom{y_1}{y_2}$ 化为二次型 $g(y_{1},y_{2}) = ay_{1}^{2} + 4y_{1}y_{2} + by_{2}^{2}$ ，其中 $a\\geqslant b$\n\n（I）求 $a, b$ 的值；\n（Ⅱ）求正交矩阵 $Q$",
     "tags": [
-      "等价无穷小"
+      "二次型",
+      "矩阵运算"
     ],
     "thinking": 6,
     "difficulty": 7,
@@ -1996,13 +1999,14 @@
     "hints": [],
     "answer": "",
     "solution": "（I）令 $\\mathbf{A} = \\begin{pmatrix} 1 & -2 \\\\ -2 & 4 \\end{pmatrix}, \\mathbf{X} = \\begin{pmatrix} x_1 \\\\ x_2 \\end{pmatrix}$ ，则 $f(x_{1},x_{2}) = X^{\\mathrm{T}}AX$\n\n$$\n| \\lambda \\pmb {E} - \\pmb {A} | = \\left| \\begin{array}{c c} \\lambda - 1 & 2 \\\\ 2 & \\lambda - 4 \\end{array} \\right| = \\lambda (\\lambda - 5) = 0,\n$$\n\n解得 $\\mathbf{A}$ 的特征值为 $\\lambda_1 = 0, \\lambda_2 = 5$\n\n令 $\\pmb {B} = \\left( \\begin{array}{ll}a & 2\\\\ 2 & b \\end{array} \\right),\\pmb {Y} = \\left( \\begin{array}{l}y_1\\\\ y_2 \\end{array} \\right)$ 则 $g(y_{1},y_{2}) = Y^{\\mathrm{T}}BY$\n\n因为 $\\mathbf{A}\\sim \\mathbf{B}$ ，所以 $\\left\\{ \\begin{array}{l}\\operatorname {tr}\\mathbf{A} = \\operatorname {tr}\\mathbf{B},\\\\ |\\mathbf{A}| = |\\mathbf{B}|, \\end{array} \\right.$ 即 $\\left\\{ \\begin{array}{ll}a + b = 5,\\\\ ab = 4, \\end{array} \\right.$ 解得 $a = 4,b = 1$\n\n（Ⅱ）由 $0E - A = \\binom{-1}{2}\\rightarrow \\binom{1}{0}$ 得\n\n矩阵 $\\mathbf{A}$ 的属于 $\\lambda_{1} = 0$ 的特征向量 $\\alpha_{1} = \\binom{2}{1}$\n\n由 $5\\pmb {E} - \\pmb {A} = \\binom{4}{2}\\rightarrow \\binom{1}{0}\\frac{1}{2}$ 得\n\n矩阵 $\\mathbf{A}$ 的属于 $\\lambda_{2} = 5$ 的特征向量 $\\pmb{\\alpha}_{2} = \\left( \\begin{array}{c} - 1\\\\ 2 \\end{array} \\right)$\n\n令 $Q_{1} = \\frac{1}{\\sqrt{5}}\\binom{2}{1}\\binom{-1}{2}$ ，则 $Q_{1}^{\\mathrm{T}}AQ_{1} = \\binom{0}{0}$\n\n由 $0\\pmb {E} - \\pmb {B} = \\left( \\begin{array}{ll} - 4 & -2\\\\ -2 & -1 \\end{array} \\right)\\rightarrow \\left( \\begin{array}{ll}1 & \\frac{1}{2}\\\\ 0 & 0 \\end{array} \\right)$ 得\n\n矩阵 $\\pmb{B}$ 的属于 $\\lambda_{1} = 0$ 的特征向量 $\\pmb{\\beta}_{1} = \\left( \\begin{array}{c} - 1\\\\ 2 \\end{array} \\right)$\n\n由 $5\\pmb {E} - \\pmb {B} = \\binom{1}{-2}\\rightarrow \\binom{1}{0}$ 得\n\n矩阵 $\\pmb{B}$ 的属于 $\\lambda_{2} = 5$ 的特征向量 $\\pmb{\\beta}_{2} = \\binom{2}{1}$\n\n令 $Q_{2} = \\frac{1}{\\sqrt{5}}\\left( \\begin{array}{cc} - 1 & 2\\\\ 2 & 1 \\end{array} \\right)$ 则 $Q_{2}^{\\mathrm{T}}BQ_{2} = \\binom {0}{0},$\n\n由 $Q_{1}^{T}AQ_{1} = Q_{2}^{T}BQ_{2}$ 得 $\\pmb {B} = \\pmb {Q}_2\\pmb {Q}_1^{\\mathrm{T}}\\pmb {A}\\pmb {Q}_1\\pmb {Q}_2^{\\mathrm{T}}$\n\n所求的正交矩阵为 $Q = Q_{1}Q_{2}^{\\mathrm{T}} = \\frac{1}{\\sqrt{5}}\\binom{2}{1}\\cdot \\frac{1}{\\sqrt{5}}\\binom{-1}{2}\\cdot \\binom{2}{1} = \\frac{1}{5}\\binom{-4}{3}\\cdot \\binom{3}{4}.$",
-    "mainTag": "极限与连续"
+    "mainTag": "线性代数"
   },
   {
     "title": "2020 数学一 · 解答题",
     "statement": "（本题满分11分）\n\n设 $A$ 为2阶矩阵， $P = (\\alpha ,A\\alpha)$ ，其中 $\\pmb{\\alpha}$ 是非零向量且不是 $A$ 的特征向量\n\n（I）证明 $P$ 为可逆矩阵；\n（Ⅱ）若 $A^2\\alpha + A\\alpha - 6\\alpha = 0$ ，求 $P^{-1}AP$ ，并判断 $A$ 是否相似于对角矩阵.",
     "tags": [
-      "等价无穷小"
+      "特征值与特征向量",
+      "矩阵运算"
     ],
     "thinking": 6,
     "difficulty": 7,
@@ -2011,7 +2015,7 @@
     "hints": [],
     "answer": "",
     "solution": "（I）方法一\n\n（反证法）设 $P$ 不可逆，则 $\\alpha, A\\alpha$ 线性相关，即 $\\alpha, A\\alpha$ 成比例，\n\n于是 $\\alpha = kA\\alpha$ 或 $A\\alpha = l\\alpha$\n\n因为 $\\alpha$ 不是 $A$ 的特征向量，所以 $A\\alpha = l\\alpha$ 不可能；\n\n若 $\\alpha = kA\\alpha$ ，因为 $\\pmb{\\alpha}$ 为非零向量，所以 $k\\neq 0$ ，于是 $A\\alpha = \\frac{1}{k}\\alpha$ ，矛盾，\n\n故 $\\alpha, A\\alpha$ 线性无关，即 $P$ 可逆\n\n方法二\n\n（反证法）设 $P$ 不可逆，即 $\\alpha, A\\alpha$ 线性相关，则存在不全为零的常数 $k_{1}, k_{2}$ ，使得\n\n$$\nk _ {1} \\boldsymbol {\\alpha} + k _ {2} \\boldsymbol {A} \\boldsymbol {\\alpha} = \\mathbf {0},\n$$\n\n显然 $k_{2} \\neq 0$ ，因为若 $k_{2} = 0$ ，则 $k_{1}\\pmb{\\alpha} = \\mathbf{0}$ ，由 $\\pmb{\\alpha} \\neq \\mathbf{0}$ 得 $k_{1} = 0$ ，矛盾，故 $k_{2} \\neq 0$\n\n由 $k_{1}\\pmb {\\alpha} + k_{2}\\pmb {A}\\pmb {\\alpha} = \\pmb{0}$ 得 $A\\pmb {\\alpha} = -\\frac{k_1}{k_2}\\pmb {\\alpha}$ ，矛盾，故 $\\pmb{P}$ 可逆.\n\n（Ⅱ）由 $\\mathbf{A}\\mathbf{P} = \\mathbf{A}(\\pmb{\\alpha},\\mathbf{A}\\pmb{\\alpha}) = (\\mathbf{A}\\pmb{\\alpha},\\mathbf{A}^2\\pmb{\\alpha}) = (\\mathbf{A}\\pmb{\\alpha},6\\pmb{\\alpha} - \\mathbf{A}\\pmb{\\alpha}) = \\mathbf{P}\\left( \\begin{array}{cc}0 & 6\\\\ 1 & -1 \\end{array} \\right)$ 得\n\n$$\n\\boldsymbol {P} ^ {- 1} \\boldsymbol {A} \\boldsymbol {P} = \\left( \\begin{array}{c c} 0 & 6 \\\\ 1 & - 1 \\end{array} \\right).\n$$\n\n设 $\\mathbf{B} = \\begin{pmatrix} 0 & 6 \\\\ 1 & -1 \\end{pmatrix}$ , 则 $\\mathbf{A} \\sim \\mathbf{B}$ .\n\n由 $|\\lambda \\pmb {E} - \\pmb {B}| = \\left| \\begin{array}{cc}\\lambda & -6\\\\ -1 & 1 + \\lambda \\end{array} \\right| = (\\lambda +3)(\\lambda -2) = 0.$\n\n得 $\\lambda_{1} = -3, \\lambda_{2} = 2$ ，因为 $\\lambda_{1} \\neq \\lambda_{2}$ ，所以 $\\pmb{B}$ 可以相似对角化，则 $\\mathbf{A}$ 也可以相似对角化.（22）【解】（I）二维随机变量 $(X_{1}, Y)$ 的分布函数为\n\n$$\n\\begin{array}{l} F (x, y) = P \\left\\{X _ {1} \\leqslant x, Y \\leqslant y \\right\\} \\\\ = \\frac {1}{2} P \\left\\{X _ {1} \\leqslant x, Y \\leqslant y \\mid X _ {3} = 0 \\right\\} + \\frac {1}{2} P \\left\\{X _ {1} \\leqslant x, Y \\leqslant y \\mid X _ {3} = 1 \\right\\} \\\\ = \\frac {1}{2} P \\left\\{X _ {1} \\leqslant x, X _ {2} \\leqslant y \\right\\} + \\frac {1}{2} P \\left\\{X _ {1} \\leqslant x, X _ {1} \\leqslant y \\right\\} \\\\ = \\frac {1}{2} P \\left\\{X _ {1} \\leqslant x \\right\\} P \\left\\{X _ {2} \\leqslant y \\right\\} + \\frac {1}{2} P \\left\\{X _ {1} \\leqslant x, X _ {1} \\leqslant y \\right\\}, \\\\ \\end{array}\n$$\n\n当 $x < y$ 时，\n\n$$\nF (x, y) = \\frac {1}{2} \\Phi (x) \\Phi (y) + \\frac {1}{2} \\Phi (x);\n$$\n\n当 $x \\geqslant y$ 时，同理可得\n\n$$\nF (x, y) = \\frac {1}{2} \\Phi (x) \\Phi (y) + \\frac {1}{2} \\Phi (y),\n$$\n\n即 $F(x,y) = \\left\\{ \\begin{array}{ll} \\frac{1}{2}\\Phi (x)\\Phi (y) + \\frac{1}{2}\\Phi (x), & x < y,\\\\  \\frac{1}{2}\\Phi (x)\\Phi (y) + \\frac{1}{2}\\Phi (y), & x\\geqslant y. \\end{array} \\right.$\n\n（Ⅱ）Y的分布函数为\n\n$$\n\\begin{array}{l} F _ {Y} (y) = P \\left\\{Y \\leqslant y \\right\\} = \\frac {1}{2} P \\left\\{Y \\leqslant y \\mid X _ {3} = 0 \\right\\} + \\frac {1}{2} P \\left\\{Y \\leqslant y \\mid X _ {3} = 1 \\right\\} \\\\ = \\frac {1}{2} P \\left\\{X _ {2} \\leqslant y \\right\\} + \\frac {1}{2} P \\left\\{X _ {1} \\leqslant y \\right\\} = \\frac {1}{2} \\Phi (y) + \\frac {1}{2} \\Phi (y) = \\Phi (y), \\\\ \\end{array}\n$$\n\n则 $Y\\sim N(0,1)$",
-    "mainTag": "极限与连续"
+    "mainTag": "线性代数"
   },
   {
     "title": "2020 数学一 · 解答题",

@@ -1177,50 +1177,51 @@
       "difficulty": 2
     },
     {
-      "id": "q-HS3324",
+      "id": "q-HS3325",
       "type": "calc",
       "chapter": "c2",
       "points": [
         "p2-2"
       ],
-      "ref": "HS3324",
-      "sig": "1495079f50bffa7a",
+      "ref": "HS3325",
+      "sig": "9ee1b871186cb9c4",
       "source": "华中科技大学 2024-2025学年微积分（B）（上）期中考试",
       "difficulty": 2
     },
     {
-      "id": "q-HS3326",
+      "id": "q-HS3335",
       "type": "calc",
       "chapter": "c2",
       "points": [
-        "p2-2"
+        "p2-2",
+        "p3-3"
       ],
-      "ref": "HS3326",
-      "sig": "2eaadd4935d630eb",
+      "ref": "HS3335",
+      "sig": "717a6217bdf9782d",
       "source": "华中科技大学 2024-2025学年微积分（B）（上）期中考试",
-      "difficulty": 2
+      "difficulty": 3
     },
     {
-      "id": "q-HS3338",
+      "id": "q-HS3339",
       "type": "calc",
       "chapter": "c2",
       "points": [
         "p2-2"
       ],
-      "ref": "HS3338",
-      "sig": "09d9c3dfdef2f23b",
+      "ref": "HS3339",
+      "sig": "39ec49cad6b1c622",
       "source": "华中科技大学 2024-2025学年微积分（B）（上）期末考试",
       "difficulty": 1
     },
     {
-      "id": "q-HS3348",
+      "id": "q-HS3349",
       "type": "calc",
       "chapter": "c2",
       "points": [
         "p2-2"
       ],
-      "ref": "HS3348",
-      "sig": "46b726b8982144d0",
+      "ref": "HS3349",
+      "sig": "9b213b4cff5ba23a",
       "source": "华中科技大学 2024-2025学年微积分（B）（上）期末考试",
       "difficulty": 2
     },
@@ -1273,51 +1274,50 @@
       "difficulty": 2
     },
     {
-      "id": "q-HS3325",
+      "id": "q-HS3324",
       "type": "calc",
       "chapter": "c2",
       "points": [
         "p2-4"
       ],
-      "ref": "HS3325",
-      "sig": "9ee1b871186cb9c4",
+      "ref": "HS3324",
+      "sig": "1495079f50bffa7a",
       "source": "华中科技大学 2024-2025学年微积分（B）（上）期中考试",
       "difficulty": 2
     },
     {
-      "id": "q-HS3335",
-      "type": "calc",
-      "chapter": "c2",
-      "points": [
-        "p2-4",
-        "p3-3"
-      ],
-      "ref": "HS3335",
-      "sig": "717a6217bdf9782d",
-      "source": "华中科技大学 2024-2025学年微积分（B）（上）期中考试",
-      "difficulty": 3
-    },
-    {
-      "id": "q-HS3339",
+      "id": "q-HS3326",
       "type": "calc",
       "chapter": "c2",
       "points": [
         "p2-4"
       ],
-      "ref": "HS3339",
-      "sig": "39ec49cad6b1c622",
+      "ref": "HS3326",
+      "sig": "2eaadd4935d630eb",
+      "source": "华中科技大学 2024-2025学年微积分（B）（上）期中考试",
+      "difficulty": 2
+    },
+    {
+      "id": "q-HS3338",
+      "type": "calc",
+      "chapter": "c2",
+      "points": [
+        "p2-4"
+      ],
+      "ref": "HS3338",
+      "sig": "09d9c3dfdef2f23b",
       "source": "华中科技大学 2024-2025学年微积分（B）（上）期末考试",
       "difficulty": 1
     },
     {
-      "id": "q-HS3349",
+      "id": "q-HS3348",
       "type": "calc",
       "chapter": "c2",
       "points": [
         "p2-4"
       ],
-      "ref": "HS3349",
-      "sig": "9b213b4cff5ba23a",
+      "ref": "HS3348",
+      "sig": "46b726b8982144d0",
       "source": "华中科技大学 2024-2025学年微积分（B）（上）期末考试",
       "difficulty": 2
     },
@@ -1910,6 +1910,18 @@
       "difficulty": 2
     },
     {
+      "id": "q-HS2047",
+      "type": "fill",
+      "chapter": "c6",
+      "points": [
+        "p6-2"
+      ],
+      "ref": "HS2047",
+      "sig": "e1d213be0852e90c",
+      "source": "1993 年全国硕士研究生招生考试 数学（一）",
+      "difficulty": 2
+    },
+    {
       "id": "q-HS2683",
       "type": "fill",
       "chapter": "c6",
@@ -1942,18 +1954,6 @@
       ],
       "ref": "HS7207",
       "sig": "f07257194cba7f87",
-      "source": "柳贯一题型专项 · 第144节 求直线方程",
-      "difficulty": 2
-    },
-    {
-      "id": "q-HS7208",
-      "type": "calc",
-      "chapter": "c6",
-      "points": [
-        "p6-2"
-      ],
-      "ref": "HS7208",
-      "sig": "2829c0fce64ce5c6",
       "source": "柳贯一题型专项 · 第144节 求直线方程",
       "difficulty": 2
     },
@@ -2150,6 +2150,32 @@
       "difficulty": 2
     },
     {
+      "id": "q-HS2932",
+      "type": "calc",
+      "chapter": "c8",
+      "points": [
+        "p8-1",
+        "p9-2"
+      ],
+      "ref": "HS2932",
+      "sig": "8c987c398d584565",
+      "source": "华中科技大学 2016-2017学年微积分（一）（下）期末考试",
+      "difficulty": 2
+    },
+    {
+      "id": "q-HS5760",
+      "type": "calc",
+      "chapter": "c8",
+      "points": [
+        "p8-1",
+        "p9-2"
+      ],
+      "ref": "HS5760",
+      "sig": "089dbf6bba1da50d",
+      "source": "华中科技大学 2016-2017学年微积分（一）（下）期末考试",
+      "difficulty": 2
+    },
+    {
       "id": "q-HS1635",
       "type": "calc",
       "chapter": "c8",
@@ -2170,30 +2196,6 @@
       ],
       "ref": "HS1636",
       "sig": "68f55e724907279e",
-      "source": "数学笔记截图 #023",
-      "difficulty": 2
-    },
-    {
-      "id": "q-HS1637",
-      "type": "calc",
-      "chapter": "c8",
-      "points": [
-        "p8-1"
-      ],
-      "ref": "HS1637",
-      "sig": "a8ef82b91ab4138b",
-      "source": "数学笔记截图 #023",
-      "difficulty": 3
-    },
-    {
-      "id": "q-HS1638",
-      "type": "calc",
-      "chapter": "c8",
-      "points": [
-        "p8-1"
-      ],
-      "ref": "HS1638",
-      "sig": "5ede68cc58df95c0",
       "source": "数学笔记截图 #023",
       "difficulty": 2
     },
@@ -2318,30 +2320,6 @@
       "difficulty": 2
     },
     {
-      "id": "q-HS2036",
-      "type": "calc",
-      "chapter": "c9",
-      "points": [
-        "p9-2"
-      ],
-      "ref": "HS2036",
-      "sig": "a3cdefc8e67bf106",
-      "source": "1992 年全国硕士研究生招生考试 数学（一）",
-      "difficulty": 1
-    },
-    {
-      "id": "q-HS2038",
-      "type": "calc",
-      "chapter": "c9",
-      "points": [
-        "p9-2"
-      ],
-      "ref": "HS2038",
-      "sig": "5e75b5879e4a428a",
-      "source": "1992 年全国硕士研究生招生考试 数学（一）",
-      "difficulty": 2
-    },
-    {
       "id": "q-HS3405",
       "type": "calc",
       "chapter": "c10",
@@ -2390,6 +2368,30 @@
       "difficulty": 2
     },
     {
+      "id": "q-HS3445",
+      "type": "calc",
+      "chapter": "c10",
+      "points": [
+        "p10-2"
+      ],
+      "ref": "HS3445",
+      "sig": "1330974e6bb688cd",
+      "source": "华中科技大学 2024-2025学年微积分（B）（下）期末考试",
+      "difficulty": 1
+    },
+    {
+      "id": "q-HS5936",
+      "type": "calc",
+      "chapter": "c10",
+      "points": [
+        "p10-2"
+      ],
+      "ref": "HS5936",
+      "sig": "9176026cc15c8204",
+      "source": "华中科技大学 2024-2025学年微积分（B）（下）期末考试",
+      "difficulty": 1
+    },
+    {
       "id": "q-HS1171",
       "type": "calc",
       "chapter": "c10",
@@ -2410,30 +2412,6 @@
       ],
       "ref": "HS1173",
       "sig": "213c59d4ecc4cc3e",
-      "source": "数学笔记截图 #042",
-      "difficulty": 2
-    },
-    {
-      "id": "q-HS1175",
-      "type": "calc",
-      "chapter": "c10",
-      "points": [
-        "p10-2"
-      ],
-      "ref": "HS1175",
-      "sig": "8f68c8e4bc8edcb3",
-      "source": "数学笔记截图 #042",
-      "difficulty": 2
-    },
-    {
-      "id": "q-HS1177",
-      "type": "calc",
-      "chapter": "c10",
-      "points": [
-        "p10-2"
-      ],
-      "ref": "HS1177",
-      "sig": "6d8fc6f5a7448480",
       "source": "数学笔记截图 #042",
       "difficulty": 2
     },
@@ -2486,51 +2464,51 @@
       "difficulty": 2
     },
     {
-      "id": "q-HS1352",
+      "id": "q-HS3410",
       "type": "calc",
       "chapter": "c11",
       "points": [
         "p11-2"
       ],
-      "ref": "HS1352",
-      "sig": "790d744c81f73620",
-      "source": "数学笔记截图 #012",
+      "ref": "HS3410",
+      "sig": "ec24537bf4de3d5d",
+      "source": "华中科技大学 2025-2026学年微积分（B）（上）期末考试",
+      "difficulty": 1
+    },
+    {
+      "id": "q-HS5928",
+      "type": "calc",
+      "chapter": "c11",
+      "points": [
+        "p11-2"
+      ],
+      "ref": "HS5928",
+      "sig": "eb2d1d90c636bd13",
+      "source": "华中科技大学 2025-2026学年微积分（B）（上）期末考试",
+      "difficulty": 1
+    },
+    {
+      "id": "q-HS2903",
+      "type": "calc",
+      "chapter": "c11",
+      "points": [
+        "p11-2"
+      ],
+      "ref": "HS2903",
+      "sig": "7a9aee0865b34d3a",
+      "source": "华中科技大学 2016-2017学年微积分（一）（下）期中考试",
       "difficulty": 2
     },
     {
-      "id": "q-HS1353",
+      "id": "q-HS2904",
       "type": "calc",
       "chapter": "c11",
       "points": [
         "p11-2"
       ],
-      "ref": "HS1353",
-      "sig": "20761c7e21913719",
-      "source": "数学笔记截图 #012",
-      "difficulty": 2
-    },
-    {
-      "id": "q-HS1354",
-      "type": "calc",
-      "chapter": "c11",
-      "points": [
-        "p11-2"
-      ],
-      "ref": "HS1354",
-      "sig": "2abb7203a19893d3",
-      "source": "数学笔记截图 #012",
-      "difficulty": 2
-    },
-    {
-      "id": "q-HS1355",
-      "type": "calc",
-      "chapter": "c11",
-      "points": [
-        "p11-2"
-      ],
-      "ref": "HS1355",
-      "sig": "f96e336a95211353",
-      "source": "数学笔记截图 #012",
+      "ref": "HS2904",
+      "sig": "634ab7eff21ed658",
+      "source": "华中科技大学 2016-2017学年微积分（一）（下）期中考试",
       "difficulty": 2
     },
     {
