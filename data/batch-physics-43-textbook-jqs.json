@@ -225,38 +225,5 @@
    "textbookRef": "漆安慎《力学》第4版 习题10.6.3"
   },
   "subject": "physics"
- },
- {
-  "title": "摩托车在竖直圆筒内壁旋转的最小线速度（R=3.0 m，μ=0.6）",
-  "statement": "摩托车选手在竖直放置的圆筒内壁上于水平面内旋转。筒内壁半径 $R=3.0\\ \\mathrm{m}$，轮胎与壁面间的静摩擦因数 $\\mu_s=0.6$。求摩托车不致滑下的最小线速度（取 $g=9.8\\ \\mathrm{m/s^2}$）。",
-  "mainTag": "力学",
-  "tags": [
-   "牛顿定律与非惯性系"
-  ],
-  "kind": "计算题",
-  "thinking": 4,
-  "difficulty": 4,
-  "calc": 2,
-  "source": "漆安慎《力学》第4版 习题3.5.4",
-  "hints": [
-   "竖直方向静摩擦与重力平衡：$f\\le\\mu_sN$，且 $f=mg$。",
-   "水平方向筒壁支持力提供向心力：$N=mv^2/R$。"
-  ],
-  "answer": "7.0\\ \\mathrm{m/s}",
-  "solution": "在随车一起绕轴转动的参考系中，车受三个力：重力 $mg$（向下）、筒壁支持力 $N$（指向轴）、静摩擦力 $f$（向上），以及惯性离心力 $mv^2/R$（背离轴）。\n\n竖直方向：$f=mg$；水平方向：$N=mv^2/R$。\n\n不滑下的条件是静摩擦不超过最大静摩擦：\n\n$$mg\\le\\mu_sN=\\mu_s\\frac{mv^2}{R}\\ \\Longrightarrow\\ v\\ge\\sqrt{\\frac{gR}{\\mu_s}}.$$\n\n代入 $R=3.0\\ \\mathrm{m}$、$\\mu_s=0.6$：\n\n$$v_{\\min}=\\sqrt{\\frac{9.8\\times3.0}{0.6}}=\\sqrt{49}=7.0\\ \\mathrm{m/s}.$$\n\n（此时 $N=mg/\\mu_s=1.67mg$，摩擦刚好达到最大静摩擦。）\n\n**易错点**：$\\mu_s$ 乘的是**支持力**（向心力），不是重力；速度越小 $N$ 越小，摩擦上限越低，所以存在下界而不是上界。",
-  "physicsMeta": {
-   "course": "general",
-   "answerType": "numeric_unit",
-   "unit": "m/s",
-   "methods": [
-    "非惯性系",
-    "向心力",
-    "临界摩擦"
-   ],
-   "constants": [],
-   "diagrams": [],
-   "textbookRef": "漆安慎《力学》第4版 习题3.5.4"
-  },
-  "subject": "physics"
  }
 ]
