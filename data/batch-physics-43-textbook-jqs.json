@@ -1,0 +1,262 @@
+[
+ {
+  "title": "抛物线轨道上圆柱体的瞬时速度（y=x²/200）",
+  "statement": "一小圆柱体沿抛物线轨道运动，轨道方程为 $y=x^2/200$（长度单位 mm）。第一次观察到圆柱体在 $x=249\\ \\mathrm{mm}$ 处，经过 $2\\ \\mathrm{ms}$ 后圆柱体移到 $x=234\\ \\mathrm{mm}$ 处。求圆柱体瞬时速度的大小。",
+  "mainTag": "力学",
+  "tags": [
+   "质点运动学"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "漆安慎《力学》第4版 习题2.2.2",
+  "hints": [
+   "用两点间的平均速度近似瞬时速度：$\\bar v=\\Delta \\vec r/\\Delta t$。",
+   "位移的 $y$ 分量由轨道方程给出：$\\Delta y=\\left(x_2^2-x_1^2\\right)/200$。"
+  ],
+  "answer": "19.6\\ \\mathrm{m/s}",
+  "solution": "由轨道方程算出两点的纵坐标：\n\n$$y_1=\\frac{249^2}{200}=310.0\\ \\mathrm{mm},\\qquad y_2=\\frac{234^2}{200}=273.8\\ \\mathrm{mm}.$$\n\n在 $\\Delta t=2\\ \\mathrm{ms}$ 内，位移分量为\n\n$$\\Delta x=234-249=-15\\ \\mathrm{mm},\\qquad \\Delta y=273.8-310.0=-36.2\\ \\mathrm{mm}.$$\n\n平均速度即瞬时速度的近似值：\n\n$$\\bar v_x=-7.5\\ \\mathrm{m/s},\\qquad \\bar v_y=-18.1\\ \\mathrm{m/s},$$\n\n$$\\left|\\bar v\\right|=\\sqrt{7.5^2+18.1^2}=19.6\\ \\mathrm{m/s}.$$\n\n方向沿轨道切线向下（与 $x$ 轴正方向夹角约 $-112^\\circ$，即向左下方）。\n\n**易错点**：$\\Delta t=2\\ \\mathrm{ms}=2\\times10^{-3}\\ \\mathrm{s}$，$\\mathrm{mm/ms}$ 与 $\\mathrm{m/s}$ 数值相同，不必再换算系数。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "m/s",
+   "methods": [
+    "位移与平均速度",
+    "极限近似"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "漆安慎《力学》第4版 习题2.2.2"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "渡河：直渡与垂直渡河求河宽、船速、水速",
+  "statement": "河的两岸互相平行。一船由 $A$ 点朝与岸垂直的方向匀速驶去，经 $10\\ \\mathrm{min}$ 到达对岸的 $C$ 点；若船从 $A$ 点出发，速率不变但要垂直地到达彼岸的 $B$ 点，需要 $12.5\\ \\mathrm{min}$。已知 $BC=120\\ \\mathrm{m}$。求河宽。",
+  "mainTag": "力学",
+  "tags": [
+   "质点运动学"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 3,
+  "source": "漆安慎《力学》第4版 习题2.8.4",
+  "hints": [
+   "两次渡河的时间之差来自「船头必须偏向上游」，合速度的过河分量变小。",
+   "水流速度由第一次渡河的横向漂移除以时间得到。"
+  ],
+  "answer": "200\\ \\mathrm{m}",
+  "solution": "设河宽 $d$、船在静水中的速率 $u$、水流速率 $v$。\n\n**第一次**：船头垂直对岸，过河时间 $t_1=600\\ \\mathrm{s}$，$d=u t_1$；同时被水冲向下游 $BC=vt_1$，故\n\n$$v=\\frac{BC}{t_1}=\\frac{120}{600}=0.20\\ \\mathrm{m/s}.$$\n\n**第二次**：要沿垂直河岸的直线到 $B$，船头须偏向上游，合速度的过河分量为 $\\sqrt{u^2-v^2}$，时间 $t_2=750\\ \\mathrm{s}$：\n\n$$d=\\sqrt{u^2-v^2}\\,t_2.$$\n\n与 $d=u t_1$ 联立，$u\\times600=\\sqrt{u^2-0.04}\\times750$，即 $0.8u=\\sqrt{u^2-0.04}$，两边平方得 $0.36u^2=0.04$，解得\n\n$$u=\\frac13\\ \\mathrm{m/s}=0.33\\ \\mathrm{m/s},\\qquad d=200\\ \\mathrm{m}.$$\n\n（第二次渡河时船相对岸的速度大小为 $\\sqrt{u^2-v^2}=0.267\\ \\mathrm{m/s}$。）\n\n**易错点**：第二次的 12.5 min 是**合速度**过河的时间，不是船速；若把 $d=u t_2$ 直接用，会得到 $d=250\\ \\mathrm{m}$。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "m",
+   "methods": [
+    "速度合成",
+    "相对运动"
+   ],
+   "constants": [
+    "水速 $u$",
+    "船速 $v$"
+   ],
+   "diagrams": [],
+   "textbookRef": "漆安慎《力学》第4版 习题2.8.4"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "平行臂炉门：门中心的速度（臂长 1.5 m，ω=10 rad/s）",
+  "statement": "钢制炉门由两个长 $1.5\\ \\mathrm{m}$ 的平行臂 $AB$ 和 $CD$ 支撑，两臂以角速率 $\\omega=10\\ \\mathrm{rad/s}$ 逆时针转动（平行四边形机构，门作平动）。求臂与铅直方向成 $45^\\circ$ 时门中心 $G$ 的速度大小。",
+  "mainTag": "力学",
+  "tags": [
+   "刚体平面平行运动"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 2,
+  "source": "漆安慎《力学》第4版 习题7.1.5",
+  "hints": [
+   "AB 与 CD 等长且平行，炉门作**平动**：门上每点速度相同。",
+   "门中心到固定转轴的距离恒等于臂长。"
+  ],
+  "answer": "15\\ \\mathrm{m/s}",
+  "solution": "两臂等长、互相平行，构成平行四边形机构，所以炉门始终作平动——门上各点的速度、加速度都相同。\n\n门中心 $G$ 到两固定支点连线的中点距离恒为臂长 $l=1.5\\ \\mathrm{m}$，因此 $G$ 沿半径 $l$ 的圆运动，角速率就是臂的角速率 $\\omega$：\n\n$$v_G=\\omega l=10\\times1.5=15\\ \\mathrm{m/s}.$$\n\n加速度只有法向分量（匀角速率）：\n\n$$a_G=\\omega^2l=10^2\\times1.5=1.5\\times10^2\\ \\mathrm{m/s^2},$$\n\n方向恒由 $G$ 指向转动中心。\n\n**易错点**：$v_G$ 与臂的倾角 $45^\\circ$ 无关（这正是平动机构的特征）；若误当成绕支点 $A$ 的定轴转动，会把速度算成 $\\omega\\cdot l/2$ 之类的错值。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "m/s",
+   "methods": [
+    "刚体平动",
+    "圆周运动"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "漆安慎《力学》第4版 习题7.1.5"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "提琴弦按指位置：440 Hz → 528 Hz（弦长 50 cm）",
+  "statement": "一提琴弦长 $50\\ \\mathrm{cm}$，两端固定。不用手指按时，发出的声音是 A 调 $440\\ \\mathrm{Hz}$。若欲发出 C 调 $528\\ \\mathrm{Hz}$，手指应按在何处（即距弦端多远）？",
+  "mainTag": "振动与波",
+  "tags": [
+   "平面简谐波"
+  ],
+  "kind": "计算题",
+  "thinking": 3,
+  "difficulty": 3,
+  "calc": 2,
+  "source": "漆安慎《力学》第4版 习题10.5.10",
+  "hints": [
+   "两端固定的弦，基频 $f=\\dfrac{1}{2L}\\sqrt{\\dfrac{T}{\\mu}}$，频率与弦长成反比。",
+   "按指后有效弦长为 $L'=L\\cdot f/f'$，按点到弦端的距离为 $L-L'$。"
+  ],
+  "answer": "8.3\\ \\mathrm{cm}",
+  "solution": "两端固定弦的基频\n\n$$f=\\frac{1}{2L}\\sqrt{\\frac{T}{\\mu}}\\propto\\frac1L,$$\n\n所以在张力与线密度不变时，$fL=f'L'$。按指后有效弦长\n\n$$L'=L\\cdot\\frac{f}{f'}=50\\times\\frac{440}{528}=41.7\\ \\mathrm{cm}.$$\n\n手指应按在距弦端\n\n$$\\Delta L=L-L'=50-41.7=8.3\\ \\mathrm{cm}$$\n\n处（即从琴码量起 41.7 cm 的位置，音高升高 3 个半音，频率比 $2^{3/12}=1.19\\approx528/440$）。\n\n**易错点**：频率与弦长成**反**比，不是正比；按在弦的正中间得到的是高八度（880 Hz），而不是 528 Hz。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "cm",
+   "methods": [
+    "弦振动基频",
+    "驻波"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "漆安慎《力学》第4版 习题10.5.10"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "弦的频率提高一倍，张力要增加几倍",
+  "statement": "张紧的提琴弦能发出某一种音调。若欲使它发出的频率比原来提高一倍，问弦内张力应增加多少倍？",
+  "mainTag": "振动与波",
+  "tags": [
+   "平面简谐波"
+  ],
+  "kind": "计算题",
+  "thinking": 3,
+  "difficulty": 3,
+  "calc": 1,
+  "source": "漆安慎《力学》第4版 习题10.5.11",
+  "hints": [
+   "$f=\\dfrac{1}{2L}\\sqrt{\\dfrac{T}{\\mu}}$，频率与张力的平方根成正比。",
+   "「提高一倍」指 $f'=2f$，对应 $T'=4T$，即增加 3 倍。"
+  ],
+  "answer": "3",
+  "solution": "两端固定弦的基频\n\n$$f=\\frac{1}{2L}\\sqrt{\\frac{T}{\\mu}}\\ \\Longrightarrow\\ f\\propto\\sqrt{T}.$$\n\n频率提高一倍即 $f'=2f$，故\n\n$$\\frac{T'}{T}=\\left(\\frac{f'}{f}\\right)^2=4,$$\n\n张力要变为原来的 $4$ 倍，即**增加 3 倍**（$\\Delta T=3T$）。\n\n**易错点**：「提高一倍」= 变为 2 倍，不是变为 3 倍，也不等于「增加一倍」之外再加原值；张力按平方关系变化，所以是 4 倍而不是 2 倍。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric",
+   "unit": "",
+   "methods": [
+    "弦振动基频",
+    "标度关系"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "漆安慎《力学》第4版 习题10.5.11"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "两观察者相向运动时的拍频（1000 Hz，10 m/s）",
+  "statement": "两个观察者 $A$ 和 $B$ 携带频率均为 $1000\\ \\mathrm{Hz}$ 的声源。如果 $A$ 静止，而 $B$ 以 $10\\ \\mathrm{m/s}$ 的速率向 $A$ 运动，求 $A$ 听到的拍频。设声速为 $340\\ \\mathrm{m/s}$。",
+  "mainTag": "振动与波",
+  "tags": [
+   "多普勒效应"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 2,
+  "source": "漆安慎《力学》第4版 习题10.6.2",
+  "hints": [
+   "运动声源靠近静止观察者：$f'=f\\dfrac{u}{u-v}$。",
+   "$A$ 同时听到自己的 1000 Hz 声源和 B 传来的升高后的频率，拍频是两者之差。"
+  ],
+  "answer": "30.3\\ \\mathrm{Hz}",
+  "solution": "$A$ 静止，$B$ 的声源以 $v=10\\ \\mathrm{m/s}$ 靠近，$A$ 收到的频率\n\n$$f_A=f\\frac{u}{u-v}=1000\\times\\frac{340}{340-10}=1030.3\\ \\mathrm{Hz}.$$\n\n$A$ 自己携带的声源频率仍是 $1000\\ \\mathrm{Hz}$，两者叠加产生拍：\n\n$$\\nu_A=f_A-f=30.3\\ \\mathrm{Hz}.$$\n\n同理，$B$ 迎着 $A$ 的声源运动（观察者靠近静止声源）：\n\n$$f_B=f\\frac{u+v}{u}=1000\\times\\frac{350}{340}=1029.4\\ \\mathrm{Hz},\\qquad \\nu_B=29.4\\ \\mathrm{Hz}.$$\n\n两者不相等，因为「声源动」与「观察者动」的多普勒公式不同（差一个 $u/(u-v)$ 与 $(u+v)/u$）。\n\n**易错点**：算 $A$ 听到的拍时，$A$ 自己声源的频率不因 B 的运动而改变；把两个频率都按多普勒效应处理会得到 0。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "Hz",
+   "methods": [
+    "多普勒效应",
+    "拍频"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "漆安慎《力学》第4版 习题10.6.2"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "音叉靠近墙壁时的拍频反求频率（2.5 m/s，3 Hz）",
+  "statement": "一音叉以 $v_s=2.5\\ \\mathrm{m/s}$ 的速率接近墙壁，观察者在音叉后面听到拍音频率 $\\nu=3\\ \\mathrm{Hz}$。求音叉振动频率。声速为 $340\\ \\mathrm{m/s}$。",
+  "mainTag": "振动与波",
+  "tags": [
+   "多普勒效应"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 3,
+  "source": "漆安慎《力学》第4版 习题10.6.3",
+  "hints": [
+   "直接声：声源远离观察者，$f_1=f\\dfrac{u}{u+v_s}$。",
+   "反射声：$f_2=f\\dfrac{u}{u-v_s}$；拍频是两者之差。"
+  ],
+  "answer": "204\\ \\mathrm{Hz}",
+  "solution": "观察者在音叉**后面**（远离墙壁的一侧），因此听到两束声：\n\n**（1）直接传来的声**：声源（音叉）以 $v_s$ 远离观察者，频率降低\n\n$$f_1=f\\frac{u}{u+v_s}.$$\n\n**（2）经墙壁反射的声**：先由音叉接近静止的墙，墙上\"接收\"到的频率为 $f'=f\\dfrac{u}{u-v_s}$；反射波由静止的墙发出，观察者收到的仍是 $f'$。\n\n两束叠加，拍频\n\n$$\\nu=f'-f_1=f\\left(\\frac{u}{u-v_s}-\\frac{u}{u+v_s}\\right)=f\\cdot\\frac{2uv_s}{u^2-v_s^2}.$$\n\n代入 $u=340\\ \\mathrm{m/s}$、$v_s=2.5\\ \\mathrm{m/s}$、$\\nu=3\\ \\mathrm{Hz}$：\n\n$$\\frac{2uv_s}{u^2-v_s^2}=\\frac{2\\times340\\times2.5}{340^2-2.5^2}=1.471\\times10^{-2},$$\n\n$$f=\\frac{3}{1.471\\times10^{-2}}=2.04\\times10^2\\ \\mathrm{Hz}.$$\n\n因为 $v_s\\ll u$，上式可近似为 $\\nu\\approx f\\dfrac{2v_s}{u}$，即 $f\\approx\\dfrac{340\\times3}{2\\times2.5}=204\\ \\mathrm{Hz}$，与精确值一致。\n\n**易错点**：直接声是**远离**（$u/(u+v_s)$），不是靠近；若误用 $\\nu=f\\dfrac{v_s}{u-v_s}$ 会得到 405 Hz，差别正来自漏掉直接声的降频。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "Hz",
+   "methods": [
+    "多普勒效应",
+    "拍频"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "漆安慎《力学》第4版 习题10.6.3"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "摩托车在竖直圆筒内壁旋转的最小线速度（R=3.0 m，μ=0.6）",
+  "statement": "摩托车选手在竖直放置的圆筒内壁上于水平面内旋转。筒内壁半径 $R=3.0\\ \\mathrm{m}$，轮胎与壁面间的静摩擦因数 $\\mu_s=0.6$。求摩托车不致滑下的最小线速度（取 $g=9.8\\ \\mathrm{m/s^2}$）。",
+  "mainTag": "力学",
+  "tags": [
+   "牛顿定律与非惯性系"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 2,
+  "source": "漆安慎《力学》第4版 习题3.5.4",
+  "hints": [
+   "竖直方向静摩擦与重力平衡：$f\\le\\mu_sN$，且 $f=mg$。",
+   "水平方向筒壁支持力提供向心力：$N=mv^2/R$。"
+  ],
+  "answer": "7.0\\ \\mathrm{m/s}",
+  "solution": "在随车一起绕轴转动的参考系中，车受三个力：重力 $mg$（向下）、筒壁支持力 $N$（指向轴）、静摩擦力 $f$（向上），以及惯性离心力 $mv^2/R$（背离轴）。\n\n竖直方向：$f=mg$；水平方向：$N=mv^2/R$。\n\n不滑下的条件是静摩擦不超过最大静摩擦：\n\n$$mg\\le\\mu_sN=\\mu_s\\frac{mv^2}{R}\\ \\Longrightarrow\\ v\\ge\\sqrt{\\frac{gR}{\\mu_s}}.$$\n\n代入 $R=3.0\\ \\mathrm{m}$、$\\mu_s=0.6$：\n\n$$v_{\\min}=\\sqrt{\\frac{9.8\\times3.0}{0.6}}=\\sqrt{49}=7.0\\ \\mathrm{m/s}.$$\n\n（此时 $N=mg/\\mu_s=1.67mg$，摩擦刚好达到最大静摩擦。）\n\n**易错点**：$\\mu_s$ 乘的是**支持力**（向心力），不是重力；速度越小 $N$ 越小，摩擦上限越低，所以存在下界而不是上界。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "m/s",
+   "methods": [
+    "非惯性系",
+    "向心力",
+    "临界摩擦"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "漆安慎《力学》第4版 习题3.5.4"
+  },
+  "subject": "physics"
+ }
+]

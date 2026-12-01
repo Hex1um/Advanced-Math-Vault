@@ -224,8 +224,44 @@ function doPurgeRefs(db) {
   return db;
 }
 
-function doHideUsers(db) {
-  const touched = [];
+/* 只留教材原题：删掉「自编 / 参数化变式 / 教材题材改写」的题。
+
+   判定依据是来源字段——带章节或习题号的才算原题（`习题2.1.1`、`§3–§4`、`Ch.4`）：
+     · physicsMeta.textbookRef 里出现 习题 / 例题 / § / Ch.
+     · source 里出现 «习题 3.4.1» 这种编号
+   其余（「经典教材题型 · 斜面摩擦」「大学物理力学精选」「漆安慎《力学》· 质点运动学」）
+   都是自己按题材写的，本轮用户要求清掉。 */
+const TEXTBOOK_RE = /习题|例题|§|Chapter|Ch\./;
+
+function isTextbookOriginal(p) {
+  const meta = p.physicsMeta || {};
+  const ref = String(meta.textbookRef || '');
+  const src = String(p.source || '');
+  return TEXTBOOK_RE.test(ref) || /习题\s*[0-9]/.test(src) || /习题\s*[0-9]/.test(ref);
+}
+
+function doTextbookOnly(db) {
+  const prot = protectedCodes();
+  const scopeArg = argv.indexOf('--main');
+  const scope = scopeArg >= 0 ? String(argv[scopeArg + 1] || '') : '';
+  const inScope = (p) => p.subject === 'physics' && (!scope || p.mainTag === scope);
+  const gone = db.problems.filter((p) => inScope(p) && !isTextbookOriginal(p) && !prot.has(String(p.code).toUpperCase()));
+  if (!gone.length) { console.log('[textbook-only] 没有需要清理的自编题'); return db; }
+  const dropSet = new Set(gone.map((p) => p.code));
+  const file = archive('textbook-only', {
+    at: new Date().toISOString(), action: 'drop-invented-problems',
+    scope: scope || 'physics', count: gone.length, items: gone
+  });
+  db.problems = db.problems.filter((p) => !dropSet.has(p.code));
+  const byMain = {};
+  for (const p of gone) byMain[p.mainTag] = (byMain[p.mainTag] || 0) + 1;
+  console.log('[textbook-only] 删除自编题 ' + gone.length + ' 题（'
+    + Object.entries(byMain).map(([k, v]) => k + ' -' + v).join('、') + '）');
+  if (file) console.log('         归档 → ' + path.relative(WORKSPACE, file));
+  return db;
+}
+
+function doHideUsers(db) {  const touched = [];
   for (const u of db.users) {
     if (u.role === 'admin') continue;                 // 管理员账号照常显示（也不算测试号）
     if (TEST_USER_RE.test(String(u.name || ''))) {
@@ -249,7 +285,8 @@ function doHideUsers(db) {
 const db = readDb();
 const before = db.problems.length;
 const run = (name) => ({
-  astro: doAstro, dedupe: doDedupe, 'hide-test-users': doHideUsers, 'purge-refs': doPurgeRefs
+  astro: doAstro, dedupe: doDedupe, 'textbook-only': doTextbookOnly,
+  'hide-test-users': doHideUsers, 'purge-refs': doPurgeRefs
 }[name]);
 const list = cmd === 'all' ? ['astro', 'dedupe', 'hide-test-users', 'purge-refs'] : [cmd];
 for (const name of list) {
