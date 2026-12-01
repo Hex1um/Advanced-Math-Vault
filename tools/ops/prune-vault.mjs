@@ -92,6 +92,32 @@ function skeleton(text) {
     .trim();
 }
 
+/* 「同一装置、换了个问法」的判定键。
+   与 skeleton 的区别：把「求……」及其后的问句整段切掉，只留装置与已知条件。
+
+   为什么需要它：`skeleton` 保留了问句，所以「求制动转数」与「求制动时间」被当成两道题，
+   可它们连方程都一模一样，只差最后一步换算。2026-12-01 用户指出这类题仍然重复。
+
+   切点在**最后一个**「求/证明/试问」处（要求、需求、请求、追求不算），
+   这样「…现施加恒定制动力矩 τ=…，求…」的前半段（施加力矩）还能保留下来当装置特征。 */
+const ASK_RE = /(?<![要需请追])求/g;
+/* 问句里带条件的（若 / 如果 / 分别…），条件本身就是考点，不能当「同一个问法」处理：
+   例如「求若沿垂直河岸的直线到达所需时间」与「求以最短时间渡河所需时间」，
+   装置一样但方程不同（一个用 √(v²-u²)，一个用 v）。这类题保留整句参与比较。 */
+const COND_RE = /若|如果|假如|分别|改用|换成|换用/;
+
+function scenarioKey(text) {
+  const s = String(text || '');
+  let cut = -1;
+  ASK_RE.lastIndex = 0;
+  let m;
+  while ((m = ASK_RE.exec(s)) !== null) cut = m.index;
+  if (cut <= 0) return skeleton(s);
+  const tail = s.slice(cut);
+  if (COND_RE.test(tail)) return skeleton(s);
+  return skeleton(s.slice(0, cut));
+}
+
 /* ------------------------------------------------------------ 三个动作 */
 
 function doAstro(db) {
@@ -115,11 +141,13 @@ function doAstro(db) {
 
 function doDedupe(db) {
   const prot = protectedCodes();
+  const byScenario = argv.includes('--scenario') || argv.includes('scenario');
   const physics = db.problems.filter((p) => p.subject === 'physics');
   const groups = new Map();
+  let skipped = 0;
   for (const p of physics) {
-    const sk = skeleton(p.statement);
-    if (sk.length < 24) continue;                     // 骨架太短不可信，不参与合并
+    const sk = byScenario ? scenarioKey(p.statement) : skeleton(p.statement);
+    if (sk.length < 24) { skipped++; continue; }       // 骨架太短不可信，不参与合并
     const key = p.mainTag + '|' + (p.kind || '') + '|' + sk;
     if (!groups.has(key)) groups.set(key, []);
     groups.get(key).push(p);
@@ -151,14 +179,23 @@ function doDedupe(db) {
   const gone = db.problems.filter((p) => drop.has(p.code));
   if (!gone.length) { console.log('[dedupe] 没有可合并的相似题'); return db; }
   const file = archive('dedupe', {
-    at: new Date().toISOString(), action: 'merge-duplicate-physics',
+    at: new Date().toISOString(),
+    action: byScenario ? 'merge-same-device-physics' : 'merge-duplicate-physics',
     clusters, count: gone.length, items: gone
   });
   db.problems = db.problems.filter((p) => !drop.has(p.code));
   const byMain = {};
   for (const p of gone) byMain[p.mainTag] = (byMain[p.mainTag] || 0) + 1;
-  console.log('[dedupe] ' + clusters + ' 个相似组（每组保留 ' + KEEP + ' 题），合并掉 ' + gone.length + ' 题');
+  console.log('[dedupe' + (byScenario ? ' · 同装置' : '') + '] ' + clusters + ' 个相似组（每组保留 '
+    + KEEP + ' 题），合并掉 ' + gone.length + ' 题'
+    + (skipped ? '（' + skipped + ' 题题面过短未参与）' : ''));
   console.log('         ' + Object.entries(byMain).map(([k, v]) => k + ' -' + v).join('、'));
+  const sizes = [...groups.values()].filter((l) => l.length > 1)
+    .sort((a, b) => b.length - a.length).slice(0, 8);
+  for (const l of sizes) {
+    console.log('         组 ×' + l.length + '：' + l.map((p) => p.code).join(', ')
+      + ' ｜' + String(l[0].statement || '').slice(0, 46).replace(/\s+/g, ' '));
+  }
   if (file) console.log('         归档 → ' + path.relative(WORKSPACE, file));
   return db;
 }

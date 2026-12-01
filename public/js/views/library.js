@@ -121,15 +121,22 @@
         }).join('') + '</div></div>'
       : '';
 
-    /* 物理思想（守恒律 / 微元法 / 量纲分析…）是物理独有的筛选维度 */
+    /* 物理思想（守恒律 / 微元法 / 量纲分析…）是物理独有的筛选维度。
+       默认折叠：这一行有 20+ 个 chip，铺开会把主/子标签和搜索框挤出首屏，
+       而它属于「想按方法找题」才会用的二级筛选。已选中某个方法时自动展开。 */
     const methods = (St.subject === 'physics') ? (St.methods || []) : [];
     const methodChips = methods.length
-      ? '<div class="filter-row"><span class="filter-label">物理思想</span><div class="chip-scroll">'
+      ? '<details class="filter-fold"' + (filters.method ? ' open' : '') + '>'
+        + '<summary><span class="filter-label">物理思想</span>'
+        + '<span class="fold-hint">' + methods.length + ' 种方法'
+        + (filters.method ? ' · 已选「' + window.Md.esc(filters.method) + '」' : '') + '</span>'
+        + '<span class="fold-arrow">▾</span></summary>'
+        + '<div class="chip-scroll">'
         + '<button class="chip' + (!filters.method ? ' active' : '') + '" data-method="">不限</button>'
         + methods.map(function (m) {
           return '<button class="chip' + (filters.method === m.name ? ' active' : '') + '" data-method="' + window.Md.esc(m.name) + '">'
             + window.Md.esc(m.name) + '<span class="n">' + m.count + '</span></button>';
-        }).join('') + '</div></div>'
+        }).join('') + '</div></details>'
       : '';
 
     /* 课程组 Tab（物理独有）：普物 / 数理方法 / 四大力学 / 天文 / 实验。

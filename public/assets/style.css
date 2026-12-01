@@ -2036,3 +2036,17 @@ textarea.exam-input { resize: vertical; min-height: 78px; font-family: inherit; 
   .phys-const-block { break-inside: avoid; page-break-inside: avoid; }
   .pc-tab:not(.active) { display: none; }
 }
+
+/* 可折叠的二级筛选行（物理思想）：默认收起，展开后与普通 chip 行一致 */
+.filter-fold { border: 0; }
+.filter-fold > summary {
+  display: flex; align-items: center; gap: 9px;
+  cursor: pointer; list-style: none; padding: 2px 0;
+  color: var(--muted); font-size: 12px; user-select: none;
+}
+.filter-fold > summary::-webkit-details-marker { display: none; }
+.filter-fold > summary::marker { content: ''; }
+.filter-fold .fold-hint { color: var(--muted); font-size: 12px; }
+.filter-fold .fold-arrow { font-size: 11px; transition: transform .15s ease; }
+.filter-fold[open] .fold-arrow { transform: rotate(180deg); }
+.filter-fold > .chip-scroll { margin-top: 8px; }
