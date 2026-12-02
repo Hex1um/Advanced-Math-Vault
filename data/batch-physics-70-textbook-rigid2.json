@@ -1,0 +1,104 @@
+[
+ {
+  "title": "靠墙竖立的细杆滑下时 A 端离墙的倾角",
+  "statement": "匀质细杆 $AB$ 长为 $L$、质量为 $m$，开始时静止地靠墙竖立在水平地面上，$A$ 端贴墙、$B$ 端着地。因轻微扰动而倾斜滑动，设墙与地面都光滑。试问当杆与墙的夹角 $\\theta$ 达到何值时，$A$ 端将离开墙面？",
+  "mainTag": "力学",
+  "tags": [
+   "刚体平面平行运动"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "舒幼生《力学（物理类）》 习题5-29",
+  "hints": [
+   "未离墙时 $x_{A}=0$，质心坐标 $x_{c}=\\dfrac{L}{2}\\sin\\theta$、$y_{c}=\\dfrac{L}{2}\\cos\\theta$，质心绕墙角作圆周运动。",
+   "能量：$\\dfrac12\\cdot\\dfrac{mL^{2}}{3}\\dot\\theta^{2}=mg\\dfrac{L}{2}\\left(1-\\cos\\theta\\right)$。",
+   "墙的支持力 $N=m\\ddot x_{c}$，离墙条件即 $N=0$。"
+  ],
+  "answer": "\\cos\\theta=\\frac{2}{3},\\qquad \\theta\\approx48^{\\circ}",
+  "solution": "设 $\\theta$ 为杆与墙的夹角。未离墙时 $A$ 沿墙下滑、$B$ 沿地面右移，质心坐标为\n\n$$x_{c}=\\frac{L}{2}\\sin\\theta,\\qquad y_{c}=\\frac{L}{2}\\cos\\theta,$$\n\n即质心绕墙角作半径 $\\dfrac{L}{2}$ 的圆周运动。\n\n**能量**（绕质心转动惯量 $\\dfrac{mL^{2}}{12}$，质心速度 $\\dfrac{L}{2}\\dot\\theta$）：\n\n$$\\frac12m\\left(\\frac{L}{2}\\dot\\theta\\right)^{2}+\\frac12\\cdot\\frac{mL^{2}}{12}\\dot\\theta^{2}\n=\\frac{mL^{2}}{6}\\dot\\theta^{2}=mg\\frac{L}{2}\\left(1-\\cos\\theta\\right),$$\n\n$$\\dot\\theta^{2}=\\frac{3g}{L}\\left(1-\\cos\\theta\\right).$$\n\n对 $\\theta$ 求导得角加速度：\n\n$$\\ddot\\theta=\\frac{3g}{2L}\\sin\\theta.$$\n\n**墙的支持力**：水平方向只有墙的支持力 $N$，\n\n$$N=m\\ddot x_{c}=m\\frac{L}{2}\\left(\\ddot\\theta\\cos\\theta-\\dot\\theta^{2}\\sin\\theta\\right).$$\n\n代入 $\\dot\\theta^{2}$、$\\ddot\\theta$：\n\n$$N=\\frac{mL}{2}\\left[\\frac{3g}{2L}\\sin\\theta\\cos\\theta-\\frac{3g}{L}\\left(1-\\cos\\theta\\right)\\sin\\theta\\right]\n=\\frac{3mg}{2}\\sin\\theta\\left(\\frac{3}{2}\\cos\\theta-1\\right).$$\n\n$A$ 端离墙的条件是 $N=0$（此后墙无法\"拉\"杆）：\n\n$$\\frac{3}{2}\\cos\\theta-1=0\\ \\Longrightarrow\\ \\boxed{\\cos\\theta=\\frac{2}{3}},\\qquad \\theta\\approx48.2^{\\circ}.$$\n\n**说明**：离墙后杆的质心不再受水平力，水平速度保持不变，$A$ 端脱离墙面继续下落——这也是\"梯子滑落\"问题的标准结论，与杆长、质量都无关。\n\n**易错点**：不能用\"质心自由落体\"或\"绕 $B$ 点转动\"来算；离墙前质心做圆周运动，离墙条件是**水平约束力为零**。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "刚体平面平行运动",
+    "机械能守恒",
+    "约束反力"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题5-29"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "球体沿斜面纯滚：瞬心的加速度与所需摩擦因数",
+  "statement": "半径 $R$、质量 $m$ 的匀质球体静止于倾角为 $\\theta$ 的斜面上，$t=0$ 起开始纯滚下来。求：（1）滚到斜面底部之前，$t$ 时刻瞬心 $M$（接触点）的加速度 $\\vec a_{M}$；（2）球体与斜面间的摩擦因数 $\\mu$ 至少为多大才能保证纯滚。",
+  "mainTag": "力学",
+  "tags": [
+   "刚体平面平行运动"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "舒幼生《力学（物理类）》 习题5-23",
+  "hints": [
+   "纯滚：$a=\\dfrac{g\\sin\\theta}{1+I/\\left(mR^{2}\\right)}$，实心球 $I=\\dfrac25mR^{2}$。",
+   "接触点速度恒为零 ⇒ 其**切向**加速度为零，只剩法向（向心）分量 $a_{M}=\\dfrac{v^{2}}{R}$。",
+   "由 $fR=I\\alpha$ 与 $a=\\alpha R$ 得 $f=\\dfrac{I a}{R^{2}}$，再代入 $a$ 即得 $f=\\dfrac{2}{7}mg\\sin\\theta$。"
+  ],
+  "answer": "a_{M}=\\frac{25}{49}\\frac{g^{2}\\sin^{2}\\theta}{R}t^{2}\\ （方向垂直斜面向外、指向球心）,\\qquad \\mu\\ge\\frac{2}{7}\\tan\\theta",
+  "solution": "**（1）质心加速度**：沿斜面方向\n\n$$mg\\sin\\theta-f=ma,\\qquad fR=I\\alpha=I\\frac{a}{R},$$\n\n$$a=\\frac{g\\sin\\theta}{1+\\dfrac{I}{mR^{2}}}=\\frac{g\\sin\\theta}{1+\\dfrac{2}{5}}=\\frac{5}{7}g\\sin\\theta.$$\n\n故 $t$ 时刻质心速率 $v=at=\\dfrac{5}{7}g\\sin\\theta\\cdot t$。\n\n**瞬心加速度**：接触点速度恒为零，因此它**没有切向加速度**；法向（指向球心）分量是\n\n$$a_{M}=\\frac{v^{2}}{R}=\\frac{1}{R}\\left(\\frac{5}{7}g\\sin\\theta\\,t\\right)^{2}=\\frac{25}{49}\\frac{g^{2}\\sin^{2}\\theta}{R}t^{2}.$$\n\n方向**垂直于斜面向外、指向球心**（即法向），大小随时间平方增长。\n\n**（2）所需摩擦**：\n\n$$f=\\frac{I}{R^{2}}a=\\frac{2}{5}m\\cdot\\frac{5}{7}g\\sin\\theta=\\frac{2}{7}mg\\sin\\theta,$$\n\n纯滚要求 $f\\le\\mu N=\\mu mg\\cos\\theta$，故\n\n$$\\mu\\ge\\frac{2}{7}\\tan\\theta.$$\n\n**说明**：瞬心加速度只有法向分量，这是\"纯滚\"与\"滑动\"最本质的区别——滑动时接触点有切向加速度。$\\mu$ 的临界值与 $R$、$m$ 无关，只与斜面倾角有关（实心球系数 $2/7$；圆柱为 $1/3$；球壳为 $2/5$）。\n\n**易错点**：不要以为\"瞬心静止所以加速度为零\"——速度为零不等于加速度为零；也不要漏掉 $f=\\dfrac{I}{R^{2}}a$ 这一步（$f$ 与 $a$ 是耦合的）。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "纯滚动",
+    "转动定律",
+    "临界摩擦"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题5-23"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "子弹击棒时转轴提供的平均水平力",
+  "statement": "一颗质量 $m$ 的小子弹水平射击静止悬挂于顶端 $A$ 的匀质长棒下端，棒长 $L$、质量 $M$。设碰撞时间为 $\\Delta t$，碰后瞬间棒绕 $A$ 端光滑水平转轴的角速度为 $\\omega$。求碰撞过程中转轴提供的水平方向平均支持力 $N$ 的方向和大小（用 $M$、$L$、$\\omega$、$\\Delta t$ 表示）。",
+  "mainTag": "力学",
+  "tags": [
+   "角动量守恒"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "舒幼生《力学（物理类）》 习题5-21",
+  "hints": [
+   "对 $A$ 轴角动量定理：$JL=\\dfrac13ML^{2}\\omega$ ⇒ 子弹给的冲量 $J=\\dfrac{ML\\omega}{3}$。",
+   "质心水平动量变化：$J+N\\Delta t=Mv_{c}=M\\omega\\dfrac{L}{2}$。",
+   "比较两者大小即可定 $N$ 的方向。"
+  ],
+  "answer": "N=\\frac{M\\omega L}{6\\Delta t},\\qquad \\text{方向与子弹运动方向相同}",
+  "solution": "设子弹沿 $+x$ 方向击中棒的下端（距轴 $A$ 为 $L$）。\n\n**对 $A$ 轴的角动量定理**：轴的反力对 $A$ 无力矩，只有子弹的冲量 $J$ 有矩：\n\n$$JL=\\frac13ML^{2}\\omega\\ \\Longrightarrow\\ J=\\frac{ML\\omega}{3}.$$\n\n**质心运动定理（水平方向）**：碰后质心速度 $v_{c}=\\omega\\dfrac{L}{2}$，水平动量变化由子弹冲量与轴的反力冲量共同提供：\n\n$$J+N\\Delta t=M\\omega\\frac{L}{2}.$$\n\n代入 $J$：\n\n$$N\\Delta t=M\\omega\\frac{L}{2}-\\frac{ML\\omega}{3}=\\frac{ML\\omega}{6}>0,$$\n\n$$\\boxed{N=\\frac{ML\\omega}{6\\Delta t}},\\qquad \\text{方向与子弹运动方向相同}.$$\n\n**说明**：轴的反力竟然与子弹**同向**——因为质心获得的动量（$ML\\omega/2$）比子弹给的冲量（$ML\\omega/3$）更大，差额必须由轴补上。这也解释了\"打击中心\"的由来：若击打点距轴 $\\dfrac23L$，则 $J=\\dfrac{I_A\\omega}{2L/3}=\\dfrac{ML\\omega}{2}$，恰好等于质心动量，$N=0$，手上不感到冲击。\n\n**易错点**：不能用\"轴的反力一定与外力反向\"的直觉；也不能漏掉轴的反力冲量（那样会得到 $J=Mv_{c}$ 的矛盾结果）。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "角动量定理",
+    "动量定理",
+    "冲量"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题5-21"
+  },
+  "subject": "physics"
+ }
+]

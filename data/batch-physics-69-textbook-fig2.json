@@ -1,0 +1,80 @@
+[
+ {
+  "title": "沿光滑轨道滑下并绕行竖直圆环：最小高度与脱离点",
+  "statement": "质量为 $m$ 的小球沿光滑弯曲轨道滑下，轨道的形状如图：右侧是一个半径为 $R$ 的竖直圆环（内壁），最高点为 $A$。（1）要使小球沿圆环运动一周而不脱离轨道，小球至少应从多高的地方滑下？（2）小球在圆环最高点 $A$ 时受到哪几个力的作用？（3）如果小球从 $H=2R$ 的高度滑下，小球的运动将如何？",
+  "mainTag": "力学",
+  "tags": [
+   "牛顿定律与非惯性系"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题2-20",
+  "hints": [
+   "不脱离的条件：轨道支持力 $N\\ge0$；临界时 $N=0$，只有重力提供向心力。",
+   "用能量把速率与高度联系起来：$v^{2}=2g\\left(H-y\\right)$，$y$ 为距环底的高度。",
+   "$N\\ge0$ 化为 $2\\left(H-y\\right)\\ge y-R$，即 $y\\le\\dfrac{2H+R}{3}$。"
+  ],
+  "answer": "（1）H_{\\min}=2.5R；（2）重力与轨道支持力，二者都竖直向下；（3）在 $y=\\dfrac{5R}{3}$ 处（高出圆心 $\\dfrac{2R}{3}$）脱离轨道，随后做斜抛运动，不能绕行一周",
+  "solution": "取圆环最低点为高度零点，小球在环内高度 $y$ 处速率为\n\n$$v^{2}=2g\\left(H-y\\right).$$\n\n**径向受力**（指向圆心为正）：支持力 $N$ 与重力的径向分量。在圆心以上 $y>R$ 处，重力的径向分量指向圆心，大小 $mg\\dfrac{y-R}{R}$：\n\n$$N+mg\\frac{y-R}{R}=\\frac{mv^{2}}{R}.$$\n\n**不脱离条件** $N\\ge0$：\n\n$$mv^{2}\\ge mg\\left(y-R\\right)\\ \\Longrightarrow\\ 2\\left(H-y\\right)\\ge y-R\\ \\Longrightarrow\\ y\\le\\frac{2H+R}{3}.$$\n\n**（1）绕行一周**要求环顶（$y=2R$）也满足，即\n\n$$\\frac{2H+R}{3}\\ge2R\\ \\Longrightarrow\\ H\\ge\\frac{5R}{2}=2.5R,\\qquad H_{\\min}=2.5R.$$\n\n此时环顶 $N=0$，$v_{A}=\\sqrt{gR}$，正是\"恰好不掉下来\"的临界状态。\n\n**（2）最高点 $A$ 的受力**：只有**重力**与**轨道的支持力**（临界时 $N=0$），两者都竖直向下，合力提供向心力 $m\\dfrac{v_{A}^{2}}{R}=mg$。\n\n**（3）$H=2R$ 时**：由上式，允许的最大高度\n\n$$y_{\\max}=\\frac{2\\times2R+R}{3}=\\frac{5R}{3},$$\n\n即小球升到**高出圆心** $\\dfrac{5R}{3}-R=\\dfrac{2R}{3}$ 处 $N=0$，随即脱离轨道做斜抛运动（该处速度与水平方向夹角 $\\arccos\\dfrac{2}{3}\\approx48^{\\circ}$），落回轨道下部，**不能绕行一周**。\n\n**易错点**：临界条件必须在**环顶**取（那里重力全部指向圆心），而不是\"速度为零\"；用\"最高点速度为零\"会得到 $H=2R$ 的错误答案，而 $2R$ 恰恰是**恰好脱离**的高度。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "圆周运动",
+    "机械能守恒",
+    "临界条件"
+   ],
+   "constants": [],
+   "diagrams": [
+    {
+     "src": "assets/diagrams/physics/tb-2-20-p122-1.webp",
+     "alt": "题 2-20 图：小球自高 H 的光滑弯曲轨道滑下，进入半径 R 的竖直圆环，A 为环顶，B 为环侧"
+    }
+   ],
+   "textbookRef": "程守洙《普通物理学》第7版 习题2-20"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "杠杆式回转体的进动：合力矩方向与平衡块质量",
+  "statement": "一简易杠杆式回转体如图：$A$ 是质量为 $m$ 的回转体，绕自转轴 $OO'$ 的角动量为 $\\vec L=L\\hat i$；$B$ 是质量待定的平衡块；在自转轴的中点 $C$ 用悬绳竖直悬吊，$A$、$B$ 到悬线的距离均为 $l$。该装置在水平面内以进动角速度 $\\vec\\Omega=\\Omega\\hat j$ 旋转。求：（1）系统对悬点 $C$ 的合力矩方向；（2）平衡块的质量 $m_{B}$。",
+  "mainTag": "力学",
+  "tags": [
+   "刚体定轴转动"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题3-26",
+  "hints": [
+   "进动的运动学关系：$\\dfrac{\\mathrm{d}\\vec L}{\\mathrm{d}t}=\\vec\\Omega\\times\\vec L$。",
+   "$\\hat j\\times\\hat i=-\\hat k$，故力矩沿 $-z$。",
+   "重力矩绕 $C$：$A$ 与 $B$ 在两侧，净力矩 $(m_{B}-m)gl\\hat k$，与上面的 $\\vec\\tau$ 相等。"
+  ],
+  "answer": "（1）\\vec\\tau=\\vec\\Omega\\times\\vec L=-\\Omega L\\hat k（沿 -z，水平且垂直于自转轴）；（2）m_{B}=m-\\frac{\\Omega L}{gl}",
+  "solution": "**（1）合力矩方向**：角动量矢量以角速度 $\\vec\\Omega$ 进动，由角动量定理\n\n$$\\vec\\tau=\\frac{\\mathrm{d}\\vec L}{\\mathrm{d}t}=\\vec\\Omega\\times\\vec L=\\left(\\Omega\\hat j\\right)\\times\\left(L\\hat i\\right)=-\\Omega L\\hat k.$$\n\n即合力矩**沿 $-z$ 方向**：水平、垂直于自转轴、与\"$\\vec L$ 端点绕竖直轴转动\"的方向一致（右手法则）。大小 $\\tau=\\Omega L$。\n\n**（2）平衡块质量**：悬点在轴的中点 $C$，$A$ 与 $B$ 分别在两侧、距 $C$ 都是 $l$。重力对 $C$ 的力矩（取 $A$ 在 $+x$ 侧、$B$ 在 $-x$ 侧）：\n\n$$\\vec\\tau_{g}=\\left(l\\hat i\\right)\\times\\left(-mg\\hat j\\right)+\\left(-l\\hat i\\right)\\times\\left(-m_{B}g\\hat j\\right)=\\left(m_{B}-m\\right)gl\\hat k.$$\n\n稳定进动要求重力矩恰好等于所需的力矩：\n\n$$\\left(m_{B}-m\\right)gl=-\\Omega L\\ \\Longrightarrow\\ \\boxed{m_{B}=m-\\frac{\\Omega L}{gl}}.$$\n\n**讨论**：\n- 若 $\\Omega L>mgl$，需要 $m_{B}<0$，物理上不可能——此时靠重力矩无法维持这么快的进动，装置会\"低头\"倒下；\n- $m_{B}=m$ 时 $\\Omega=0$：两侧重力矩相消，装置不自转进动（这正是\"平衡块\"的作用）；\n- 这里 $B$ 比 $A$ **轻**，因为进动需要的力矩方向使 $A$ 一侧\"抬\"、$B$ 一侧\"压\"。\n\n**易错点**：力矩方向由 $\\vec\\Omega\\times\\vec L$ 定，不能只凭\"哪边重\"猜；$A$、$B$ 在悬点两侧，重力矩是 $(m_B-m)gl$ 而不是 $(m+m_B)gl$。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "进动",
+    "角动量定理",
+    "力矩平衡"
+   ],
+   "constants": [],
+   "diagrams": [
+    {
+     "src": "assets/diagrams/physics/tb-3-26-p159-3.webp",
+     "alt": "题 3-26 图：自转轴 O'O 水平，中点 C 用悬绳吊起，右端 A 为回转体，左端 B 为平衡块，二者距悬线均为 l"
+    }
+   ],
+   "textbookRef": "程守洙《普通物理学》第7版 习题3-26"
+  },
+  "subject": "physics"
+ }
+]
