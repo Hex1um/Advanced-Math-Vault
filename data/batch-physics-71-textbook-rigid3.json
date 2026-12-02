@@ -1,0 +1,70 @@
+[
+ {
+  "title": "杆搁在桌边转下：开始滑动的角度",
+  "statement": "一根长 $L$、质量 $m$ 的均匀细杆，其上长为 $l$（$l<L/2$）的一段搁在桌边，另一端用手托住，使杆处于水平状态（如图）。现释放手托的一端，杆绕桌边转动。试求：当杆转过角度 $\\theta$ 为多大时，杆开始偏离（滑动于）桌边？设杆与桌边间的摩擦因数为 $\\mu$。",
+  "mainTag": "力学",
+  "tags": [
+   "刚体平面平行运动"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题3-24",
+  "hints": [
+   "支点是桌棱，杆绕它转动；质心到棱的距离 $a=\\dfrac{L}{2}-l$（$l<L/2$ 时质心在棱的外侧）。",
+   "绕棱的转动惯量 $I=\\dfrac{mL^{2}}{12}+ma^{2}$；能量给出 $\\omega^{2}=\\dfrac{2mga\\sin\\theta}{I}$。",
+   "沿杆与垂直于杆列牛顿方程，得 $N$、$f$；滑动条件 $f=\\mu N$。"
+  ],
+  "answer": "\\tan\\theta=\\mu\\frac{1-k}{1+2k},\\qquad k=\\frac{a^{2}}{L^{2}/12+a^{2}},\\qquad a=\\frac{L}{2}-l",
+  "solution": "设杆与水平方向的夹角为 $\\theta$（棱为支点，杆向外下方倾斜）。\n\n**几何与转动惯量**：质心到棱的距离\n\n$$a=\\frac{L}{2}-l\\quad\\left(l<\\frac{L}{2}\\ \\text{时质心在棱外侧}\\right),\\qquad I=\\frac{mL^{2}}{12}+ma^{2}.$$\n\n**能量**（质心下降 $a\\sin\\theta$）：\n\n$$\\frac12I\\omega^{2}=mga\\sin\\theta\\ \\Longrightarrow\\ \\omega^{2}=\\frac{2mga\\sin\\theta}{I},\\qquad\n\\alpha=\\frac{mga\\cos\\theta}{I}.$$\n\n**受力**（$N$ 垂直于杆、$f$ 沿杆，均作用于棱处）：\n\n垂直于杆：$mg\\cos\\theta-N=ma\\alpha$；\n沿杆：$mg\\sin\\theta+f$ 提供向心加速度 $ma\\omega^{2}$，即 $f=mg\\sin\\theta+ma\\omega^{2}$。\n\n把 $\\omega^{2}$、$\\alpha$ 代入：\n\n$$N=mg\\cos\\theta\\left(1-\\frac{ma^{2}}{I}\\right),\\qquad\nf=mg\\sin\\theta\\left(1+\\frac{2ma^{2}}{I}\\right).$$\n\n记 $k=\\dfrac{ma^{2}}{I}=\\dfrac{a^{2}}{L^{2}/12+a^{2}}$（$0<k<1$，故 $N>0$ 始终成立，杆不会\"跳离\"棱，只会打滑），则\n\n$$N=mg\\cos\\theta\\left(1-k\\right),\\qquad f=mg\\sin\\theta\\left(1+2k\\right).$$\n\n**滑动条件** $f=\\mu N$：\n\n$$\\boxed{\\tan\\theta=\\mu\\frac{1-k}{1+2k}},\\qquad k=\\frac{a^{2}}{L^{2}/12+a^{2}},\\quad a=\\frac{L}{2}-l.$$\n\n**讨论**：\n- $k\\to0$（$l\\to L/2$，质心几乎在棱上）时 $\\tan\\theta\\to\\mu$，退化为\"质点放在粗糙面上\"的结论；\n- $k$ 越大（质心越靠外），滑动的角度越小——质心远、转动惯量大，需要的摩擦更大；\n- 本题中法向力永远为正，因为 $k<1$：杆不会失去接触，只会因摩擦不足而滑出去。\n\n**易错点**：摩擦力方向**沿杆指向棱**（不是沿接触面切线方向随便取）；$f$ 里含向心项 $ma\\omega^{2}$，漏掉它会让滑动角偏大很多。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "刚体定轴转动",
+    "机械能守恒",
+    "临界摩擦"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题3-24"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "小球与自由细杆弹性碰撞：分离速度与接近速度之比",
+  "statement": "光滑水平桌面上静放一根匀质细杆（质量 $M$、长 $L$）。一小球（质量 $m$）在桌面上以垂直于杆长方向的速度朝杆上 $P$ 点运动，$P$ 到杆质心的距离为 $d$。设两者发生完全弹性碰撞，求碰后小球与 $P$ 点之间的分离速度大小与碰前接近速度大小的比值。",
+  "mainTag": "力学",
+  "tags": [
+   "动量与碰撞"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "舒幼生《力学（物理类）》 习题5-30",
+  "hints": [
+   "碰撞冲量沿法向（垂直于杆）：杆获得平动 $V$ 与转动 $\\omega$。",
+   "三条方程：动量守恒、对质心的角动量守恒、能量守恒。",
+   "分离速度是 $V+\\omega d-v$（$v$ 为球碰后速度），不是 $V-v$。"
+  ],
+  "answer": "1",
+  "solution": "设球碰前速度 $u$（垂直于杆），碰后速度 $v$；杆质心速度 $V$、角速度 $\\omega$。碰撞冲量沿法向，故杆只获得平动与绕质心的转动。\n\n**动量守恒**：\n\n$$mu=mv+MV\\ \\Longrightarrow\\ MV=m\\left(u-v\\right).$$\n\n**对杆质心的角动量**（球的冲量对质心的矩 $m\\left(u-v\\right)d$）：\n\n$$m\\left(u-v\\right)d=I\\omega\\ \\Longrightarrow\\ I\\omega=md\\left(u-v\\right),\\qquad I=\\frac{ML^{2}}{12}.$$\n\n**能量守恒**（完全弹性）：\n\n$$mu^{2}=mv^{2}+MV^{2}+I\\omega^{2}.$$\n\n代入 $V$、$\\omega$：\n\n$$m\\left(u^{2}-v^{2}\\right)=\\frac{m^{2}\\left(u-v\\right)^{2}}{M}+\\frac{m^{2}d^{2}\\left(u-v\\right)^{2}}{I}.$$\n\n约去 $m\\left(u-v\\right)$：\n\n$$u+v=m\\left(u-v\\right)\\left(\\frac1M+\\frac{d^{2}}{I}\\right)\\equiv R\\left(u-v\\right),\\qquad R\\equiv m\\left(\\frac1M+\\frac{d^{2}}{I}\\right).$$\n\n**分离速度**：$P$ 点碰后速度为 $V+\\omega d$，故分离速度\n\n$$s=\\left(V+\\omega d\\right)-v=m\\left(u-v\\right)\\left(\\frac1M+\\frac{d^{2}}{I}\\right)-v=R\\left(u-v\\right)-v.$$\n\n由上式 $R\\left(u-v\\right)=u+v$，代入得\n\n$$s=\\left(u+v\\right)-v=u.$$\n\n$$\\boxed{\\frac{s}{u}=1}.$$\n\n**说明**：比值恒为 1（与 $m$、$M$、$d$ 都无关），这正是一维完全弹性碰撞\"相对速度反向\"的性质；但这里的\"相对速度\"必须是**接触点**的相对速度——若只用质心速度 $V-v$，会随 $d$ 变化，得到错的结果。\n\n**顺带**：由 $u+v=R\\left(u-v\\right)$ 可得 $v=u\\dfrac{R-1}{R+1}$、$V=\\dfrac{2mu}{M\\left(1+R\\right)}$、$\\omega=\\dfrac{2mdu}{I\\left(1+R\\right)}$。\n\n**易错点**：$P$ 点的速度含转动项 $\\omega d$；能量方程不能漏掉转动动能 $\\tfrac12I\\omega^{2}$。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "动量守恒",
+    "角动量守恒",
+    "弹性碰撞"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题5-30"
+  },
+  "subject": "physics"
+ }
+]
