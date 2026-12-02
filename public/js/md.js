@@ -318,6 +318,11 @@
     return './' + s.replace(/^\.?\//, '');
   }
 
+  /* 配图兜底源：托管实例上如果还没有这张图（新裁的图只随仓库发布，
+     线上实例是早期快照），<img> 会 404。此时自动改用 GitHub Pages 上的同一路径——
+     路径与文件名完全一致，只是换了主机。 */
+  const DIAGRAM_CDN = 'https://hex1um.github.io/Advanced-Math-Vault/';
+
   let lightboxBound = false;
   function bindLightbox() {
     if (lightboxBound || typeof document === 'undefined') return;
@@ -362,7 +367,10 @@
       if (!url) {
         return '<div class="diagram-broken">配图路径不在白名单内：' + esc(String(d.src || '')) + '</div>';
       }
-      return '<figure class="diagram"><img class="diagram-img" src="' + esc(url) + '" alt="'
+      const rel = url.replace(/^\.\//, '');
+      const fb = DIAGRAM_CDN + rel;
+      return '<figure class="diagram"><img class="diagram-img" src="' + esc(url)
+        + '" onerror="this.onerror=null;this.src=\'' + esc(fb) + '\'" alt="'
         + esc(d.alt || '题目配图') + '" loading="lazy" /><figcaption>' + esc(d.alt || '点击放大') + '</figcaption></figure>';
     }).join('') + '</div>';
   }

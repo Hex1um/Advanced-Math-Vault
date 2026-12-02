@@ -34,7 +34,7 @@
  },
  {
   "title": "子弹射入悬垂木棒后的角速度与最大偏角",
-  "statement": "一长 $l=0.40\\ \\mathrm{m}$ 的均匀木棒，质量 $m'=1.00\\ \\mathrm{kg}$，可绕水平轴 $O$ 在竖直平面内转动，开始时棒自然竖直悬垂。现有一质量 $m=8\\ \\mathrm{g}$ 的子弹以 $v=200\\ \\mathrm{m/s}$ 的速率从 $A$ 点水平射入棒中并留在棒内，$A$ 点与 $O$ 点的距离为 $\\dfrac{l}{4}$。求：（1）棒开始运动时的角速度；（2）棒的最大偏转角（取 $g=9.8\\ \\mathrm{m/s^{2}}$）。",
+  "statement": "一长 $l=0.40\\ \\mathrm{m}$ 的均匀木棒，质量 $m'=1.00\\ \\mathrm{kg}$，可绕水平轴 $O$ 在竖直平面内转动，开始时棒自然竖直悬垂。现有一质量 $m=8\\ \\mathrm{g}$ 的子弹以 $v=200\\ \\mathrm{m/s}$ 的速率从 $A$ 点水平射入棒中并留在棒内，$A$ 点到 $O$ 的距离为 $\\dfrac{3l}{4}$（如图）。求：（1）棒开始运动时的角速度；（2）棒的最大偏转角（取 $g=9.8\\ \\mathrm{m/s^{2}}$）。",
   "mainTag": "力学",
   "tags": [
    "角动量守恒"
@@ -45,24 +45,30 @@
   "calc": 3,
   "source": "程守洙《普通物理学》第7版 习题3-22",
   "hints": [
-   "碰撞瞬间对轴 $O$ 角动量守恒：$mvr=I\\omega$。",
-   "$I=\\tfrac13m'l^{2}+m\\left(\\dfrac{l}{4}\\right)^{2}$。",
-   "摆起过程用机械能守恒：$\\tfrac12I\\omega^{2}=\\left(m'g\\dfrac{l}{2}+mg\\dfrac{l}{4}\\right)\\left(1-\\cos\\theta\\right)$。"
+   "碰撞瞬间对轴 $O$ 角动量守恒：$mvr=I\\omega$，力臂 $r=\\dfrac{3l}{4}=0.30\\ \\mathrm{m}$。",
+   "$I=\\tfrac13m'l^{2}+m\\left(\\dfrac{3l}{4}\\right)^{2}$。",
+   "摆起过程用机械能守恒：$\\tfrac12I\\omega^{2}=\\left(m'g\\dfrac{l}{2}+mg\\dfrac{3l}{4}\\right)\\left(1-\\cos\\theta\\right)$。"
   ],
-  "answer": "\\omega=3.0\\ \\mathrm{rad/s},\\qquad \\theta\\approx29^{\\circ}",
-  "solution": "**（1）碰撞瞬间**：轴 $O$ 处的约束力对 $O$ 无力矩，子弹与棒的角动量守恒。\n\n棒绕端点：$I_{\\text{棒}}=\\tfrac13m'l^{2}=\\tfrac13\\times1.00\\times0.16=0.0533\\ \\mathrm{kg\\cdot m^{2}}$；子弹在 $r=l/4=0.10\\ \\mathrm{m}$ 处：$I_{\\text{弹}}=m r^{2}=0.008\\times0.01=8\\times10^{-5}\\ \\mathrm{kg\\cdot m^{2}}$。\n\n$$I=0.0533+0.00008=0.0534\\ \\mathrm{kg\\cdot m^{2}}.$$\n\n$$mvr=I\\omega\\ \\Longrightarrow\\ \\omega=\\frac{0.008\\times200\\times0.10}{0.0534}=\\frac{0.16}{0.0534}=3.0\\ \\mathrm{rad/s}.$$\n\n**（2）最大偏角**：摆起过程中只有重力做功，机械能守恒：\n\n$$\\frac12I\\omega^{2}=\\left(m'g\\frac{l}{2}+mg\\frac{l}{4}\\right)\\left(1-\\cos\\theta\\right).$$\n\n$$\\frac12\\times0.0534\\times3.0^{2}=0.240\\ \\mathrm{J},$$\n\n$$m'g\\frac{l}{2}+mg\\frac{l}{4}=1.00\\times9.8\\times0.20+0.008\\times9.8\\times0.10=1.96+0.0078=1.97\\ \\mathrm{J}.$$\n\n$$1-\\cos\\theta=\\frac{0.240}{1.97}=0.122\\ \\Longrightarrow\\ \\cos\\theta=0.878,\\qquad \\theta\\approx29^{\\circ}.$$\n\n**易错点**：子弹射入的位置是 $\\dfrac{l}{4}$（不是 $l$），力臂与转动惯量都用这个距离；碰撞后**不能**用机械能守恒（完全非弹性碰撞损失能量），只有摆起阶段才守恒。\n\n**能量核对**：碰前子弹动能 $\\tfrac12\\times0.008\\times200^{2}=160\\ \\mathrm{J}$，碰后转动动能仅 $0.24\\ \\mathrm{J}$——$99.8\\%$ 的能量变成了热，绝大部分质量（棒）几乎没被带动。",
+  "answer": "\\omega\\approx8.9\\ \\mathrm{rad/s},\\qquad \\theta\\approx94^{\\circ}",
+  "solution": "**（1）碰撞瞬间**：轴 $O$ 处的约束力对 $O$ 无力矩，子弹与棒对 $O$ 的角动量守恒。\n\n$$I_{\\text{棒}}=\\frac13m'l^{2}=\\frac13\\times1.00\\times0.40^{2}=0.0533\\ \\mathrm{kg\\cdot m^{2}},$$\n\n$$I_{\\text{弹}}=m r^{2}=0.008\\times0.30^{2}=7.2\\times10^{-4}\\ \\mathrm{kg\\cdot m^{2}},$$\n\n$$I=0.0533+0.00072=0.0541\\ \\mathrm{kg\\cdot m^{2}}.$$\n\n$$mvr=I\\omega\\ \\Longrightarrow\\ \\omega=\\frac{0.008\\times200\\times0.30}{0.0541}=\\frac{0.48}{0.0541}=8.9\\ \\mathrm{rad/s}.$$\n\n**（2）最大偏角**：摆起过程中只有重力做功，机械能守恒：\n\n$$\\frac12I\\omega^{2}=\\left(m'g\\frac{l}{2}+mg\\frac{3l}{4}\\right)\\left(1-\\cos\\theta\\right).$$\n\n$$\\frac12\\times0.0541\\times8.9^{2}=2.13\\ \\mathrm{J},$$\n\n$$m'g\\frac{l}{2}+mg\\frac{3l}{4}=1.00\\times9.8\\times0.20+0.008\\times9.8\\times0.30=1.96+0.024=1.98\\ \\mathrm{J},$$\n\n$$1-\\cos\\theta=\\frac{2.13}{1.98}=1.07\\ \\Longrightarrow\\ \\cos\\theta=-0.07,\\qquad \\theta\\approx94^{\\circ}.$$\n\n即棒从竖直位置转过约 $94^{\\circ}$——略微越过水平（$90^{\\circ}$）。\n\n**能量核对**：碰前子弹动能 $\\tfrac12\\times0.008\\times200^{2}=160\\ \\mathrm{J}$，碰后转动动能只有 $2.13\\ \\mathrm{J}$，$98.7\\%$ 变成了热。\n\n**易错点**：子弹射入点是 $\\dfrac{3l}{4}$（不是 $\\dfrac{l}{4}$）——力臂与转动惯量都用这个距离，用错会让角速度差 3 倍、偏角从 $94^{\\circ}$ 变成 $29^{\\circ}$；碰撞后**不能**用机械能守恒（完全非弹性碰撞），只有摆起阶段才守恒。",
   "physicsMeta": {
-   "course": "general",
    "answerType": "symbolic",
    "unit": "rad/s",
+   "dimension": null,
+   "tolRel": 0.02,
+   "sigFigs": null,
+   "constants": [],
    "methods": [
     "角动量守恒",
     "机械能守恒",
     "转动惯量"
    ],
-   "constants": [],
-   "diagrams": [],
-   "textbookRef": "程守洙《普通物理学》第7版 习题3-22"
+   "diagrams": [
+    {
+     "src": "assets/diagrams/physics/tb-3-22-p159-1.webp",
+     "alt": "题 3-22 图：木棒长 l，顶端转轴 O，子弹在距 O 为 3l/4 的 A 点水平射入"
+    }
+   ]
   },
   "subject": "physics"
  },
