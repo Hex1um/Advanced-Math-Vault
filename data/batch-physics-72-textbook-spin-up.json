@@ -1,0 +1,37 @@
+[
+ {
+  "title": "斜面底端旋转着的球沿斜面上升的最大高度",
+  "statement": "质量 $m$、半径 $r$ 的匀质球位于倾角为 $\\theta$ 的斜面底端。开始时球的中心速度为零，球绕一条过中心且与斜面平行的水平轴以角速度 $\\omega_{0}$ 旋转（如图）。已知球与斜面间的摩擦因数 $\\mu>\\tan\\theta$，球在摩擦力作用下沿斜面向上运动。试求球能上升的最大高度 $h$。",
+  "mainTag": "力学",
+  "tags": [
+   "刚体平面平行运动"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题5-49",
+  "hints": [
+   "上升分两段：先是滑动（摩擦 $f=\\mu mg\\cos\\theta$ 沿斜面向上），达到纯滚后转为纯滚上滑。",
+   "滑动段：$a=\\mu g\\cos\\theta$，$\\alpha=\\dfrac{5\\mu g\\cos\\theta}{2r}$；纯滚条件 $v=\\omega r$ 给出 $t_{1}$。",
+   "纯滚段：减速度 $\\dfrac{5}{7}g\\sin\\theta$；两段位移相加再乘 $\\sin\\theta$ 得高度。"
+  ],
+  "answer": "h=\\frac{2\\omega_{0}^{2}r^{2}}{g}\\left(\\frac{\\tan\\theta}{49\\mu}+\\frac{1}{35}\\right)",
+  "solution": "**滑动阶段**：接触点相对斜面向下滑，摩擦力沿斜面向上，大小 $f=\\mu mg\\cos\\theta$。\n\n质心：$a=\\mu g\\cos\\theta$（沿斜面向上），$v=at$；\n转动：$fr=I\\alpha$，$I=\\frac25mr^{2}$，故\n\n$$\\alpha=\\frac{\\mu mg r\\cos\\theta}{\\frac25mr^{2}}=\\frac{5\\mu g\\cos\\theta}{2r},\\qquad \\omega=\\omega_{0}-\\alpha t.$$\n\n**转为纯滚的时刻** $t_{1}$：$v=\\omega r$，即\n\n$$\\mu g\\cos\\theta\\,t_{1}=\\omega_{0}r-\\frac{5\\mu g\\cos\\theta}{2r}t_{1}r\n\\ \\Longrightarrow\\ t_{1}=\\frac{2\\omega_{0}r}{7\\mu g\\cos\\theta}.$$\n\n此时\n\n$$v_{1}=\\mu g\\cos\\theta\\,t_{1}=\\frac{2\\omega_{0}r}{7},$$\n\n滑动段位移\n\n$$s_{1}=\\frac12v_{1}t_{1}=\\frac12\\cdot\\frac{2\\omega_{0}r}{7}\\cdot\\frac{2\\omega_{0}r}{7\\mu g\\cos\\theta}\n=\\frac{2\\omega_{0}^{2}r^{2}}{49\\mu g\\cos\\theta}.$$\n\n**纯滚阶段**：静摩擦提供减速（同时维持 $v=\\omega r$）：\n\n$$mg\\sin\\theta-f=ma,\\qquad fr=\\frac25mr^{2}\\cdot\\frac{a}{r}\\ \\Longrightarrow\\ a=\\frac{5}{7}g\\sin\\theta,$$\n\n$$s_{2}=\\frac{v_{1}^{2}}{2a}=\\frac{\\left(2\\omega_{0}r/7\\right)^{2}}{2\\cdot\\frac57g\\sin\\theta}\n=\\frac{2\\omega_{0}^{2}r^{2}}{35g\\sin\\theta}.$$\n\n**最大高度**：\n\n$$h=\\left(s_{1}+s_{2}\\right)\\sin\\theta\n=\\frac{2\\omega_{0}^{2}r^{2}}{49\\mu g}\\tan\\theta+\\frac{2\\omega_{0}^{2}r^{2}}{35g},$$\n\n$$\\boxed{h=\\frac{2\\omega_{0}^{2}r^{2}}{g}\\left(\\frac{\\tan\\theta}{49\\mu}+\\frac{1}{35}\\right)}.$$\n\n**讨论**：\n- $\\mu\\to\\infty$（立即纯滚）时 $h\\to\\dfrac{2\\omega_{0}^{2}r^{2}}{35g}$——纯滚上滑的极限高度；\n- $\\mu$ 越小，滑动段越长、$s_{1}$ 越大，$h$ 反而**更高**（虽然摩擦耗能更多，但滑动段把球\"推\"得更远）；\n- 条件 $\\mu>\\tan\\theta$ 保证静摩擦足以维持纯滚上滑（否则球会在纯滚阶段打滑）。\n\n**易错点**：不能把整个上升过程当作纯滚（初始是纯转动、无平动）；也不能用能量守恒直接算——滑动阶段摩擦生热，必须分段积分。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "刚体平面平行运动",
+    "转动定律",
+    "纯滚动",
+    "分段运动"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题5-49"
+  },
+  "subject": "physics"
+ }
+]
