@@ -1,0 +1,108 @@
+[
+ {
+  "title": "黏性小球击中圆柱后圆柱的角速度（含转到最低点）",
+  "statement": "质量为 $m$、半径为 $R$ 的匀质圆柱可绕通过其中心的水平轴自由转动。质量为 $m_{0}$（$m_{0}\\ll m$）的黏性小球自 $A$ 点自由落下，击中圆柱边缘的 $B$ 处并粘在柱面上，$A$、$B$ 两点间的高度差为 $h$，$OB$ 与水平方向成 $\\theta$ 角（如图）。求：（1）小球击中圆柱后，圆柱刚开始转动时的角速度；（2）当小球随圆柱一起转到最低点时的角速度。",
+  "mainTag": "力学",
+  "tags": [
+   "角动量守恒"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题3-23",
+  "hints": [
+   "碰撞瞬间轴 $O$ 的约束力对轴无力矩 ⇒ 对轴角动量守恒。",
+   "小球竖直下落，速度方向到 $O$ 的垂距为 $R\\cos\\theta$。",
+   "碰后小球粘在柱面，其对轴的转动惯量是 $m_{0}R^{2}$，转轴转动惯量为 $\\frac12mR^{2}$。"
+  ],
+  "answer": "\\omega_{1}=\\frac{m_{0}\\sqrt{2gh}\\cos\\theta}{\\left(\\frac12m+m_{0}\\right)R},\\qquad \\omega_{2}=\\sqrt{\\omega_{1}^{2}+\\frac{2m_{0}g\\left(1+\\sin\\theta\\right)}{\\left(\\frac12m+m_{0}\\right)R}}",
+  "solution": "**（1）碰撞瞬间**：轴 $O$ 处的约束力对轴没有力矩，小球与圆柱组成的系统对轴角动量守恒。\n\n小球自由下落 $h$，碰前速率\n\n$$v=\\sqrt{2gh},$$\n\n速度竖直向下，其作用线到轴 $O$ 的垂直距离为 $R\\cos\\theta$，故碰前角动量\n\n$$L_{0}=m_{0}vR\\cos\\theta=m_{0}R\\cos\\theta\\sqrt{2gh}.$$\n\n碰后小球粘在柱面随柱一起转，系统转动惯量\n\n$$I=\\frac12mR^{2}+m_{0}R^{2}=\\left(\\frac12m+m_{0}\\right)R^{2}.$$\n\n于是\n\n$$L_{0}=I\\omega_{1}\\ \\Longrightarrow\\ \\boxed{\\omega_{1}=\\frac{m_{0}\\sqrt{2gh}\\cos\\theta}{\\left(\\frac12m+m_{0}\\right)R}}.$$\n\n当 $m_{0}\\ll m$ 时 $\\omega_{1}\\approx\\dfrac{2m_{0}\\cos\\theta\\sqrt{2gh}}{mR}$。\n\n**（2）转到最低点**：此过程只有重力做功（轴的反力不做功），机械能守恒。小球从 $B$（比轴高 $R\\sin\\theta$）转到最低点（比轴低 $R$），下降\n\n$$\\Delta h=R\\left(1+\\sin\\theta\\right).$$\n\n$$\\frac12I\\omega_{1}^{2}+m_{0}gR\\left(1+\\sin\\theta\\right)=\\frac12I\\omega_{2}^{2},$$\n\n$$\\boxed{\\omega_{2}=\\sqrt{\\omega_{1}^{2}+\\frac{2m_{0}g\\left(1+\\sin\\theta\\right)}{\\left(\\frac12m+m_{0}\\right)R}}}.$$\n\n**检验**：$\\theta=90^{\\circ}$（小球正对轴的上方击中）时 $\\cos\\theta=0$，$\\omega_{1}=0$——速度作用线过轴，角动量为零，碰后不转，只在重力矩作用下从静止开始摆动，与直觉一致。\n\n**易错点**：碰撞瞬间**不能用能量守恒**（黏性小球是完全非弹性碰撞，动能大量损失）；但转到最低点的过程可以用能量守恒。垂距是 $R\\cos\\theta$（$\\theta$ 是与**水平**的夹角），若误用 $R\\sin\\theta$ 会差一个 $\\tan\\theta$。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "rad/s",
+   "methods": [
+    "角动量守恒",
+    "机械能守恒",
+    "转动惯量"
+   ],
+   "constants": [],
+   "diagrams": [
+    {
+     "src": "https://hex1um.github.io/Advanced-Math-Vault/assets/diagrams/physics/tb-3-23-p159-0.webp",
+     "alt": "题 3-23 图：小球自 A 点下落 h 后击中圆柱边缘 B 处，OB 与水平成 θ 角，圆柱质量 m、轴心 O"
+    }
+   ],
+   "textbookRef": "程守洙《普通物理学》第7版 习题3-23"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "两斜面上经滑轮相连的两物体：加速度与张力",
+  "statement": "$A$、$B$ 两物体质量分别为 $m_{A}=100\\ \\mathrm{kg}$、$m_{B}=60\\ \\mathrm{kg}$，置于两斜面顶端共用的光滑定滑轮两侧，两斜面倾角分别为 $\\alpha=30^{\\circ}$ 与 $\\beta=60^{\\circ}$，物体与斜面间无摩擦。求两物体的加速度和绳中张力（取 $g=9.8\\ \\mathrm{m/s^{2}}$）。",
+  "mainTag": "力学",
+  "tags": [
+   "牛顿定律与非惯性系"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题1-27",
+  "hints": [
+   "沿斜面方向的分力：$m_{A}g\\sin\\alpha$ 与 $m_{B}g\\sin\\beta$，两者方向沿绳相反。",
+   "整体法求 $a$，再对任一物体求 $T$。"
+  ],
+  "answer": "a\\approx0.12\\ \\mathrm{m/s^{2}}\\ \\left(A\\ \\text{沿斜面上滑}、B\\ \\text{下滑}\\right),\\qquad T\\approx5.0\\times10^{2}\\ \\mathrm{N}",
+  "solution": "沿绳方向的分力分别为\n\n$$m_{A}g\\sin30^{\\circ}=100\\times9.8\\times0.5=490\\ \\mathrm{N},\\qquad\nm_{B}g\\sin60^{\\circ}=60\\times9.8\\times0.866=509\\ \\mathrm{N}.$$\n\n$B$ 一侧的分力略大，故 $B$ 沿斜面向下、$A$ 沿斜面向上加速。整体法（沿绳方向为正）：\n\n$$m_{B}g\\sin\\beta-m_{A}g\\sin\\alpha=\\left(m_{A}+m_{B}\\right)a,$$\n\n$$a=\\frac{509-490}{160}=\\frac{19}{160}=0.12\\ \\mathrm{m/s^{2}}.$$\n\n对 $A$（沿斜面向上为正）：\n\n$$T-m_{A}g\\sin\\alpha=m_{A}a\\ \\Longrightarrow\\ T=490+100\\times0.12=5.0\\times10^{2}\\ \\mathrm{N}.$$\n\n**核对**（对 $B$，沿斜面向下为正）：$m_{B}g\\sin\\beta-T=509-502=7.2\\ \\mathrm{N}=m_{B}a=60\\times0.12$ ✓。\n\n**说明**：两分力只差 $19\\ \\mathrm{N}$（约 $4\\%$），所以加速度很小（$0.12\\ \\mathrm{m/s^{2}}\\approx0.012g$），而张力几乎等于任一物体的分力——这在\"$\\alpha+\\beta=90^{\\circ}$ 且质量比接近\"的装置里是典型现象。\n\n**易错点**：不能用 $m_{A}g\\sin\\alpha$ 与 $m_{B}g\\sin\\beta$ 直接相减后除以**较轻**的质量；整体法的分母是两者质量之和。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "m/s^2",
+   "methods": [
+    "牛顿第二定律",
+    "连接体",
+    "斜面"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题1-27"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "两摆球碰撞：恢复系数与第二次碰撞后 A 的摆角",
+  "statement": "两个摆球并列悬挂，摆球 $A$ 的质量 $m_{1}=0.4\\ \\mathrm{kg}$、$B$ 的质量 $m_{2}=0.5\\ \\mathrm{kg}$，摆线竖直时两球刚好接触。现将 $A$ 拉过 $\\theta=40^{\\circ}$ 后由静止释放，它与 $B$ 碰撞后恰好静止。求：（1）当 $B$ 摆回再次与 $A$ 相碰后，$A$ 能摆升到的最高位置对应的角度 $\\theta'$；（2）碰撞的恢复系数 $e$。",
+  "mainTag": "力学",
+  "tags": [
+   "动量与碰撞"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题2-28",
+  "hints": [
+   "碰后 $A$ 静止 ⇒ 动量全给 $B$：$m_{1}u=m_{2}v_{B}$。",
+   "恢复系数 $e=\\dfrac{v_{B}-0}{u-0}$。",
+   "第二次碰撞仍用同一 $e$，并注意 $B$ 以 $v_{B}$ 反向撞静止的 $A$。"
+  ],
+  "answer": "\\theta'\\approx3.5^{\\circ},\\qquad e=0.8",
+  "solution": "设 $A$ 到达最低点时的速率为 $u=\\sqrt{2gL\\left(1-\\cos40^{\\circ}\\right)}$。\n\n**（1）第一次碰撞**：$A$ 停下，动量全部转给 $B$：\n\n$$m_{1}u=m_{2}v_{B}\\ \\Longrightarrow\\ v_{B}=\\frac{m_{1}}{m_{2}}u=\\frac{0.4}{0.5}u=0.8u.$$\n\n**恢复系数**：\n\n$$e=\\frac{v_{B}-v_{A}}{u-0}=\\frac{0.8u}{u}=0.8.$$\n\n**（2）第二次碰撞**：$B$ 摆到最高点后返回，到达最低点时速率仍为 $v_{B}=0.8u$，与静止的 $A$ 相碰。设碰后 $A$、$B$ 速率分别为 $v_{A}'$、$v_{B}'$（同向为正）：\n\n$$m_{2}v_{B}=m_{1}v_{A}'+m_{2}v_{B}',\\qquad e=\\frac{v_{B}'-v_{A}'}{v_{B}}=0.8.$$\n\n由第二式 $v_{B}'=v_{A}'+0.64u$，代入第一式：\n\n$$0.5\\times0.8u=0.4v_{A}'+0.5\\left(v_{A}'+0.64u\\right)\\ \\Longrightarrow\\ 0.4u=0.9v_{A}'+0.32u,$$\n\n$$v_{A}'=\\frac{0.08u}{0.9}=0.089u.$$\n\n**摆升角度**：由能量守恒 $v_{A}'^{2}=2gL\\left(1-\\cos\\theta'\\right)$，而 $u^{2}=2gL\\left(1-\\cos40^{\\circ}\\right)$，故\n\n$$\\frac{1-\\cos\\theta'}{1-\\cos40^{\\circ}}=\\left(\\frac{v_{A}'}{u}\\right)^{2}=0.089^{2}=7.9\\times10^{-3}.$$\n\n$$1-\\cos\\theta'=7.9\\times10^{-3}\\times\\left(1-0.766\\right)=1.85\\times10^{-3},$$\n\n$$\\cos\\theta'=0.99815\\ \\Longrightarrow\\ \\theta'\\approx3.5^{\\circ}.$$\n\n**说明**：$e=0.8$ 属于\"较硬\"的碰撞（钢球约 0.95、木球约 0.5）；两次碰撞后 $A$ 只剩 $0.089u$，摆角从 $40^{\\circ}$ 掉到 $3.5^{\\circ}$——能量按 $e^{2}=0.64$ 的比例逐次衰减，这是\"摆球碰撞\"实验测恢复系数的原理。\n\n**易错点**：第二次碰撞中 $B$ 是**反向**撞 $A$，若把 $v_{B}$ 的符号搞错会得到 $A$ 向后摆；$e$ 的定义是\"分离速度/接近速度\"，两次碰撞用同一个 $e$。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "动量守恒",
+    "恢复系数",
+    "机械能守恒"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题2-28"
+  },
+  "subject": "physics"
+ }
+]
