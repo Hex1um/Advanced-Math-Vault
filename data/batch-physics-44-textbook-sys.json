@@ -1,0 +1,163 @@
+[
+ {
+  "title": "用两次过同一高度的时差测重力加速度",
+  "statement": "精密测定重力加速度 $g$ 的一种方法，是在真空容器中竖直向上抛出一个小球，测出小球抛出后两次经过某竖直位置 $A$ 的时间间隔 $T_A$ 和两次经过另一竖直位置 $B$ 的时间间隔 $T_B$。若已知 $B$ 在 $A$ 的上方 $h$ 处，试求重力加速度 $g$（用 $h$、$T_A$、$T_B$ 表示）。",
+  "mainTag": "力学",
+  "tags": [
+   "质点运动学"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题1-1",
+  "hints": [
+   "对任一高度 $y$，两次经过的时刻满足 $\\frac12gt^2-v_0t+y=0$。",
+   "由韦达定理：$t_1+t_2=\\dfrac{2v_0}{g}$，$t_1t_2=\\dfrac{2y}{g}$，于是 $T^2=\\left(t_2-t_1\\right)^2=\\dfrac{4v_0^2}{g^2}-\\dfrac{8y}{g}$。"
+  ],
+  "answer": "g=\\frac{8h}{T_A^2-T_B^2}",
+  "solution": "以抛出点为原点、竖直向上为 $y$ 轴，初速 $v_0$。经过高度 $y$ 的两个时刻 $t_1,t_2$ 满足\n\n$$\\frac12gt^2-v_0t+y=0,$$\n\n由韦达定理\n\n$$t_1+t_2=\\frac{2v_0}{g},\\qquad t_1t_2=\\frac{2y}{g}.$$\n\n两次经过该高度的时差 $T=t_2-t_1$，于是\n\n$$T^2=\\left(t_1+t_2\\right)^2-4t_1t_2=\\frac{4v_0^2}{g^2}-\\frac{8y}{g}.$$\n\n对 $A$、$B$ 两个位置分别写出并相减（$y_B-y_A=h$）：\n\n$$T_A^2-T_B^2=\\frac{8h}{g}\\ \\Longrightarrow\\ g=\\frac{8h}{T_A^2-T_B^2}.$$\n\n**易错点**：$T$ 是**两次经过同一高度**的时间间隔，不是上升时间；注意 $T_A>T_B$（越高的位置速度越小、停留越久），所以分母为正。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "竖直上抛",
+    "韦达定理"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题1-1"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "不同抛射角下各轨道最高点连成的曲线",
+  "statement": "小球从同一位置以相同的初速率 $v_0$ 在同一竖直平面内朝不同方向斜抛出去，抛射角 $\\theta$ 可在 $0\\sim\\pi$ 范围内连续变化。试问各轨道最高点连成的曲线是什么类型的曲线？写出其方程。",
+  "mainTag": "力学",
+  "tags": [
+   "质点运动学"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题1-6",
+  "hints": [
+   "最高点坐标：$x=\\dfrac{v_0^2\\sin2\\theta}{2g}$，$y=\\dfrac{v_0^2\\sin^2\\theta}{2g}$。",
+   "令 $a=\\dfrac{v_0^2}{2g}$，消去 $\\theta$ 得 $x^2=4y\\left(a-y\\right)$。"
+  ],
+  "answer": "\\frac{x^2}{a^2}+\\frac{\\left(y-a/2\\right)^2}{\\left(a/2\\right)^2}=1,\\ a=\\frac{v_0^2}{2g}（上半椭圆）",
+  "solution": "以抛出点为原点，最高点坐标为\n\n$$x=\\frac{v_0^2\\sin2\\theta}{2g}=\\frac{v_0^2}{g}\\sin\\theta\\cos\\theta,\\qquad y=\\frac{v_0^2\\sin^2\\theta}{2g}.$$\n\n记 $a=\\dfrac{v_0^2}{2g}$，则 $x=2a\\sin\\theta\\cos\\theta$，$y=a\\sin^2\\theta$。由后者 $\\sin^2\\theta=y/a$、$\\cos^2\\theta=1-y/a$，代入 $x^2$：\n\n$$x^2=4a^2\\sin^2\\theta\\cos^2\\theta=4a^2\\cdot\\frac{y}{a}\\left(1-\\frac{y}{a}\\right)=4y\\left(a-y\\right).$$\n\n配方得\n\n$$\\frac{x^2}{a^2}+\\frac{\\left(y-a/2\\right)^2}{\\left(a/2\\right)^2}=1,$$\n\n即**椭圆**：中心在 $\\left(0,a/2\\right)$，水平半轴 $a=\\dfrac{v_0^2}{2g}$，竖直半轴 $\\dfrac{v_0^2}{4g}$。由于 $y\\ge0$，实际只是这个椭圆的上半部分（$\\theta$ 从 $0$ 到 $\\pi$ 走遍整个上半椭圆）。\n\n**易错点**：射高随 $\\theta$ 变化不是线性关系，不能把\"最高点\"当抛物线顶点简单叠加；上限 $y_{\\max}=\\dfrac{v_0^2}{2g}$ 对应竖直上抛。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "斜抛运动",
+    "轨迹消参"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题1-6"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "对准落下的苹果抛石：最小抛掷速度",
+  "statement": "树上一个苹果离地面高 $2.5\\ \\mathrm{m}$。小孩在距树 $1.5\\ \\mathrm{m}$ 处，从 $1.5\\ \\mathrm{m}$ 高度对准苹果抛出一颗小石子，与此同时苹果自由落下。不计空气阻力，试问小石子抛出的速度 $v$ 至少为何值时才能击中苹果（取 $g=9.8\\ \\mathrm{m/s^2}$）？",
+  "mainTag": "力学",
+  "tags": [
+   "质点运动学"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题1-21",
+  "hints": [
+   "转到自由落体参考系（以 $g$ 加速下落）：苹果静止，石子做匀速直线运动。",
+   "击中所需时间 $t$ 内石子走过的路程等于初时刻两者的距离；还要满足 $t<\\sqrt{2h/g}$（苹果未落地）。"
+  ],
+  "answer": "2.5\\ \\mathrm{m/s}",
+  "solution": "取以加速度 $g$ 竖直下落的参考系 $S'$（自由落体参考系）。在 $S'$ 中苹果静止，小石子以抛出速度 $v$ 沿\"对准苹果\"的方向做匀速直线运动，因此**只要苹果还没落地**，任何 $v$ 都能击中。\n\n苹果落地时间\n\n$$t=\\sqrt{\\frac{2h}{g}}=\\sqrt{\\frac{2\\times2.5}{9.8}}=0.714\\ \\mathrm{s}.$$\n\n石子到苹果的初始距离（水平 $1.5\\ \\mathrm{m}$、竖直 $2.5-1.5=1.0\\ \\mathrm{m}$）：\n\n$$l=\\sqrt{1.5^2+1.0^2}=1.80\\ \\mathrm{m}.$$\n\n要在 $t$ 内走完 $l$，需\n\n$$v\\ge\\frac{l}{t}=\\frac{1.80}{0.714}=2.5\\ \\mathrm{m/s}.$$\n\n**易错点**：不是\"必须恰好瞄准才能击中\"——在自由落体参考系里两者都\"不受重力\"，只要方向对准、且苹果未落地，就一定能击中；真正限制速度的是**时间**。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "m/s",
+   "methods": [
+    "相对运动",
+    "自由落体参考系"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题1-21"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "三球抛接游戏的运动周期",
+  "statement": "某人用两手做 3 个球的抛球、接球、传球游戏：左手接住空中落下的一个球并传给右手，右手接过球后斜向上抛出。假设每只手中至多只留有一个球，左手接球点与右手抛球点等高，每个球离开右手后的升高量均达 $H$，小球互不碰撞。试求系统运动周期 $T$ 的取值范围。",
+  "mainTag": "力学",
+  "tags": [
+   "质点运动学"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题1-29",
+  "hints": [
+   "单个球在空中停留的时间 $t_1=2\\sqrt{2H/g}$（竖直方向往返）。",
+   "系统周期 = 某个球两次从右手抛出的时间间隔 = 空中时间 + 手中停留与传递时间。"
+  ],
+  "answer": "t_1<T\\le3t_1,\\ t_1=2\\sqrt{2H/g}",
+  "solution": "某个球第 1 次从右手抛出到第 2 次从右手抛出所经历的时间就是系统周期 $T$，它由两段组成。\n\n**空中段**：球以初速 $\\sqrt{2gH}$ 竖直上抛，往返时间\n\n$$t_1=2\\sqrt{\\frac{2H}{g}}.$$\n\n**手中段** $t_2$：包括球在左手的停留、左手到右手的传递、球在右手的停留。$t_2$ 可以很短（接到就传、传完就抛），故 $t_2\\to0$；但受\"每只手至多留一个球\"的限制，$t_2$ 最长对应\"空中几乎始终只有一个球\"的极限，此时所讨论的球要等另外两个球依次在空中走完，故 $t_{2\\max}\\to2t_1$。\n\n于是\n\n$$T=t_1+t_2,\\qquad t_1<T\\le3t_1,$$\n\n即 $2\\sqrt{\\dfrac{2H}{g}}<T\\le6\\sqrt{\\dfrac{2H}{g}}$。\n\n**易错点**：上限不是 $3t_1$ 的\"三个球各飞一次\"，而是\"本球等另外两球各飞一次\"——所以是 $t_1+2t_1$；下限取不到（$t_2=0$ 意味着球不经过手）。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "竖直上抛",
+    "周期性过程"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题1-29"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "岸边拉船：船的速率与加速度",
+  "statement": "如图，岸高 $h$，人用绳经滑轮拉船靠岸。当绳与水面成 $\\theta$ 角时，人向左的速率为 $v_0$、加速度为 $a_0$（均未必是常量）。试求此时船向左的速率 $v$ 与加速度 $a$。",
+  "mainTag": "力学",
+  "tags": [
+   "质点运动学"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题1-33",
+  "hints": [
+   "绳长 $l=\\dfrac{h}{\\sin\\theta}$，船的水平距离 $x=\\dfrac{h}{\\tan\\theta}$。",
+   "对 $l$ 求导得 $v=-\\dfrac{\\mathrm{d}l}{\\mathrm{d}t}\\cdot\\dfrac{1}{\\cos\\theta}$ 的关系；加速度要对 $v$ 再求一次导。"
+  ],
+  "answer": "v=\\frac{v_0}{\\cos\\theta},\\quad a=\\frac{a_0}{\\cos\\theta}+\\frac{v_0^2\\sin^3\\theta}{h\\cos^3\\theta}",
+  "solution": "设船到岸脚的水平距离为 $x$、绳长为 $l$，则\n\n$$x=\\frac{h}{\\tan\\theta},\\qquad l=\\frac{h}{\\sin\\theta},\\qquad l^2=x^2+h^2.$$\n\n**速率**：对 $l^2=x^2+h^2$ 求导，$2l\\dot l=2x\\dot x$，而 $\\dot l=-v_0$（绳被拉短）、$\\dot x=-v$（船靠岸），得\n\n$$-lv_0=-xv\\ \\Longrightarrow\\ v=\\frac{l}{x}v_0=\\frac{v_0}{\\cos\\theta}.$$\n\n**加速度**：对 $v=\\dfrac{v_0}{\\cos\\theta}$ 求导，注意 $v_0$、$\\theta$ 都随时间变：\n\n$$a=\\frac{\\mathrm{d}v}{\\mathrm{d}t}=\\frac{a_0}{\\cos\\theta}+v_0\\frac{\\sin\\theta}{\\cos^2\\theta}\\dot\\theta.$$\n\n由 $\\dot x=-v$ 与 $x=\\dfrac{h}{\\tan\\theta}$ 得 $\\dot\\theta=\\dfrac{v\\sin^2\\theta}{h}$，代入上式：\n\n$$a=\\frac{a_0}{\\cos\\theta}+\\frac{v_0^2\\sin^3\\theta}{h\\cos^3\\theta}.$$\n\n当 $v_0$ 恒定时 $a_0=0$，船仍在加速（$a>0$），因为 $\\theta$ 在变、绳的方向在变。\n\n**易错点**：只写 $v=v_0/\\cos\\theta$ 而不对时间再求导，会漏掉 $\\dot\\theta$ 那一项，把\"匀速拉绳\"误当成\"船匀速靠岸\"。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "约束关系",
+    "求导法",
+    "相对运动"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题1-33"
+  },
+  "subject": "physics"
+ }
+]

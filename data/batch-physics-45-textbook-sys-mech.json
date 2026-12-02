@@ -1,0 +1,66 @@
+[
+ {
+  "title": "炮车发射炮弹后的反冲速度",
+  "statement": "炮车以仰角 $\\alpha$ 发射一颗炮弹，炮车与炮弹的质量分别为 $M$ 和 $m$。已知炮弹出口时相对**地面**的速度大小为 $v$，略去炮车与水平地面间的摩擦。试求炮弹出口瞬间炮车的速度。",
+  "mainTag": "力学",
+  "tags": [
+   "动量与碰撞"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题2-17",
+  "hints": [
+   "水平方向系统不受外力，动量守恒。",
+   "炮弹相对地面的水平分量为 $v\\cos\\alpha$，炮车速度取反方向即可。"
+  ],
+  "answer": "V=-\\frac{m}{M}v\\cos\\alpha",
+  "solution": "发射过程时间极短，地面光滑，系统在**水平方向**不受外力，水平动量守恒。设炮车速度为 $V$（以炮弹前进的水平方向为正）：\n\n$$MV+mv\\cos\\alpha=0\\ \\Longrightarrow\\ V=-\\frac{m}{M}v\\cos\\alpha.$$\n\n负号表示炮车向后退。$V$ 与仰角 $\\alpha$ 有关：$\\alpha=90^\\circ$（竖直发射）时 $V=0$，炮车不动。\n\n竖直方向地面支持力做了冲量，动量不守恒，因此**不能用**总动量守恒去求竖直分量——炮弹的竖直速度就是 $v\\sin\\alpha$，与炮车无关。\n\n**易错点**：题给 $v$ 是相对**地面**的速度；若给的是\"相对炮车\"的出口速度 $u$，则要换成 $v\\cos\\alpha=u\\cos\\alpha+V$ 再联立，结果会多出 $\\left(1+m/M\\right)$ 的因子。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "动量守恒",
+    "反冲"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题2-17"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "吸附太空尘埃的飞行器速度衰减",
+  "statement": "质量为 $m_0$、初速为 $u$ 的无动力飞行器在太空尘埃中运动，运动过程中飞行器会吸附尘埃，吸附的质量与飞过的路程成正比，比例系数为常量 $\\alpha$（单位 $\\mathrm{kg/m}$）。试求飞行器速率 $v$ 随路程 $x$ 的变化关系。",
+  "mainTag": "力学",
+  "tags": [
+   "动量与碰撞"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题2-20",
+  "hints": [
+   "无外力 ⇒ 动量守恒：$\\left(m_0+\\alpha x\\right)v=m_0u$。",
+   "吸附的尘埃原来静止，不带入动量，所以是\"质量增加、动量不变\"。"
+  ],
+  "answer": "v=\\frac{m_0u}{m_0+\\alpha x}",
+  "solution": "飞行器不受外力（太空尘埃的阻力可略），吸附的尘埃原本静止，因此系统总动量守恒。飞过路程 $x$ 时吸附的质量为 $\\alpha x$，总质量为 $m_0+\\alpha x$：\n\n$$\\left(m_0+\\alpha x\\right)v=m_0u\\ \\Longrightarrow\\ v=\\frac{m_0u}{m_0+\\alpha x}.$$\n\n速率随路程按 $1/x$ 衰减：$x=m_0/\\alpha$ 处速率减半。\n\n也可以从变质量方程出发验证：$\\dfrac{\\mathrm{d}(mv)}{\\mathrm{d}t}=0$，而 $\\dfrac{\\mathrm{d}m}{\\mathrm{d}t}=\\alpha\\dfrac{\\mathrm{d}x}{\\mathrm{d}t}=\\alpha v$，两式一致。\n\n**易错点**：不能写 $\\dfrac{\\mathrm{d}v}{\\mathrm{d}t}=-\\dfrac{\\alpha v^2}{m}$ 后直接积分而不带质量变化；正确做法是先写出动量守恒（或 $\\mathrm{d}(mv)=0$），再代 $m=m_0+\\alpha x$。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "变质量",
+    "动量守恒"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题2-20"
+  },
+  "subject": "physics"
+ }
+]

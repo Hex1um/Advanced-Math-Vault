@@ -1,0 +1,130 @@
+[
+ {
+  "title": "三球抛接时地面对人的平均支持力",
+  "statement": "在习题 1-29 的三球抛接游戏中，设人的质量为 $M$，每个小球的质量同为 $m$，取较长的抛球游戏时间。试求地面对人的平均支持力 $N$。",
+  "mainTag": "力学",
+  "tags": [
+   "动量与碰撞"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题5-3",
+  "hints": [
+   "取足够长的时间平均：系统中每个球的竖直速度的平均变化率为零。",
+   "把人和三个球看成一个系统，竖直方向动量平均不变 ⇒ 平均支持力等于总重力。"
+  ],
+  "answer": "N=\\left(M+3m\\right)g",
+  "solution": "取足够长的游戏时间 $T$（包含许多个周期）。把人和三个球作为系统，竖直方向受外力：重力 $\\left(M+3m\\right)g$ 与地面支持力 $N$。\n\n由于每个球都在\"抛出—上升—下落—接住\"的循环中重复，经过整数个循环后，系统总竖直动量回到原值，平均变化率为零。由动量定理的平均形式：\n\n$$\\overline N-\\left(M+3m\\right)g=0\\ \\Longrightarrow\\ \\overline N=\\left(M+3m\\right)g.$$\n\n换句话说：**平均支持力恰好等于人和三个球的总重量**，与抛球快慢、抛多高都无关；但瞬时支持力会起伏——接球瞬间大于总重（要\"刹住\"下落的球），球在空中时小于总重。\n\n**易错点**：不能因为\"球有一半时间在空中\"就把平均值算成 $\\left(M+1.5m\\right)g$；球在空中时人确实只承受自身重量，但接球瞬间的冲击会把差额补回来。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "动量定理",
+    "时间平均"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题5-3"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "匀质薄球壳绕直径轴的转动惯量",
+  "statement": "已知质量 $m$、半径 $R$ 的匀质薄球壳，试求它相对直径轴的转动惯量 $I$。",
+  "mainTag": "力学",
+  "tags": [
+   "刚体定轴转动"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题5-11",
+  "hints": [
+   "球壳上每个质量元到球心的距离都是 $R$，故 $\\int r^2\\mathrm{d}m=mR^2$。",
+   "由对称性，三个相互垂直的直径轴转动惯量相等，且 $I_x+I_y+I_z=2\\int r^2\\mathrm{d}m$。"
+  ],
+  "answer": "I=\\frac23mR^2",
+  "solution": "球壳上每个质量元到球心距离均为 $R$，因此\n\n$$\\int r^2\\mathrm{d}m=mR^2.$$\n\n而 $r^2=x^2+y^2+z^2$，故\n\n$$I_x+I_y+I_z=\\int\\left(y^2+z^2\\right)\\mathrm{d}m+\\int\\left(z^2+x^2\\right)\\mathrm{d}m+\\int\\left(x^2+y^2\\right)\\mathrm{d}m=2\\int r^2\\mathrm{d}m=2mR^2.$$\n\n由球对称性 $I_x=I_y=I_z=I$，于是\n\n$$3I=2mR^2\\ \\Longrightarrow\\ I=\\frac23mR^2.$$\n\n对照：同质量同半径的**实心球**是 $\\dfrac25mR^2$（质量更靠内，转动惯量更小）。\n\n**易错点**：不能直接套实心球的 $\\frac25mR^2$；球壳的质量全部集中在 $r=R$ 处，所以系数更大（$2/3>2/5$）。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "转动惯量",
+    "对称性"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题5-11"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "椭圆细环绕短轴的转动惯量",
+  "statement": "椭圆细环的半长轴为 $a$、半短轴为 $b$，质量为 $m$（未必匀质）。已知细环绕**长轴**的转动惯量为 $I_0$，试求细环绕**短轴**的转动惯量 $I$。",
+  "mainTag": "力学",
+  "tags": [
+   "刚体定轴转动"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题5-40",
+  "hints": [
+   "环上各点到长轴的距离 ≤ $b$，到短轴的距离 ≤ $a$。",
+   "细环是平面曲线：$I_{\\text{长}}+I_{\\text{短}}=I_{\\text{轴}}$，而绕垂直于环面轴的 $I=m\\left(a^2+b^2\\right)/2$ 与质量分布无关。"
+  ],
+  "answer": "I=I_0\\frac{a^2}{b^2}",
+  "solution": "环在 $xy$ 平面内，$x$ 轴沿长轴、$y$ 轴沿短轴。按定义\n\n$$I_0=\\int y^2\\mathrm{d}m,\\qquad I=\\int x^2\\mathrm{d}m,\\qquad I_z=\\int\\left(x^2+y^2\\right)\\mathrm{d}m.$$\n\n细环（平面曲线）绕垂直于环面轴的转动惯量与质量分布无关，只由几何决定：\n\n$$I_z=\\frac{m\\left(a^2+b^2\\right)}{2}.$$\n\n（可由 $x=a\\cos\\theta$、$y=b\\sin\\theta$ 直接积分验证：$\\int x^2\\mathrm{d}m=\\dfrac{ma^2}{2}$、$\\int y^2\\mathrm{d}m=\\dfrac{mb^2}{2}$，与质量是否均匀无关。）\n\n于是\n\n$$I=I_z-I_0=\\frac{m\\left(a^2+b^2\\right)}{2}-\\frac{mb^2}{2}=\\frac{ma^2}{2}=\\frac{a^2}{b^2}\\cdot\\frac{mb^2}{2}=I_0\\frac{a^2}{b^2}.$$\n\n**易错点**：不能用平行轴定理或\"均匀分布\"的假设，因为质量分布未知；本题的关键是椭圆环的 $I_z$ 与质量分布无关——$\\int x^2\\mathrm{d}m$ 与 $\\int y^2\\mathrm{d}m$ 对等截面细环恒为 $\\dfrac{ma^2}{2}$、$\\dfrac{mb^2}{2}$。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "转动惯量",
+    "正交轴定理"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题5-40"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "握棒击石时手不震的撞击点位置",
+  "statement": "某人手握长棒的一端猛击岩石，意欲使棒折断。为在碰撞时手不致受到很大的冲击力，设棒长 $L$ 且匀质，试问碰撞点与手的距离 $l$ 取什么值最为合适？",
+  "mainTag": "力学",
+  "tags": [
+   "刚体定轴转动"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题5-42",
+  "hints": [
+   "把\"手不震\"翻译成：撞击瞬间支点（手）处的反力为零。",
+   "用角动量定理求角加速度，再用质心运动定理令支点反力为零。"
+  ],
+  "answer": "l=\\frac23L",
+  "solution": "设手在 $A$ 端握住，冲量 $J$ 作用在距 $A$ 为 $l$ 的 $P$ 点。碰撞极短，重力的冲量可略，棒绕 $A$ 获得角速度 $\\omega$。\n\n**角动量定理**（对 $A$ 轴）：\n\n$$J\\,l=I_A\\omega,\\qquad I_A=\\frac13mL^2.$$\n\n**质心运动定理**：质心加速度 $a_C=\\omega\\cdot\\dfrac{L}{2\\tau}$（碰撞时间内角速度由零到 $\\omega$），设手对棒的冲力为 $F_A$，则\n\n$$J+F_A=m a_C.$$\n\n要求手不受冲击即 $F_A=0$，于是 $J=m a_C=m\\dfrac{L}{2}\\cdot\\dfrac{\\omega}{\\tau}$，而 $J=J$（同一冲量），联立\n\n$$J\\,l=\\frac13mL^2\\cdot\\frac{J\\tau}{m L/2}\\ \\Longrightarrow\\ l=\\frac23L.$$\n\n即撞击点应取在距手 $\\dfrac23L$ 处——这就是**打击中心**（center of percussion）。棒球棒的\"甜点\"、球拍的甜区都是这个位置。\n\n**易错点**：$l=\\dfrac{L}{2}$（质心）不对——打在质心处棒只平动不转动，手反而承受全部冲击；$l=L$（末端）也不对，那时支点反力最大。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "打击中心",
+    "角动量定理"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题5-42"
+  },
+  "subject": "physics"
+ }
+]

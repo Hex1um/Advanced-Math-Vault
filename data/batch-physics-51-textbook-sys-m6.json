@@ -1,0 +1,130 @@
+[
+ {
+  "title": "布达拉宫海拔处的大气压强",
+  "statement": "西藏布达拉宫的海拔高度为 $3756.5\\ \\mathrm{m}$。不计大气温度随高度的变化，试求该处的大气压强（取海平面 $p_0=1.013\\times10^5\\ \\mathrm{Pa}$、$T=273\\ \\mathrm{K}$、空气摩尔质量 $0.029\\ \\mathrm{kg/mol}$、$g=9.8\\ \\mathrm{m/s^2}$、$R=8.31\\ \\mathrm{J/(mol\\cdot K)}$）。",
+  "mainTag": "力学",
+  "tags": [
+   "流体力学基础"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题6-2",
+  "hints": [
+   "等温大气：$p=p_0\\mathrm{e}^{-Mgh/RT}$。",
+   "指数约 $-0.47$，$\\mathrm{e}^{-0.47}=0.625$。"
+  ],
+  "answer": "6.33\\times10^{4}\\ \\mathrm{Pa}",
+  "solution": "等温大气中压强随高度按指数衰减：\n\n$$p=p_0\\exp\\left(-\\frac{Mgh}{RT}\\right).$$\n\n指数\n\n$$\\frac{Mgh}{RT}=\\frac{0.029\\times9.8\\times3756.5}{8.31\\times273}=\\frac{1067.5}{2268.6}=0.4705,$$\n\n故\n\n$$p=1.013\\times10^5\\times\\mathrm{e}^{-0.4705}=1.013\\times10^5\\times0.625=6.33\\times10^{4}\\ \\mathrm{Pa},$$\n\n约为海平面的 $62\\%$。\n\n**易错点**：$M$ 用 $\\mathrm{kg/mol}$（$0.029$）而不是 $29\\ \\mathrm{g/mol}$，否则指数会大 $10^3$ 倍。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "Pa",
+   "methods": [
+    "等温大气",
+    "静力学平衡"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题6-2"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "马德堡半球拉开所需的力（R=20 cm）",
+  "statement": "将两个半径同为 $R=20\\ \\mathrm{cm}$ 的半球壳合成\"马德堡球\"，抽成真空后将它们拉开。试估算两侧各需施加多大的力（取 $p_0=1.01\\times10^5\\ \\mathrm{Pa}$）。",
+  "mainTag": "力学",
+  "tags": [
+   "流体力学基础"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题6-4",
+  "hints": [
+   "大气压作用在半球外表面，其合力等于 $p_0$ 乘以投影面积 $\\pi R^2$。",
+   "球面各点压强沿法向，合力的有效面积是\"迎流\"的圆面积。"
+  ],
+  "answer": "1.27\\times10^{4}\\ \\mathrm{N}",
+  "solution": "半球外表面各点受大气压 $p_0$ 沿法向压入。把压强的合力投影到轴线方向，只有垂直于轴线的投影面积有效：\n\n$$F=p_0\\cdot\\pi R^2.$$\n\n代入 $R=0.20\\ \\mathrm{m}$：\n\n$$F=1.01\\times10^5\\times\\pi\\times0.04=1.27\\times10^{4}\\ \\mathrm{N},$$\n\n约相当于 $1.3$ 吨重物。这也解释了 1654 年马德堡半球实验为何要用 16 匹马才拉开。\n\n**易错点**：不能把 $p_0$ 乘以半球表面积 $2\\pi R^2$——压强沿法向，各方向分量只有轴线方向不互相抵消，有效面积是圆面积 $\\pi R^2$。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "N",
+   "methods": [
+    "流体静压强",
+    "投影面积"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题6-4"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "加速上升的水桶底部小孔的出流速度",
+  "statement": "桶的底部有一小孔，水面距桶底 $30\\ \\mathrm{cm}$。当桶以 $120\\ \\mathrm{m/s^2}$ 的加速度竖直向上加速时，水从孔漏出的速度多大（取 $g=9.8\\ \\mathrm{m/s^2}$）？",
+  "mainTag": "力学",
+  "tags": [
+   "流体力学基础"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题6-11",
+  "hints": [
+   "在桶参考系里，等效重力加速度为 $g+a$。",
+   "托里切利公式换成 $v=\\sqrt{2\\left(g+a\\right)h}$。"
+  ],
+  "answer": "8.8\\ \\mathrm{m/s}",
+  "solution": "在随桶加速上升的参考系中，水受重力 $mg$ 与向下（与加速度反向）的惯性力 $ma$，等效重力加速度为 $g'=g+a$。托里切利公式给出孔口流速\n\n$$v=\\sqrt{2\\left(g+a\\right)h}.$$\n\n代入 $a=120\\ \\mathrm{m/s^2}$、$h=0.30\\ \\mathrm{m}$：\n\n$$v=\\sqrt{2\\times129.8\\times0.30}=\\sqrt{77.9}=8.8\\ \\mathrm{m/s}.$$\n\n（静止时只有 $\\sqrt{2\\times9.8\\times0.3}=2.4\\ \\mathrm{m/s}$，加速使其快 3.6 倍。）\n\n**易错点**：只用 $g$ 会低估；惯性力方向与加速度**相反**（桶向上加速 ⇒ 水\"变重\"）。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "m/s",
+   "methods": [
+    "非惯性系",
+    "托里切利出流"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题6-11"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "匀速注水时盆内稳定水面高度",
+  "statement": "匀速地将水注入大水盆内，注入的流量 $Q_V=150\\ \\mathrm{cm^3/s}$，盆底有一小孔，面积为 $0.50\\ \\mathrm{cm^2}$。求稳定时水面将在距盆底多高处（取 $g=9.8\\ \\mathrm{m/s^2}$）？",
+  "mainTag": "力学",
+  "tags": [
+   "流体力学基础"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题6-13",
+  "hints": [
+   "稳定时注入流量 = 出流流量：$Q_V=A v$。",
+   "孔口流速由托里切利公式 $v=\\sqrt{2gh}$ 给出。"
+  ],
+  "answer": "0.46\\ \\mathrm{m}",
+  "solution": "稳定状态下水面高度不变，注入流量等于出流流量：\n\n$$Q_V=A v\\ \\Longrightarrow\\ v=\\frac{150}{0.50}=300\\ \\mathrm{cm/s}=3.0\\ \\mathrm{m/s}.$$\n\n孔口流速由托里切利公式 $v=\\sqrt{2gh}$ 给出，故\n\n$$h=\\frac{v^2}{2g}=\\frac{3.0^2}{2\\times9.8}=0.46\\ \\mathrm{m}.$$\n\n注意孔口面积比盆的截面积小得多，水面下降速度可忽略（否则要用伯努利方程修正）。\n\n**易错点**：流量单位是 $\\mathrm{cm^3/s}$、面积是 $\\mathrm{cm^2}$，二者相除得 $\\mathrm{cm/s}$，别忘了换算成 $\\mathrm{m/s}$ 再代入 $v^2/2g$。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "m",
+   "methods": [
+    "连续性方程",
+    "托里切利出流"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题6-13"
+  },
+  "subject": "physics"
+ }
+]

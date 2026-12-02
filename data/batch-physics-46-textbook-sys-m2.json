@@ -1,0 +1,100 @@
+[
+ {
+  "title": "旋转转笼中游客不掉落所需的最小摩擦因数",
+  "statement": "游乐场的转笼是半径 $R=3\\ \\mathrm{m}$ 的直立圆筒，可绕中央竖直轴旋转；游客背靠筒壁站在水平踏板上，筒壁有粗糙网纹使摩擦因数为 $\\mu$。当转速达到 $30\\ \\mathrm{r/min}$ 时踏板脱落，从转笼参考系看，为使游客不掉下，$\\mu$ 至少为多大（取 $g=9.8\\ \\mathrm{m/s^2}$，结果保留两位有效数字）？",
+  "mainTag": "力学",
+  "tags": [
+   "牛顿定律与非惯性系"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题2-12",
+  "hints": [
+   "转笼系中游客受惯性离心力 $m\\omega^2R$，被筒壁支持力平衡：$N=m\\omega^2R$。",
+   "竖直方向静摩擦与重力平衡：$mg\\le\\mu N$。"
+  ],
+  "answer": "0.33",
+  "solution": "角速度\n\n$$\\omega=2\\pi\\frac{30}{60}=3.14\\ \\mathrm{rad/s}.$$\n\n在转笼参考系中，游客受三个力：重力 $mg$、筒壁支持力 $N$、静摩擦 $f$，以及背离轴的惯性离心力 $m\\omega^2R$。径向平衡与竖直平衡分别给出\n\n$$N=m\\omega^2R,\\qquad f=mg.$$\n\n不掉下的条件是 $f\\le\\mu N$：\n\n$$mg\\le\\mu m\\omega^2R\\ \\Longrightarrow\\ \\mu\\ge\\frac{g}{\\omega^2R}=\\frac{9.8}{3.14^2\\times3}=0.33.$$\n\n即摩擦因数至少 0.33，游客才不会被\"甩不下去\"——转速越高、半径越大，所需摩擦越小。\n\n**易错点**：$\\mu$ 乘的是**支持力**（由向心力提供），不是重力；踏板脱落后游客还受竖直方向的支持力吗？不受——踏板没了，只剩筒壁的摩擦托住他。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric",
+   "unit": "",
+   "methods": [
+    "非惯性系",
+    "惯性离心力",
+    "临界摩擦"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题2-12"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "椭圆轨道卫星从远地点到近地点所受引力总冲量",
+  "statement": "人造卫星绕地球做椭圆运动，近地点离地高度为 $2R$、远地点离地高度为 $3R$，其中 $R$ 为地球半径，地球表面重力加速度为 $g$，卫星质量为 $m$。已知半长轴为 $a$、半短轴为 $b$ 的椭圆在长轴端点处的曲率半径为 $\\rho=b^2/a$。试求卫星从远地点运行到近地点的过程中，地球万有引力给它的总冲量大小。",
+  "mainTag": "力学",
+  "tags": [
+   "万有引力与天体运动"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题2-15",
+  "hints": [
+   "轨道半径：近地点 $3R$、远地点 $4R$，半长轴 $a=3.5R$。",
+   "用活力公式 $v=\\sqrt{GM\\left(\\dfrac{2}{r}-\\dfrac1a\\right)}$ 求两点的速率；两点速度方向相反，冲量大小为 $m\\left(v_p+v_a\\right)$。"
+  ],
+  "answer": "1.08m\\sqrt{gR}",
+  "solution": "近地点、远地点到地心的距离分别为 $r_p=3R$、$r_a=4R$，故半长轴\n\n$$a=\\frac{r_p+r_a}{2}=3.5R.$$\n\n由活力公式 $v=\\sqrt{GM\\left(\\dfrac{2}{r}-\\dfrac1a\\right)}$（$GM=gR^2$）：\n\n$$v_a=\\sqrt{gR^2\\left(\\frac{2}{4R}-\\frac{1}{3.5R}\\right)}=0.463\\sqrt{gR},$$\n\n$$v_p=\\sqrt{gR^2\\left(\\frac{2}{3R}-\\frac{1}{3.5R}\\right)}=0.617\\sqrt{gR}.$$\n\n在长轴两端，速度都与半径垂直、且方向相反。从远地点到近地点，速度由 $\\vec v_a$ 变为 $-\\vec v_p$ 的方向，动量变化的大小为\n\n$$I=m\\left(v_p+v_a\\right)=1.08m\\sqrt{gR}.$$\n\n（顺带可验证题给的曲率半径公式：$b^2=a\\rho$，近地点处 $\\rho_p=b^2/a$，与 $\\rho_p=v_p^2/(GM/r_p^2)$ 一致。）\n\n**易错点**：冲量是矢量差，不能只算 $m\\left(v_p-v_a\\right)$——两端速度方向相反，模相加。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "活力公式",
+    "椭圆轨道",
+    "冲量"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题2-15"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "炮弹在最高点炸裂后第二块的落点",
+  "statement": "从地面发射的炮弹在达到最高点时炸裂成质量相同的两块。第一块在炸裂后 $1\\ \\mathrm{s}$ 落到爆炸点正下方的地面上，该处与发射点的水平距离 $s_1=1000\\ \\mathrm{m}$；已知最高点距地面高度 $h=19.6\\ \\mathrm{m}$，忽略空气阻力。试求第二块的落地点与发射点的距离（取 $g=9.8\\ \\mathrm{m/s^2}$）。",
+  "mainTag": "力学",
+  "tags": [
+   "动量与碰撞"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题2-32",
+  "hints": [
+   "先由 $h=\\frac12gt_{up}^2$ 求上升时间，得水平速度 $v_x=s_1/t_{up}$。",
+   "炸裂瞬间动量守恒：第一块竖直下落（水平速度为零），第二块获得全部水平动量。"
+  ],
+  "answer": "5000\\ \\mathrm{m}",
+  "solution": "**上升段**：由 $h=\\frac12gt_{up}^2$ 得 $t_{up}=\\sqrt{2h/g}=2\\ \\mathrm{s}$，故炮弹的水平速度\n\n$$v_x=\\frac{s_1}{t_{up}}=\\frac{1000}{2}=500\\ \\mathrm{m/s}.$$\n\n**炸裂**：设每块质量 $m$（总质量 $2m$），炸裂前速度为 $\\left(v_x,0\\right)$。\n\n第一块落到爆炸点正下方，说明它的水平速度为零；由水平动量守恒，第二块的水平速度为\n\n$$2mv_x=mv_{2x}\\ \\Longrightarrow\\ v_{2x}=2v_x=1000\\ \\mathrm{m/s}.$$\n\n第一块 1 s 内下落 $h=19.6\\ \\mathrm{m}$，比自由落体（2 s）快，说明它有向下的初速：\n\n$$h=v_{1y}t+\\frac12gt^2\\ \\Longrightarrow\\ 19.6=v_{1y}\\times1+4.9\\ \\Longrightarrow\\ v_{1y}=14.7\\ \\mathrm{m/s}.$$\n\n竖直方向动量守恒（炸前为零）：$m\\left(-14.7\\right)+mv_{2y}=0$，故 $v_{2y}=14.7\\ \\mathrm{m/s}$（向上）。\n\n**第二块落地**：$-h=v_{2y}t-\\frac12gt^2$，即 $4.9t^2-14.7t-19.6=0$，解得 $t=4\\ \\mathrm{s}$。水平位移 $1000\\times4=4000\\ \\mathrm{m}$，加上爆炸点已跑的 $1000\\ \\mathrm{m}$：\n\n$$s=1000+4000=5000\\ \\mathrm{m}.$$\n\n**易错点**：第一块\"落到正下方\"只说明其**水平**速度为零，竖直方向它仍有速度；漏掉这一项会算错第二块的竖直速度与落地时间。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "m",
+   "methods": [
+    "动量守恒",
+    "平抛运动"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题2-32"
+  },
+  "subject": "physics"
+ }
+]

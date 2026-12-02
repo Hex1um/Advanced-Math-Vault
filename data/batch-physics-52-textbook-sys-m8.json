@@ -1,0 +1,98 @@
+[
+ {
+  "title": "由同时事件的空间间距求参照系速度",
+  "statement": "在惯性系 $S$ 中观察到两事件同时发生，空间间距为 $1\\ \\mathrm{m}$。惯性系 $S'$ 沿两事件联线方向相对 $S$ 运动，在 $S'$ 系中观察到两事件之间的距离为 $3\\ \\mathrm{m}$。试求 $S'$ 系相对 $S$ 系的速度大小。",
+  "mainTag": "近代物理",
+  "tags": [
+   "狭义相对论时空观"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题8-1",
+  "hints": [
+   "沿运动方向长度收缩：$\\Delta x=\\Delta x'/\\gamma$，故 $\\gamma=\\Delta x'/\\Delta x$。",
+   "$\\gamma=3$ ⇒ $\\beta=\\sqrt{1-1/\\gamma^2}$。"
+  ],
+  "answer": "2.83\\times10^{8}\\ \\mathrm{m/s}",
+  "solution": "沿运动方向的长度关系为 $\\Delta x'=\\gamma\\Delta x$（$\\Delta x$ 是 $S$ 系中的静止长度），故\n\n$$\\gamma=\\frac{\\Delta x'}{\\Delta x}=\\frac{3}{1}=3.$$\n\n由 $\\gamma=1/\\sqrt{1-\\beta^2}$：\n\n$$\\beta=\\sqrt{1-\\frac{1}{\\gamma^2}}=\\sqrt{1-\\frac19}=0.943,$$\n\n即 $v=0.943c=2.83\\times10^{8}\\ \\mathrm{m/s}$。\n\n顺带：$S'$ 系中两事件的时间间隔 $\\Delta t'=-\\gamma\\beta\\Delta x/c=-\\dfrac{3\\times0.943\\times1}{3\\times10^8}=-9.4\\times10^{-9}\\ \\mathrm{s}$，即 $S'$ 系中后一事件反而先发生（$\\Delta x>0$ 的次序在 $S'$ 中颠倒，但因为间隔类空，不违反因果律）。\n\n**易错点**：$\\gamma$ 对应的是 $\\Delta x'/\\Delta x$，不是反过来；同时性只在 $S$ 系成立，变换到 $S'$ 后两事件不再同时。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "m/s",
+   "methods": [
+    "洛伦兹变换",
+    "长度收缩"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题8-1"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "由飞行距离求 π 介子的速率",
+  "statement": "$\\pi$ 介子静止时的平均寿命为 $\\tau_0=2.5\\times10^{-8}\\ \\mathrm{s}$，在实验室中测得 $\\pi$ 介子的平均飞行距离为 $L=375\\ \\mathrm{m}$。试求 $\\pi$ 介子相对实验室的速率。",
+  "mainTag": "近代物理",
+  "tags": [
+   "狭义相对论时空观"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题8-8",
+  "hints": [
+   "实验室测得的是膨胀后的寿命 $\\tau=\\gamma\\tau_0$，故 $L=v\\gamma\\tau_0$。",
+   "先算 $\\beta\\gamma=L/(c\\tau_0)$，再由 $\\beta=\\dfrac{\\beta\\gamma}{\\sqrt{1+\\left(\\beta\\gamma\\right)^2}}$。"
+  ],
+  "answer": "2.9994\\times10^{8}\\ \\mathrm{m/s}",
+  "solution": "实验室中寿命被延长为 $\\tau=\\gamma\\tau_0$，故飞行距离\n\n$$L=v\\gamma\\tau_0\\ \\Longrightarrow\\ \\beta\\gamma=\\frac{L}{c\\tau_0}=\\frac{375}{3\\times10^8\\times2.5\\times10^{-8}}=\\frac{375}{7.5}=50.$$\n\n于是\n\n$$\\beta=\\frac{50}{\\sqrt{1+50^2}}=0.99980,$$\n\n$$v=0.9998c=2.9994\\times10^{8}\\ \\mathrm{m/s}.$$\n\n（若不考虑相对论效应，$v=L/\\tau_0=1.5\\times10^{10}\\ \\mathrm{m/s}$ 竟超过光速——这正是历史上用 $\\pi$ 介子验证时间膨胀的经典例子。）\n\n**易错点**：$\\tau_0$ 是**固有**寿命（随介子一起运动的钟测得），实验室测得的是 $\\gamma\\tau_0$；两者用反了会得出超光速的荒谬结果。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "m/s",
+   "methods": [
+    "时间膨胀",
+    "相对论运动学"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题8-8"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "飞船以 0.8c 飞行的宇航站距离",
+  "statement": "一艘宇宙飞船以 $0.8c$ 的速率于中午飞经地球，此时飞船和地球上的观察者都把时钟拨到 12 点。按飞船上的时钟于午后 12 点 30 分飞船飞经一星际宇航站，该站相对地球固定。试问按地球上的坐标测量，宇航站离地球多远？",
+  "mainTag": "近代物理",
+  "tags": [
+   "狭义相对论时空观"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题8-10",
+  "hints": [
+   "飞船钟走 30 min 是**固有时**，地球测得的时间为 $\\gamma\\times30\\ \\mathrm{min}$。",
+   "$\\gamma=1/\\sqrt{1-0.64}=1.667$，距离 $=v\\cdot\\gamma\\Delta t_0$。"
+  ],
+  "answer": "7.2\\times10^{11}\\ \\mathrm{m}",
+  "solution": "飞船钟的 30 min 是固有时 $\\Delta t_0=1800\\ \\mathrm{s}$。地球测得的时间\n\n$$\\Delta t=\\gamma\\Delta t_0=\\frac{1800}{\\sqrt{1-0.8^2}}=\\frac{1800}{0.6}=3000\\ \\mathrm{s}=50\\ \\mathrm{min}.$$\n\n故宇航站到地球的距离（地球系测量）\n\n$$L=v\\Delta t=0.8\\times3.0\\times10^8\\times3000=7.2\\times10^{11}\\ \\mathrm{m},$$\n\n约 $4.8$ 个天文单位（地球到太阳距离的 4.8 倍）。\n\n换个角度看：飞船系中这段距离收缩为 $L/\\gamma=4.32\\times10^{11}\\ \\mathrm{m}$，飞船以 $0.8c$ 飞过它用 $1800\\ \\mathrm{s}$，与飞船钟一致。\n\n**易错点**：不能直接用 $0.8c\\times1800\\ \\mathrm{s}$（那是在飞船系里量距离）；地球系里必须用膨胀后的 3000 s。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "m",
+   "methods": [
+    "时间膨胀",
+    "洛伦兹变换"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题8-10"
+  },
+  "subject": "physics"
+ }
+]

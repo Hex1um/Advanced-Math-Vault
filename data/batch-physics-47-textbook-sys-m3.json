@@ -1,0 +1,129 @@
+[
+ {
+  "title": "心脏泵血的功率",
+  "statement": "某人心脏每搏动一次泵出 $80.0\\ \\mathrm{mL}$ 的血液，一次搏动过程中主动脉平均压强为 $120\\ \\mathrm{mmHg}$。已知此人脉搏为 $70.0\\ \\mathrm{次/min}$，试求此人心脏工作的功率（$1\\ \\mathrm{mmHg}=133\\ \\mathrm{Pa}$）。",
+  "mainTag": "力学",
+  "tags": [
+   "功与机械能"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题3-2",
+  "hints": [
+   "每搏做功 $W=pV$，功率 = 每搏功 × 每秒搏动次数。",
+   "$120\\ \\mathrm{mmHg}=120\\times133\\ \\mathrm{Pa}=1.60\\times10^4\\ \\mathrm{Pa}$。"
+  ],
+  "answer": "1.5\\ \\mathrm{W}",
+  "solution": "每搏泵血做功（压强 × 体积）\n\n$$W=pV=1.60\\times10^4\\times80.0\\times10^{-6}=1.28\\ \\mathrm{J}.$$\n\n每秒搏动 $70.0/60=1.17$ 次，故平均功率\n\n$$P=W\\cdot\\frac{70.0}{60}=1.28\\times1.17=1.5\\ \\mathrm{W}.$$\n\n这个量级（约 1 W）与心脏每分钟泵出约 5 L 血液的生理数据相符。\n\n**易错点**：$\\mathrm{mL}$ 要换成 $\\mathrm{m^3}$（$1\\ \\mathrm{mL}=10^{-6}\\ \\mathrm{m^3}$）；脉搏是每分钟次数，算功率要除以 60。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "W",
+   "methods": [
+    "功",
+    "功率"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题3-2"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "里氏 8 级地震释放的能量",
+  "statement": "地震的里氏震级 $M$ 与释放能量 $E$ 的关系为 $\\log E=5.24+1.44M$，式中 $E$ 的单位为 $\\mathrm{J}$。1679 年 9 月 2 日北京地区发生过一次 8 级地震，试求该次地震释放的能量。",
+  "mainTag": "力学",
+  "tags": [
+   "功与机械能"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题3-6",
+  "hints": [
+   "直接把 $M=8$ 代入：$\\log E=5.24+1.44\\times8=16.76$。",
+   "$E=10^{16.76}=10^{0.76}\\times10^{16}$，$10^{0.76}\\approx5.75$。"
+  ],
+  "answer": "5.8\\times10^{16}\\ \\mathrm{J}",
+  "solution": "代入 $M=8$：\n\n$$\\log E=5.24+1.44\\times8=16.76,$$\n\n$$E=10^{16.76}=5.75\\times10^{16}\\ \\mathrm{J}\\approx5.8\\times10^{16}\\ \\mathrm{J}.$$\n\n作为对照，1 吨 TNT 约 $4.2\\times10^9\\ \\mathrm{J}$，该地震相当于约 $1.4\\times10^7$ 吨 TNT。\n\n**易错点**：$\\log$ 以 10 为底（不是自然对数）；震级每增 1 级，能量增 $10^{1.44}\\approx27.5$ 倍。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "J",
+   "methods": [
+    "指数关系"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题3-6"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "蹦床承受的最大压力是体重的多少倍",
+  "statement": "杂技演员站在蹦床上不动时，网下沉 $0.20\\ \\mathrm{m}$。试问当演员从 $10.0\\ \\mathrm{m}$ 高处自由下落时，蹦床网受到的最大压力是演员自身重力的多少倍（给出 3 位有效数字）？已知网的下沉量与正压力的二次方根成正比。",
+  "mainTag": "力学",
+  "tags": [
+   "功与机械能"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题3-7",
+  "hints": [
+   "\"下沉量与正压力的二次方根成正比\"即 $x\\propto\\sqrt{F}$，故 $F=kx^2$。",
+   "能量守恒：$mg\\left(10+x\\right)=\\int_0^x kx^2\\mathrm{d}x=\\dfrac13kx^3$。"
+  ],
+  "answer": "30.3",
+  "solution": "由题意 $x\\propto\\sqrt{F}$，即正压力 $F=kx^2$。静止时 $F=mg$、$x_0=0.20\\ \\mathrm{m}$，故\n\n$$k=\\frac{mg}{x_0^2}=\\frac{mg}{0.04}=25mg\\ \\left(\\mathrm{以\\ m\\ 为单位}\\right).$$\n\n从 $10.0\\ \\mathrm{m}$ 落下，网再下沉 $x$，由能量守恒（网储存的弹性势能为 $\\int_0^xkx^2\\mathrm{d}x=\\dfrac13kx^3$）：\n\n$$mg\\left(10+x\\right)=\\frac13kx^3=\\frac{25}{3}mgx^3\\ \\Longrightarrow\\ \\frac{25}{3}x^3-x-10=0.$$\n\n数值解得 $x=1.10\\ \\mathrm{m}$。最大压力\n\n$$F_{\\max}=kx^2=25mg\\times1.10^2=30.3mg,$$\n\n即约 **30 倍体重**。\n\n**易错点**：这网**不是线性弹簧**（$F\\propto x^2$ 而非 $F\\propto x$），若按线性弹簧算会得到约 11 倍——题给\"下沉量与正压力的二次方根成正比\"正是为了避免这个错误。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric",
+   "unit": "",
+   "methods": [
+    "非线性弹簧",
+    "能量守恒"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题3-7"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "鱼缸水不溢出时车厢的最大加速度",
+  "statement": "一个足够深、长 $l$、宽 $b$ 的矩形盛水鱼缸放在车厢内，缸的长边方向与车厢长边方向一致。火车匀速行进时，水面与缸口相距 $h$。某时刻开始，火车以恒定加速度 $a$ 做直线运动。为使水不溢出，求 $a$ 的最大可取值（设水面始终保持平面）。",
+  "mainTag": "力学",
+  "tags": [
+   "牛顿定律与非惯性系"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题3-15",
+  "hints": [
+   "加速时水面倾斜，倾角满足 $\\tan\\theta=a/g$。",
+   "水面绕缸中心倾斜，后沿升高 $\\dfrac{l}{2}\\tan\\theta$，令其不超过 $h$。"
+  ],
+  "answer": "a_{\\max}=\\frac{2gh}{l}",
+  "solution": "在车厢参考系中，水受重力与水平惯性力，等效重力方向与竖直方向成角\n\n$$\\tan\\theta=\\frac{a}{g},$$\n\n水面（等压面）与等效重力垂直，因此水面相对水平面倾斜 $\\theta$。\n\n水面绕过缸中心且垂直于长边的轴倾斜（因为水的体积不变、两端升降相等），后沿比原水面高出\n\n$$\\Delta=\\frac{l}{2}\\tan\\theta=\\frac{la}{2g}.$$\n\n不溢出要求 $\\Delta\\le h$，即\n\n$$a\\le\\frac{2gh}{l}.$$\n\n注意结果与缸宽 $b$ 无关：水只沿**长边**方向倾斜（加速度方向），宽度方向是等高的。\n\n**易错点**：倾斜量按半长 $l/2$ 计算（水面绕中心转），不是按全长 $l$；若按全长会得到 $a_{\\max}=gh/l$，偏小一半。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "非惯性系",
+    "等效重力"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题3-15"
+  },
+  "subject": "physics"
+ }
+]

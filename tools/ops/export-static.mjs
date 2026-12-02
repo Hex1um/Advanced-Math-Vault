@@ -114,10 +114,16 @@ async function main() {
       }
     }
 
-    /* ---- 版本号：列表规模 + 题库序号，数据一变就变 ---- */
+    /* ---- 版本号：列表规模 + 题库序号 + 标签分布 ----
+       为什么要把标签算进去：只改子标签（不动题量）时，旧算法算出的版本号不变，
+       前端带着旧 ?v= 读缓存，用户看到的还是改标签之前的筛选项。 */
+    const tagSig = (meta.tagTree || [])
+      .map((m) => m.name + ':' + m.count + '[' + (m.children || []).map((c) => c.name + c.count).join(',') + ']')
+      .join(';');
     const ver = (function () {
       let h = 5381;
-      const s = subjects.map((k) => k + ':' + lists[k].length).join(',') + '|' + (db.meta && db.meta.seq || 0);
+      const s = subjects.map((k) => k + ':' + lists[k].length).join(',') + '|'
+        + (db.meta && db.meta.seq || 0) + '|' + tagSig;
       for (let i = 0; i < s.length; i++) h = ((h * 33) ^ s.charCodeAt(i)) >>> 0;
       return h.toString(16) + '-' + s.length;
     })();

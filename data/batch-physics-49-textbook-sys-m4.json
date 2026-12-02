@@ -1,0 +1,131 @@
+[
+ {
+  "title": "以第一宇宙速度斜向发射物体能上升的高度",
+  "statement": "从地球表面以第一宇宙速度 $v_1=\\sqrt{gR}$ 朝着与竖直方向成 $\\alpha$ 角的方向发射一物体，忽略空气阻力和地球自转的影响。试问物体能上升多高？",
+  "mainTag": "力学",
+  "tags": [
+   "万有引力与天体运动"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题4-14",
+  "hints": [
+   "第一宇宙速度对应贴地圆轨道：$v_1^2=gR=GM/R$。",
+   "能量守恒：$\\frac12v_1^2-\\dfrac{GM}{R}=-\\dfrac{GM}{r_{\\max}}$，与 $\\alpha$ 无关。"
+  ],
+  "answer": "h=R",
+  "solution": "贴地圆轨道速度为 $v_1=\\sqrt{gR}=\\sqrt{GM/R}$。发射后只有引力做功，机械能守恒。设最高点到地心距离为 $r_{\\max}$（该处径向速度为零）：\n\n$$\\frac12v_1^2-\\frac{GM}{R}=-\\frac{GM}{r_{\\max}}.$$\n\n代入 $v_1^2=GM/R$：\n\n$$\\frac{GM}{2R}-\\frac{GM}{R}=-\\frac{GM}{r_{\\max}}\\ \\Longrightarrow\\ -\\frac{GM}{2R}=-\\frac{GM}{r_{\\max}}\\ \\Longrightarrow\\ r_{\\max}=2R.$$\n\n故上升高度\n\n$$h=r_{\\max}-R=R.$$\n\n**结论与发射角 $\\alpha$ 完全无关**——只要初速大小等于 $v_1$，上升的最大高度都是 $R$。（$\\alpha$ 只改变轨迹形状：$\\alpha=0$ 是竖直上升，$\\alpha\\ne0$ 时是椭圆轨道，远地点到地心都是 $2R$；$\\alpha=90^\\circ$ 时物体贴地绕行，不再上升。）\n\n**易错点**：不能用 $\\frac12v_1^2=mgh$ 直接算——那只在均匀重力场（$h\\ll R$）下成立，而这里 $h=R$，引力随高度明显变化。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "机械能守恒",
+    "逃逸与轨道"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题4-14"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "圆轨道与半长轴相同的椭圆轨道能量比较",
+  "statement": "小行星 1 和 2 的质量相同。小行星 1 绕太阳的轨道是一个圆，小行星 2 绕太阳的轨道是一个非圆的椭圆，已知圆半径恰好等于椭圆的半长轴。试比较两者轨道能量的大小。",
+  "mainTag": "力学",
+  "tags": [
+   "万有引力与天体运动"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题4-15",
+  "hints": [
+   "束缚轨道的总能量只由半长轴决定：$E=-\\dfrac{GMm}{2a}$。",
+   "圆轨道的 $a$ 就是半径。"
+  ],
+  "answer": "E_1=E_2=-\\frac{GMm}{2a}",
+  "solution": "对任意束缚轨道（圆或椭圆），总能量\n\n$$E=-\\frac{GMm}{2a},$$\n\n只与半长轴 $a$ 有关，与偏心率无关——这可从活力公式 $v^2=GM\\left(\\dfrac{2}{r}-\\dfrac1a\\right)$ 与 $E=\\dfrac12mv^2-\\dfrac{GMm}{r}$ 直接得到。\n\n本题圆半径 $r=a_{\\text{圆}}$，而椭圆半长轴 $a_{\\text{椭}}=r$，故\n\n$$E_1=E_2=-\\frac{GMm}{2r},$$\n\n两者**能量相等**；由开普勒第三定律，周期也相同（$T=2\\pi\\sqrt{a^3/GM}$）。\n\n差别在其它量上：椭圆轨道的近地点速率大于圆轨道速率、远地点小于圆轨道速率，角动量也不同（$L=m\\sqrt{GMa\\left(1-e^2\\right)}$，椭圆的更小）。\n\n**易错点**：不要以为\"椭圆轨道更远所以能量更大\"——决定能量的是半长轴，不是最大距离。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "轨道能量",
+    "开普勒定律"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题4-15"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "抛物线轨道顶点处小行星的速度",
+  "statement": "小行星的抛物线轨道方程可表述为 $y^2=2px$，太阳位于焦点 $x=p/2$、$y=0$ 处。将太阳质量记为 $M$，试求小行星在抛物线顶点处的速度 $v$。",
+  "mainTag": "力学",
+  "tags": [
+   "万有引力与天体运动"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题4-16",
+  "hints": [
+   "抛物线轨道是临界束缚轨道，总能量为零：$\\frac12v^2-\\dfrac{GM}{r}=0$。",
+   "顶点 $\\left(0,0\\right)$ 到焦点 $\\left(p/2,0\\right)$ 的距离 $r=p/2$。"
+  ],
+  "answer": "v=2\\sqrt{\\frac{GM}{p}}",
+  "solution": "抛物线轨道的总能量恰为零（这是\"刚好逃逸\"的临界情况）：\n\n$$\\frac12mv^2-\\frac{GMm}{r}=0\\ \\Longrightarrow\\ v=\\sqrt{\\frac{2GM}{r}}.$$\n\n顶点为坐标原点 $\\left(0,0\\right)$，焦点在 $\\left(p/2,0\\right)$，故顶点到太阳的距离\n\n$$r=\\frac{p}{2}.$$\n\n代入得\n\n$$v=\\sqrt{\\frac{2GM}{p/2}}=2\\sqrt{\\frac{GM}{p}}.$$\n\n顶点是近日点，也是整条抛物线轨道上速率最大的位置；随距离增大速率按 $1/\\sqrt r$ 减小，无穷远处趋于零。\n\n**易错点**：抛物线轨道不是\"能量为负的束缚轨道\"，$E=0$ 是它的标志；若误用圆轨道公式 $v=\\sqrt{GM/r}$ 会少一个 $\\sqrt2$。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "轨道能量",
+    "抛物线轨道"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题4-16"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "损失 2% 动能后陨石的最接近地心距离",
+  "statement": "一陨石在地表上方 $h=4.2\\times10^{2}\\ \\mathrm{km}$ 的圆形轨道上绕地球运动，它突然与另一质量小得多的陨石发生正碰，碰后损失掉 2% 的动能。假定碰撞不改变大陨石的运动方向和质量，试求大陨石碰撞后最接近地心的距离（地球半径取 $R=6.4\\times10^{3}\\ \\mathrm{km}$）。",
+  "mainTag": "力学",
+  "tags": [
+   "万有引力与天体运动"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题4-20",
+  "hints": [
+   "碰后仍是切向速度，只是大小 $v^2=0.98v_0^2$，其中 $v_0^2=GM/r_0$。",
+   "由 $\\dfrac1a=\\dfrac{2}{r_0}-\\dfrac{v^2}{GM}$ 求新半长轴，再由角动量 $h=r_0v$ 求偏心率。"
+  ],
+  "answer": "6.56\\times10^{3}\\ \\mathrm{km}",
+  "solution": "初始圆轨道半径\n\n$$r_0=R+h=6.4\\times10^3+4.2\\times10^{2}=6.82\\times10^{3}\\ \\mathrm{km},$$\n\n圆轨道速度满足 $v_0^2=GM/r_0$。碰后动能变为 98%，速度方向不变（仍切向）：\n\n$$v^2=0.98v_0^2=0.98\\frac{GM}{r_0}.$$\n\n**半长轴**（活力公式）：\n\n$$\\frac1a=\\frac{2}{r_0}-\\frac{v^2}{GM}=\\frac{2-0.98}{r_0}=\\frac{1.02}{r_0}\\ \\Longrightarrow\\ a=\\frac{r_0}{1.02}=6.686\\times10^3\\ \\mathrm{km}.$$\n\n**偏心率**（角动量 $h=r_0v$，$h^2=GMa\\left(1-e^2\\right)$）：\n\n$$1-e^2=\\frac{r_0^2v^2}{GMa}=\\frac{0.98r_0}{a}=0.98\\times1.02=0.9996\\ \\Longrightarrow\\ e=0.020.$$\n\n**最接近地心距离**（近地点）：\n\n$$r_p=a\\left(1-e\\right)=6.686\\times10^3\\times0.980=6.56\\times10^3\\ \\mathrm{km}.$$\n\n即近地点高度约 $6.56\\times10^3-6.4\\times10^3=160\\ \\mathrm{km}$——损失 2% 动能就足以让轨道明显降低。\n\n**易错点**：$0.98$ 是**动能**的比例，对应速度是 $\\sqrt{0.98}=0.990$ 倍；把速度直接乘 0.98 会算错轨道。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "km",
+   "methods": [
+    "活力公式",
+    "角动量守恒",
+    "轨道要素"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题4-20"
+  },
+  "subject": "physics"
+ }
+]

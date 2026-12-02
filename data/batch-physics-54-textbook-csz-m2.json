@@ -1,0 +1,130 @@
+[
+ {
+  "title": "陨石从高处落向地面时引力做的功",
+  "statement": "一质量为 $m$ 的陨石从距地面高 $h$ 处由静止开始落向地面。设地球半径为 $R$、质量为 $M$，引力常量为 $G$，忽略空气阻力。求陨石下落过程中万有引力做的功。",
+  "mainTag": "力学",
+  "tags": [
+   "万有引力与天体运动"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "程守洙《普通物理学》第7版 习题2-16",
+  "hints": [
+   "引力 $F=GMm/r^2$ 随距离变化，不能用 $mgh$。",
+   "$$W=\\int_{R+h}^{R}\\left(-\\frac{GMm}{r^2}\\right)\\mathrm{d}r=\\left[-\\frac{GMm}{r}\\right]_{R+h}^{R}$$"
+  ],
+  "answer": "W=GMm\\left(\\frac1R-\\frac{1}{R+h}\\right)",
+  "solution": "引力沿径向指向地心，位移也沿径向，故\n\n$$W=\\int_{R+h}^{R}\\left(-\\frac{GMm}{r^2}\\right)\\mathrm{d}r=GMm\\left(\\frac1R-\\frac{1}{R+h}\\right).$$\n\n当 $h\\ll R$ 时，$\\dfrac1R-\\dfrac1{R+h}\\approx\\dfrac{h}{R^2}$，回到 $W\\approx mgh$——中学公式只是这里的近似。\n\n由动能定理，落地速度\n\n$$v=\\sqrt{2GM\\left(\\frac1R-\\frac{1}{R+h}\\right)}.$$\n\n**易错点**：$h$ 较大时（如 $h\\sim R$）必须用积分结果，$mgh$ 会高估；注意功为正（引力方向与位移同向）。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "引力做功",
+    "积分"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题2-16"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "铁锤第二次击钉能击入多深",
+  "statement": "以铁锤将一铁钉击入木板，设木板对铁钉的阻力与铁钉进入木板内的深度成正比。铁锤击第一次时能将小钉击入木板内 $1\\ \\mathrm{cm}$，求击第二次时能击入多深（假定铁锤两次打击铁钉时的速度相同）。",
+  "mainTag": "力学",
+  "tags": [
+   "功与机械能"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "程守洙《普通物理学》第7版 习题2-24",
+  "hints": [
+   "阻力 $F=kx$，锤每次做功相同（动能相同）。",
+   "第一次：$\\frac12k\\cdot1^2=E$；第二次：$\\frac12k\\left(x^2-1^2\\right)=E$。"
+  ],
+  "answer": "0.41\\ \\mathrm{cm}",
+  "solution": "阻力 $F=kx$（$x$ 为已进入的深度），铁锤两次速度相同 ⇒ 每次提供的动能 $E$ 相同。\n\n**第一次**：从 $0$ 到 $1\\ \\mathrm{cm}$，\n\n$$\\frac12k\\left(1\\ \\mathrm{cm}\\right)^2=E.$$\n\n**第二次**：从 $1\\ \\mathrm{cm}$ 继续到 $x$，阻力做功仍为 $E$：\n\n$$\\frac12k\\left(x^2-1^2\\right)=E=\\frac12k\\cdot1^2\\ \\Longrightarrow\\ x^2=2,\\ x=\\sqrt2\\ \\mathrm{cm}.$$\n\n故第二次**又**击入\n\n$$\\Delta=x-1=\\sqrt2-1=0.41\\ \\mathrm{cm}.$$\n\n可见越往后越难：第三次只能再进 $\\sqrt3-\\sqrt2=0.32\\ \\mathrm{cm}$，依次递减。\n\n**易错点**：第二次的阻力做功是从 $1\\ \\mathrm{cm}$ 积到 $x$，不是从 $0$ 开始；若误写 $\\frac12kx^2=E$ 会得到 $x=1\\ \\mathrm{cm}$（\"每次都能进 1 cm\"），与\"阻力随深度增大\"矛盾。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "cm",
+   "methods": [
+    "变力做功",
+    "能量守恒"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题2-24"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "小球反复弹跳的总时间",
+  "statement": "一个球从高 $h$ 处自由落下，掉在地板上。设球与地板碰撞的恢复系数为 $e$（$0<e<1$）。试证该球停止回跳需经过的时间为 $t=\\dfrac{1+e}{1-e}\\sqrt{\\dfrac{2h}{g}}$。",
+  "mainTag": "力学",
+  "tags": [
+   "动量与碰撞"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "程守洙《普通物理学》第7版 习题2-40",
+  "hints": [
+   "每次回跳高度按 $e^2$ 递减：$h_n=h e^{2n}$。",
+   "第 $n$ 次腾空时间 $t_n=2\\sqrt{2h_n/g}$，对等比级数求和。"
+  ],
+  "answer": "t=\\frac{1+e}{1-e}\\sqrt{\\frac{2h}{g}}",
+  "solution": "第一次下落时间 $t_0=\\sqrt{2h/g}$。碰后反弹速度为碰前的 $e$ 倍，故第 $n$ 次回跳高度\n\n$$h_n=he^{2n}.$$\n\n第 $n$ 次腾空（上升 + 下落）时间\n\n$$t_n=2\\sqrt{\\frac{2h_n}{g}}=2\\sqrt{\\frac{2h}{g}}\\,e^{n}.$$\n\n总时间\n\n$$t=t_0+\\sum_{n=1}^{\\infty}t_n=\\sqrt{\\frac{2h}{g}}+2\\sqrt{\\frac{2h}{g}}\\cdot\\frac{e}{1-e}=\\sqrt{\\frac{2h}{g}}\\left(1+\\frac{2e}{1-e}\\right)=\\frac{1+e}{1-e}\\sqrt{\\frac{2h}{g}}.$$\n\n同理可求总路程 $s=h\\dfrac{1+e^2}{1-e^2}$（每次回跳的路程是高度的 2 倍，与时间级数同构）。\n\n**易错点**：$t_0$ 只有一次（首次下落），不能乘 2；级数从 $n=1$ 开始，首项是 $e$ 而不是 1。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "恢复系数",
+    "等比级数"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题2-40"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "已知角动量求圆轨道卫星的动能、势能与总能量",
+  "statement": "角动量为 $L$、质量为 $m$ 的人造地球卫星，在半径为 $r$ 的圆轨道上运行。试求它的动能、势能和总能量。",
+  "mainTag": "力学",
+  "tags": [
+   "角动量守恒"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "程守洙《普通物理学》第7版 习题2-45",
+  "hints": [
+   "圆轨道上 $L=mvr$ ⇒ $v=L/(mr)$。",
+   "引力势能 $E_p=-GMm/r$，而圆轨道满足 $GMm/r^2=mv^2/r$ ⇒ $GMm/r=mv^2$。"
+  ],
+  "answer": "E_k=\\frac{L^2}{2mr^2},\\ E_p=-\\frac{L^2}{mr^2},\\ E=-\\frac{L^2}{2mr^2}",
+  "solution": "圆轨道上速度与位矢垂直，故\n\n$$L=mvr\\ \\Longrightarrow\\ v=\\frac{L}{mr}.$$\n\n**动能**：\n\n$$E_k=\\frac12mv^2=\\frac{L^2}{2mr^2}.$$\n\n**势能**：圆轨道上引力提供向心力，$\\dfrac{GMm}{r^2}=\\dfrac{mv^2}{r}$，即 $\\dfrac{GMm}{r}=mv^2$，故\n\n$$E_p=-\\frac{GMm}{r}=-mv^2=-\\frac{L^2}{mr^2}.$$\n\n**总能量**：\n\n$$E=E_k+E_p=\\frac{L^2}{2mr^2}-\\frac{L^2}{mr^2}=-\\frac{L^2}{2mr^2}.$$\n\n注意 $E_p=-2E_k$、$E=-E_k$——这是圆轨道（以及一切束缚轨道）的普遍关系。\n\n**易错点**：势能零点取在无穷远，$E_p$ 为负；把 $E_p$ 写成 $+GMm/r$ 会得到总能量为正的错误结论。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "角动量",
+    "圆轨道能量"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题2-45"
+  },
+  "subject": "physics"
+ }
+]

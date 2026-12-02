@@ -1,0 +1,160 @@
+[
+ {
+  "title": "远离的恒星闪光周期（0.8c）",
+  "statement": "远方的一颗星以 $0.8c$ 的速率离开我们，我们接收到的它辐射的闪光周期为 $5$ 昼夜。求固定在星上的参考系测得的闪光周期。",
+  "mainTag": "近代物理",
+  "tags": [
+   "狭义相对论时空观"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "程守洙《普通物理学》第7版 习题4-6",
+  "hints": [
+   "远离光源的观测周期 $T=\\sqrt{\\dfrac{1+\\beta}{1-\\beta}}\\,T_0$（多普勒效应 + 时间膨胀）。",
+   "$\\beta=0.8$ 时因子 $\\sqrt{1.8/0.2}=3$。"
+  ],
+  "answer": "1.67\\ \\mathrm{d}",
+  "solution": "远离光源的观测周期\n\n$$T=T_0\\sqrt{\\frac{1+\\beta}{1-\\beta}}.$$\n\n代入 $\\beta=0.8$：\n\n$$\\sqrt{\\frac{1.8}{0.2}}=3,$$\n\n故\n\n$$T_0=\\frac{T}{3}=\\frac{5}{3}=1.67\\ \\mathrm{昼夜}.$$\n\n（只考虑时间膨胀会得 $T=\\gamma T_0$，因子 1.667；加上退行造成的传播时间延长，才得 3 倍。）\n\n**易错点**：这是\"横向多普勒 + 纵向多普勒\"的合成，不是单纯的时间膨胀；接近光源时因子变成 $\\sqrt{(1-\\beta)/(1+\\beta)}$。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "d",
+   "methods": [
+    "相对论多普勒",
+    "时间膨胀"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题4-6"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "同地点两事件在运动系中的时间间隔",
+  "statement": "在 $K$ 系中观察到的两事件发生在空间同一地点，第二事件发生在第一事件以后 $2\\ \\mathrm{s}$。在另一相对 $K$ 系运动的 $K'$ 系中观察到第二事件在第一事件以后 $3\\ \\mathrm{s}$。求 $K'$ 系相对 $K$ 系的速率。",
+  "mainTag": "近代物理",
+  "tags": [
+   "狭义相对论时空观"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "程守洙《普通物理学》第7版 习题4-9",
+  "hints": [
+   "同地点两事件的时间间隔是**固有时**：$\\Delta t'=\\gamma\\Delta t_0$。",
+   "$\\gamma=3/2$ ⇒ $\\beta=\\sqrt{1-4/9}=0.745$。"
+  ],
+  "answer": "2.24\\times10^{8}\\ \\mathrm{m/s}",
+  "solution": "两事件在 $K$ 系中同地点发生，故 $K$ 系测得的是固有时 $\\Delta t_0=2\\ \\mathrm{s}$。$K'$ 系测得 $\\Delta t'=\\gamma\\Delta t_0=3\\ \\mathrm{s}$，故\n\n$$\\gamma=\\frac32\\ \\Longrightarrow\\ \\beta=\\sqrt{1-\\frac{1}{\\gamma^2}}=\\sqrt{1-\\frac49}=0.745.$$\n\n$$v=0.745c=2.24\\times10^{8}\\ \\mathrm{m/s}.$$\n\n**易错点**：固有时对应\"同一地点\"的那一系；若反过来把 3 s 当固有时，会算出 $\\gamma=2/3<1$，明显不自洽。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "m/s",
+   "methods": [
+    "时间膨胀",
+    "固有时"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题4-9"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "两艘飞船的相对速率",
+  "statement": "地球上一观察者，看见一飞船 $A$ 以速度 $2.5\\times10^{8}\\ \\mathrm{m/s}$ 从他身边飞过，另一飞船 $B$ 以 $2.0\\times10^{8}\\ \\mathrm{m/s}$ 跟随 $A$ 飞行（同方向）。求 $B$ 相对 $A$ 的速率。",
+  "mainTag": "近代物理",
+  "tags": [
+   "狭义相对论时空观"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "程守洙《普通物理学》第7版 习题4-11",
+  "hints": [
+   "相对论速度合成：$u'=\\dfrac{u-v}{1-uv/c^2}$，$u$、$v$ 是对地速度。",
+   "$u=0.833c$、$v=0.667c$。"
+  ],
+  "answer": "1.125\\times10^{8}\\ \\mathrm{m/s}",
+  "solution": "$u=2.5\\times10^8/3\\times10^8=0.833c$，$v=2.0\\times10^8/3\\times10^8=0.667c$。$B$ 相对 $A$ 的速率\n\n$$u'=\\frac{u-v}{1-\\dfrac{uv}{c^2}}=\\frac{0.833-0.667}{1-0.833\\times0.667}c=\\frac{0.1667}{0.4444}c=0.375c,$$\n\n$$u'=0.375\\times3.0\\times10^{8}=1.125\\times10^{8}\\ \\mathrm{m/s}.$$\n\n若按伽利略变换会得 $0.1667c=0.5\\times10^8\\ \\mathrm{m/s}$，与实验不符。\n\n**易错点**：分母 $1-uv/c^2$ 不能漏；两速度同向相减、反向相加，与经典一致，差别只在分母。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "m/s",
+   "methods": [
+    "相对论速度变换"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题4-11"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "电子从 0.4c 加速到 0.8c 所需做的功",
+  "statement": "要使电子的速率从 $1.2\\times10^{8}\\ \\mathrm{m/s}$ 增加到 $2.4\\times10^{8}\\ \\mathrm{m/s}$，必须做多少功？（电子静止能量 $m_ec^2=0.511\\ \\mathrm{MeV}$，$c=3.0\\times10^{8}\\ \\mathrm{m/s}$）",
+  "mainTag": "近代物理",
+  "tags": [
+   "相对论动力学"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "程守洙《普通物理学》第7版 习题4-17",
+  "hints": [
+   "$W=\\Delta E_k=m_ec^2\\left(\\gamma_2-\\gamma_1\\right)$。",
+   "$\\beta_1=0.4\\Rightarrow\\gamma_1=1.091$；$\\beta_2=0.8\\Rightarrow\\gamma_2=1.667$。"
+  ],
+  "answer": "4.7\\times10^{-14}\\ \\mathrm{J}",
+  "solution": "两个速率对应的 $\\beta$ 与 $\\gamma$：\n\n$$\\beta_1=0.4,\\ \\gamma_1=\\frac{1}{\\sqrt{1-0.16}}=1.091;\\qquad \\beta_2=0.8,\\ \\gamma_2=\\frac{1}{\\sqrt{1-0.64}}=1.667.$$\n\n所需功等于动能增量：\n\n$$W=\\Delta E_k=m_ec^2\\left(\\gamma_2-\\gamma_1\\right)=0.511\\times10^6\\times1.602\\times10^{-19}\\times\\left(1.667-1.091\\right).$$\n\n$$W=0.511\\ \\mathrm{MeV}\\times0.576=0.294\\ \\mathrm{MeV}=4.7\\times10^{-14}\\ \\mathrm{J}.$$\n\n若用经典公式 $\\frac12m\\left(v_2^2-v_1^2\\right)$ 会得 $0.26\\ \\mathrm{MeV}$，偏低约 12%。\n\n**易错点**：$0.511\\ \\mathrm{MeV}$ 是静止**能量**，换焦耳要乘 $1.602\\times10^{-13}\\ \\mathrm{J/MeV}$；本题 $0.294\\ \\mathrm{MeV}\\times1.602\\times10^{-13}=4.7\\times10^{-14}\\ \\mathrm{J}$。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "J",
+   "methods": [
+    "相对论动能",
+    "功能原理"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题4-17"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "圆盘上的人由边缘走到盘心后的角速度",
+  "statement": "在自由旋转的水平圆盘边上，站一质量为 $m$ 的人。圆盘半径为 $R$、转动惯量为 $J$，初始角速度为 $\\omega_0$。如果这人由盘边走到盘心，求圆盘的角速度。",
+  "mainTag": "力学",
+  "tags": [
+   "角动量守恒"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "程守洙《普通物理学》第7版 习题3-15",
+  "hints": [
+   "系统对竖直轴无外力矩 ⇒ 角动量守恒。",
+   "人到盘心后转动惯量贡献为零，初态为 $\\left(J+mR^2\\right)\\omega_0$。"
+  ],
+  "answer": "\\omega=\\left(1+\\frac{mR^2}{J}\\right)\\omega_0",
+  "solution": "系统（圆盘 + 人）对竖直转轴无外力矩，角动量守恒。\n\n**初态**：人在盘边，转动惯量 $J+mR^2$，角动量\n\n$$L_0=\\left(J+mR^2\\right)\\omega_0.$$\n\n**末态**：人在盘心，对轴的转动惯量贡献为零，故\n\n$$J\\omega=L_0\\ \\Longrightarrow\\ \\omega=\\frac{J+mR^2}{J}\\omega_0=\\left(1+\\frac{mR^2}{J}\\right)\\omega_0.$$\n\n角速度**变大**（转动惯量减小），这正是花样滑冰收臂加速的同理。\n\n动能变化：$\\Delta E_k=\\dfrac{L_0^2}{2J}-\\dfrac{L_0^2}{2\\left(J+mR^2\\right)}>0$，增加的能量来自人走向盘心时做的功（人要克服\"离心\"趋势向里走）。\n\n**易错点**：走到盘心后人的转动惯量贡献为零（不是 $mR^2$）；人沿径向走动对轴没有角动量贡献，故角动量全部转给圆盘。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "角动量守恒"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题3-15"
+  },
+  "subject": "physics"
+ }
+]

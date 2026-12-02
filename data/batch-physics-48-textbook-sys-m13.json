@@ -1,0 +1,66 @@
+[
+ {
+  "title": "由加速度分量积分求质点轨道",
+  "statement": "质点在 $xy$ 平面上运动，$t=0$ 时刻位于 $x_0=A$、$y_0=0$，速度分量为 $v_{x0}=0$、$v_{y0}=B\\omega$。任意 $t$ 时刻加速度分量为 $a_x=-A\\omega^2\\cos\\omega t$、$a_y=-B\\omega^2\\sin\\omega t$，其中 $A$、$B$、$\\omega$ 均为常量。试求质点的运动轨道。",
+  "mainTag": "力学",
+  "tags": [
+   "质点运动学"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题1-10",
+  "hints": [
+   "对 $a_x$、$a_y$ 各积分一次并用初速度定常数，再积分一次用初位置定常数。",
+   "积分结果 $x=A\\cos\\omega t$、$y=B\\sin\\omega t$，消去 $t$ 即得椭圆。"
+  ],
+  "answer": "\\frac{x^2}{A^2}+\\frac{y^2}{B^2}=1（椭圆，自\\left(A,0\\right)逆时针）",
+  "solution": "**求速度**：\n\n$$v_x=\\int a_x\\mathrm{d}t=-A\\omega\\sin\\omega t+C_1,\\qquad v_y=\\int a_y\\mathrm{d}t=B\\omega\\cos\\omega t+C_2.$$\n\n由 $v_{x0}=0$、$v_{y0}=B\\omega$ 得 $C_1=0$、$C_2=0$。\n\n**求坐标**：\n\n$$x=\\int v_x\\mathrm{d}t=A\\cos\\omega t+D_1,\\qquad y=\\int v_y\\mathrm{d}t=B\\sin\\omega t+D_2.$$\n\n由 $x_0=A$、$y_0=0$ 得 $D_1=0$、$D_2=0$，于是\n\n$$x=A\\cos\\omega t,\\qquad y=B\\sin\\omega t.$$\n\n消去 $t$：\n\n$$\\frac{x^2}{A^2}+\\frac{y^2}{B^2}=1,$$\n\n即半轴为 $A$、$B$ 的**椭圆**。$t=0$ 时质点位于 $\\left(A,0\\right)$，速度为 $\\left(0,B\\omega\\right)$（沿 $+y$），故沿椭圆**逆时针**运动，周期 $T=2\\pi/\\omega$。\n\n**易错点**：这是两个方向各自做简谐振动（相位差 $\\pi/2$）的合成，不是匀速圆周运动——$A\\ne B$ 时速率并不恒定。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "积分法",
+    "轨迹消参"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题1-10"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "重力和库仑斥力共同作用下带电质点的最大速率",
+  "statement": "地面上有一固定的点电荷 $A$，$A$ 的正上方有另一带电质点 $B$。在重力和库仑斥力的共同作用下，$B$ 在 $A$ 正上方 $H$ 到 $H/2$ 的高度之间往返运动。试求 $B$ 的最大运动速率 $v_{\\max}$。",
+  "mainTag": "力学",
+  "tags": [
+   "功与机械能"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题3-30",
+  "hints": [
+   "$H$ 与 $H/2$ 都是折返点，两点处速率都为零 ⇒ 势能相等，由此定出 $\\dfrac{kqQ}{H}$。",
+   "最大速率出现在合力为零处（势能最低点），该点 $z_0=H/\\sqrt2$。"
+  ],
+  "answer": "v_{\\max}=\\left(\\sqrt2-1\\right)\\sqrt{gH}",
+  "solution": "取 $A$ 处为 $z=0$，质点 $B$ 的势能\n\n$$U\\left(z\\right)=mgz+\\frac{kqQ}{z}.$$\n\n**（1）定常数**：$z=H$ 与 $z=H/2$ 都是折返点（速率均为零），故 $U\\left(H\\right)=U\\left(H/2\\right)$：\n\n$$mgH+\\frac{kqQ}{H}=\\frac{mgH}{2}+\\frac{2kqQ}{H}\\ \\Longrightarrow\\ \\frac{kqQ}{H}=\\frac{mgH}{2}.$$\n\n**（2）找势能最低点**：$\\dfrac{\\mathrm{d}U}{\\mathrm{d}z}=mg-\\dfrac{kqQ}{z^2}=0$，得\n\n$$z_0=\\sqrt{\\frac{kqQ}{mg}}=\\frac{H}{\\sqrt2}\\approx0.707H,$$\n\n确实落在 $\\left(H/2,H\\right)$ 之间。\n\n**（3）能量守恒**：$U\\left(H\\right)=1.5mgH$，$U\\left(z_0\\right)=mg\\dfrac{H}{\\sqrt2}+\\dfrac{mgH}{2}\\cdot\\dfrac{\\sqrt2}{H}=\\sqrt2\\,mgH$，于是\n\n$$\\frac12mv_{\\max}^2=U\\left(H\\right)-U\\left(z_0\\right)=\\left(1.5-\\sqrt2\\right)mgH,$$\n\n$$v_{\\max}=\\sqrt{\\left(3-2\\sqrt2\\right)gH}=\\left(\\sqrt2-1\\right)\\sqrt{gH}\\approx0.414\\sqrt{gH}.$$\n\n结果能写成完全平方 $\\left(\\sqrt2-1\\right)^2=3-2\\sqrt2$，正是这类题的标准形式。\n\n**易错点**：最大速率不在中点 $3H/4$，而在合力为零的 $H/\\sqrt2$ 处；库仑势 $\\propto1/z$ 不是重力势那样的线性项，中点不是势能最低点。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "能量守恒",
+    "有效势能"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题3-30"
+  },
+  "subject": "physics"
+ }
+]
