@@ -104,7 +104,11 @@
     });
 
     window.API.get('/api/sprint/packs').then(function (d) {
-      all = d.packs || [];
+      /* 已下线的科目包：后端 lib/sprint.js 有 DISABLED_PACKS 名单，但已部署的实例
+         可能还没更新到那一版（旧包文件还在 data/subjects 里），前端再挡一层，
+         保证「北师大」在任何实例上都不出现。2026-12-02 按要求下线。 */
+      const DISABLED = /^bnu-/;
+      all = (d.packs || []).filter(function (p) { return !DISABLED.test(String(p.id || '')); });
       St.sprintMine = d.mine || {};
       const hero = document.getElementById('spHeroStats');
       const points = all.reduce(function (s, p) { return s + p.counts.points; }, 0);
