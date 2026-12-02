@@ -1,0 +1,234 @@
+[
+ {
+  "title": "由 x=5+3t²−t³ 描述质点运动并求平均速度与平均速率",
+  "statement": "一质点沿 $x$ 轴运动，运动学方程为 $x=5+3t^{2}-t^{3}$（$x$ 以 $\\mathrm{m}$、$t$ 以 $\\mathrm{s}$ 为单位）。（1）描述该质点的运动情况：哪段时间内加速、哪段时间内减速，哪段时间内沿 $x$ 轴正向、哪段时间内沿负向；（2）求最初 $4\\ \\mathrm{s}$ 内的平均速度和平均速率。",
+  "mainTag": "力学",
+  "tags": [
+   "质点运动学"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题1-2",
+  "hints": [
+   "$v=\\dfrac{\\mathrm{d}x}{\\mathrm{d}t}=6t-3t^{2}$，$a=\\dfrac{\\mathrm{d}v}{\\mathrm{d}t}=6-6t$。",
+   "$v=0$ 在 $t=0,2$；$a=0$ 在 $t=1$。",
+   "平均速率要按路程算：先到 $x_{\\max}$ 再折返。"
+  ],
+  "answer": "（1）0<t<1\\ \\text{正向加速}，1<t<2\\ \\text{正向减速}，t>2\\ \\text{负向加速}；（2）\\bar v=-4\\ \\mathrm{m/s}，\\text{平均速率}=6\\ \\mathrm{m/s}",
+  "solution": "求导：\n\n$$v=6t-3t^{2}=3t\\left(2-t\\right),\\qquad a=6-6t.$$\n\n**（1）** $v=0$（$t=0$ 与 $t=2\\ \\mathrm{s}$）、$a=0$（$t=1\\ \\mathrm{s}$）把时间轴分成三段：\n\n| 区间 | $v$ | $a$ | 运动 |\n| :-- | :-- | :-- | :-- |\n| $0<t<1$ | $>0$ | $>0$ | 沿 $+x$ 加速 |\n| $1<t<2$ | $>0$ | $<0$ | 沿 $+x$ 减速 |\n| $t>2$ | $<0$ | $<0$ | 沿 $-x$ 加速（反向） |\n\n$x$ 在 $t=2\\ \\mathrm{s}$ 取极大：$x\\left(2\\right)=5+12-8=9\\ \\mathrm{m}$；$x\\left(0\\right)=5\\ \\mathrm{m}$，$x\\left(4\\right)=5+48-64=-11\\ \\mathrm{m}$。\n\n**（2）平均速度**：\n\n$$\\bar v=\\frac{x\\left(4\\right)-x\\left(0\\right)}{4}=\\frac{-11-5}{4}=-4\\ \\mathrm{m/s}.$$\n\n**平均速率**：路程 = 先 $5\\to9$（$4\\ \\mathrm{m}$），再 $9\\to-11$（$20\\ \\mathrm{m}$），共 $24\\ \\mathrm{m}$：\n\n$$\\bar v_{\\text{路}}=\\frac{24}{4}=6\\ \\mathrm{m/s}.$$\n\n**易错点**：平均速率不是 $\\left|\\bar v\\right|$（$4\\ \\mathrm{m/s}$）；必须按实际路程算。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "m/s",
+   "methods": [
+    "运动学方程",
+    "平均速度",
+    "平均速率"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题1-2"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "两端在垂直导槽中滑动的直杆，杆上一点的轨迹与速率",
+  "statement": "直杆 $AB$ 长 $L=a+b$，两端分别在两条固定且互相垂直的直线导槽中滑动。杆上一点 $M$ 距 $A$ 端为 $a$、距 $B$ 端为 $b$。设 $A$ 端的速率为 $u_{0}$。求 $M$ 点的轨迹方程以及任一时刻速度的大小。",
+  "mainTag": "力学",
+  "tags": [
+   "质点运动学"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题1-8",
+  "hints": [
+   "设杆与 $A$ 所在导槽的夹角为 $\\theta$，则 $A$ 的坐标 $L\\cos\\theta$、$B$ 的坐标 $L\\sin\\theta$。",
+   "$M$ 按 $AM:MB=a:b$ 内分：$x=a\\sin\\theta$、$y=b\\cos\\theta$。",
+   "$A$ 端速率 $u_{0}=\\left|\\dfrac{\\mathrm{d}}{\\mathrm{d}t}\\left(L\\cos\\theta\\right)\\right|=L\\sin\\theta\\,\\dot\\theta$。"
+  ],
+  "answer": "\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1,\\qquad v=\\frac{u_{0}}{L\\sin\\theta}\\sqrt{a^{2}\\cos^{2}\\theta+b^{2}\\sin^{2}\\theta}",
+  "solution": "设 $A$ 沿 $y$ 轴滑动、$B$ 沿 $x$ 轴滑动，杆与 $y$ 轴夹角为 $\\theta$。则\n\n$$A\\left(0,\\ L\\cos\\theta\\right),\\qquad B\\left(L\\sin\\theta,\\ 0\\right).$$\n\n$M$ 内分 $AB$ 且 $AM=a$、$MB=b$：\n\n$$x=a\\sin\\theta,\\qquad y=b\\cos\\theta.$$\n\n**轨迹**：消去 $\\theta$ 得\n\n$$\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1,$$\n\n是半轴为 $a$、$b$ 的**椭圆**（第一象限部分）。\n\n**速率**：$A$ 端速率 $u_{0}=L\\sin\\theta\\,\\dot\\theta$，故 $\\dot\\theta=\\dfrac{u_{0}}{L\\sin\\theta}$，而\n\n$$\\dot x=a\\cos\\theta\\,\\dot\\theta,\\qquad \\dot y=-b\\sin\\theta\\,\\dot\\theta,$$\n\n$$v=\\sqrt{\\dot x^{2}+\\dot y^{2}}=\\dot\\theta\\sqrt{a^{2}\\cos^{2}\\theta+b^{2}\\sin^{2}\\theta}\n=\\frac{u_{0}}{L\\sin\\theta}\\sqrt{a^{2}\\cos^{2}\\theta+b^{2}\\sin^{2}\\theta}.$$\n\n**检验**：$a=b=L/2$（$M$ 为杆中点）时 $v=\\dfrac{u_{0}}{2}\\sqrt{1+\\cot^{2}\\theta}\\cdot$… 化简为 $\\dfrac{u_{0}}{2\\sin\\theta}$，\n除端点外处处等于 $u_{0}/2$ 之外还随 $\\theta$ 变——中点并非匀速。\n\n**易错点**：$M$ 的两个坐标由**不同**的比例因子给出；把 $M$ 当\"杆上匀速点\"会算错。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "约束运动",
+    "轨迹消参"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题1-8"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "旋转雨伞甩出的水滴落点半径",
+  "statement": "一直立的雨伞，伞边缘半径为 $R$、离地面高度为 $h$。伞绕伞柄以角速度 $\\omega$ 匀速旋转。试证从边缘飞出的水滴落在地面上半径为 $r=R\\sqrt{1+\\dfrac{2h\\omega^{2}}{g}}$ 的圆周上。",
+  "mainTag": "力学",
+  "tags": [
+   "质点运动学"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题1-14",
+  "hints": [
+   "水滴离开伞边时速度水平、大小 $v=\\omega R$。",
+   "下落时间 $t=\\sqrt{2h/g}$，水平射程 $x=vt$。",
+   "落点半径 $r=\\sqrt{R^{2}+x^{2}}$。"
+  ],
+  "answer": "r=R\\sqrt{1+\\frac{2h\\omega^{2}}{g}}",
+  "solution": "水滴在伞边时的速度沿切线、水平，大小\n\n$$v=\\omega R.$$\n\n离伞后做平抛：竖直方向自由落体\n\n$$t=\\sqrt{\\frac{2h}{g}},$$\n\n水平射程\n\n$$x=vt=\\omega R\\sqrt{\\frac{2h}{g}}.$$\n\n落点到伞柄轴线的距离由勾股定理给出（水平位移与伞半径垂直）：\n\n$$r=\\sqrt{R^{2}+x^{2}}=R\\sqrt{1+\\frac{2h\\omega^{2}}{g}}.$$\n\n**说明**：所有水滴落点构成同一半径的圆环，这正是\"旋转洒水器\"能均匀洒水的原理——转速越快环越大，但要保证水滴不落在伞下。\n\n**易错点**：$x$ 与 $R$ 是**垂直**的两个水平方向，必须用勾股合成，不能相加。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "平抛运动",
+    "圆周运动"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题1-14"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "拱形桥面上匀速水平行驶的汽车的加速度分解",
+  "statement": "拱形桥面中部区域按 $y=h-kx^{2}$ 的规律变化。一辆汽车驶过桥面时保持 $x$ 方向的分速度 $v_{x}=u$ 不变。求汽车在桥面中部区域任一点的速率、加速度，以及切向加速度和法向加速度。",
+  "mainTag": "力学",
+  "tags": [
+   "质点运动学"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题1-20",
+  "hints": [
+   "$y=h-kx^{2}$ ⇒ $\\dot y=-2kx\\dot x=-2kux$，$\\ddot y=-2ku^{2}$。",
+   "$a_{t}=\\dfrac{\\vec a\\cdot\\vec v}{v}$，$a_{n}=\\sqrt{a^{2}-a_{t}^{2}}$。"
+  ],
+  "answer": "v=u\\sqrt{1+4k^{2}x^{2}},\\quad a=2ku^{2},\\quad a_{t}=\\frac{4k^{2}u^{2}x}{\\sqrt{1+4k^{2}x^{2}}},\\quad a_{n}=\\frac{2ku^{2}}{\\sqrt{1+4k^{2}x^{2}}}",
+  "solution": "由 $y=h-kx^{2}$ 且 $\\dot x=u$：\n\n$$\\dot y=-2kx\\dot x=-2kux,\\qquad \\ddot y=-2k\\dot x^{2}=-2ku^{2}.$$\n\n**速率**：\n\n$$v=\\sqrt{u^{2}+\\left(-2kux\\right)^{2}}=u\\sqrt{1+4k^{2}x^{2}}.$$\n\n**加速度**：$a_{x}=0$、$a_{y}=-2ku^{2}$，故\n\n$$a=2ku^{2},$$\n\n方向竖直向下、大小**处处相同**（因为水平速度不变，竖直加速度只由曲率与 $u$ 决定）。\n\n**切向与法向**：\n\n$$a_{t}=\\frac{\\vec a\\cdot\\vec v}{v}=\\frac{\\left(0\\right)u+\\left(-2ku^{2}\\right)\\left(-2kux\\right)}{u\\sqrt{1+4k^{2}x^{2}}}\n=\\frac{4k^{2}u^{2}x}{\\sqrt{1+4k^{2}x^{2}}},$$\n\n$$a_{n}=\\sqrt{a^{2}-a_{t}^{2}}=\\frac{2ku^{2}}{\\sqrt{1+4k^{2}x^{2}}}.$$\n\n**检验**：$x=0$（桥顶）时 $a_{t}=0$、$a_{n}=2ku^{2}=a$，全部为法向，符合顶点处速度水平的几何。\n\n**易错点**：$a_{y}$ 虽是常量，但**总加速度恒定不代表加速度全在法向**；$a_{t}$ 随 $x$ 变号（前半段加速、后半段减速）。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "自然坐标",
+    "切向与法向加速度"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题1-20"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "斜切木块：两块的相互作用力与开始上滑的推力",
+  "statement": "一长方形木块沿对角面切成两块，质量分别为 $m_{1}$、$m_{2}$，靠在一起平放在桌面上，接触面与水平面成 $\\theta$ 角。以水平力 $F$ 推木块 1，所有摩擦均不计。求：（1）两木块间的相互作用力 $N$；（2）$F$ 为多大时木块 2 开始沿接触面上滑。",
+  "mainTag": "力学",
+  "tags": [
+   "牛顿定律与非惯性系"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题1-26",
+  "hints": [
+   "未上滑时两者一起以 $a=\\dfrac{F}{m_{1}+m_{2}}$ 平动。",
+   "木块 2 的水平加速度只由 $N$ 的水平分量提供：$N\\sin\\theta=m_{2}a$。",
+   "上滑条件：$N$ 的竖直分量大于等于重力，$N\\cos\\theta\\ge m_{2}g$。"
+  ],
+  "answer": "N=\\frac{m_{2}F}{\\left(m_{1}+m_{2}\\right)\\sin\\theta},\\qquad F=\\left(m_{1}+m_{2}\\right)g\\tan\\theta",
+  "solution": "**（1）一起平动**：$a=\\dfrac{F}{m_{1}+m_{2}}$。木块 2 水平方向只受相互作用力 $N$ 的分量：\n\n$$N\\sin\\theta=m_{2}a=\\frac{m_{2}F}{m_{1}+m_{2}}\\ \\Longrightarrow\\ N=\\frac{m_{2}F}{\\left(m_{1}+m_{2}\\right)\\sin\\theta}.$$\n\n**（2）开始上滑**：$N$ 的竖直分量托住木块 2 的重力，临界时\n\n$$N\\cos\\theta=m_{2}g.$$\n\n代入 $N$：\n\n$$\\frac{m_{2}F\\cos\\theta}{\\left(m_{1}+m_{2}\\right)\\sin\\theta}=m_{2}g\n\\ \\Longrightarrow\\ F=\\left(m_{1}+m_{2}\\right)g\\tan\\theta.$$\n\n**说明**：$F$ 再大，木块 2 就会沿接触面向上滑动（它获得的竖直支持超过自重），此后两者加速度不再相同。\n\n**易错点**：$N$ 是接触面的**法向**力，不是水平方向；把 $N$ 当成水平力会漏掉 $\\sin\\theta$ 因子。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "牛顿第二定律",
+    "临界条件"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题1-26"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "转盘上两物体间的绳张力与最大角速度",
+  "statement": "一轻绳两端各系一小物体，质量分别为 $m_{1}$、$m_{2}$，置于匀速转动的水平转盘上，两物体到盘心的距离分别为 $r_{1}$、$r_{2}$，绳过盘心。设 $m_{2}>m_{1}$、$r_{2}>r_{1}$，物体与转盘间的摩擦因数均为 $\\mu$。试讨论不同角速度时物体所受的静摩擦力与绳中张力，并求保持两物体静止所允许的最大角速度。",
+  "mainTag": "力学",
+  "tags": [
+   "牛顿定律与非惯性系"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题1-34",
+  "hints": [
+   "$\\omega$ 较小时绳未拉直、$T=0$，摩擦力各自提供向心力。",
+   "$m_{2}$ 先达到最大静摩擦（$r_{2}$ 大），此后 $T$ 才出现。",
+   "最大 $\\omega$ 对应两者都达到最大静摩擦。"
+  ],
+  "answer": "\\omega_{\\max}=\\sqrt{\\frac{\\mu g\\left(m_{1}+m_{2}\\right)}{m_{1}r_{1}+m_{2}r_{2}}}",
+  "solution": "**第一阶段（$\\omega$ 较小，$T=0$）**：两物体各自靠静摩擦做圆周运动，\n\n$$f_{1}=m_{1}\\omega^{2}r_{1},\\qquad f_{2}=m_{2}\\omega^{2}r_{2},$$\n\n都需要满足 $f\\le\\mu mg$。因 $r_{2}>r_{1}$、$m_{2}>m_{1}$，$m_{2}$ 先达到极限：\n\n$$\\omega_{1}=\\sqrt{\\frac{\\mu g}{r_{2}}}.$$\n\n**第二阶段（$\\omega>\\omega_{1}$，$T>0$）**：$m_{2}$ 的摩擦已饱和，不足部分由绳张力补：\n\n$$T=\\mu m_{2}g-m_{2}\\omega^{2}r_{2}\\quad\\left(\\text{方向指向盘心}\\right),$$\n\n而 $m_{1}$ 需要\n\n$$f_{1}=m_{1}\\omega^{2}r_{1}+T=\\omega^{2}\\left(m_{1}r_{1}-m_{2}r_{2}\\right)+\\mu m_{2}g.$$\n\n（注意 $m_{2}r_{2}>m_{1}r_{1}$ 时 $f_{1}$ 随 $\\omega$ 减小——$m_{1}$ 被绳\"拉向盘心\"过猛时，摩擦反而要向外。）\n\n**最大角速度**：$m_{1}$ 的摩擦也达到极限 $\\mu m_{1}g$：\n\n$$\\mu m_{1}g=\\mu m_{2}g-\\omega^{2}\\left(m_{2}r_{2}-m_{1}r_{1}\\right)\n\\ \\Longrightarrow\\ \\boxed{\\omega_{\\max}=\\sqrt{\\frac{\\mu g\\left(m_{1}+m_{2}\\right)}{m_{1}r_{1}+m_{2}r_{2}}}}.$$\n\n**易错点**：最大角速度不是由\"两者各自 $\\mu g/r$ 取小\"决定——绳把两者耦合成一个整体，\n分母是 $m_{1}r_{1}+m_{2}r_{2}$（质量加权的半径之和）。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "rad/s",
+   "methods": [
+    "圆周运动",
+    "临界摩擦",
+    "连接体"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题1-34"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "圆锥面上转动的弹簧振子：离开锥面时的角速度与弹簧长度",
+  "statement": "顶角为 $2\\theta$ 的光滑圆锥，顶点系一劲度系数为 $k$、原长为 $l_{0}$ 的轻弹簧，另一端挂一质量为 $m$ 的小球，使小球在锥面上绕锥轴做匀速圆周运动。求恰使小球离开锥面时的角速度 $\\omega$ 以及此时弹簧的长度 $l$。",
+  "mainTag": "力学",
+  "tags": [
+   "牛顿定律与非惯性系"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题1-36",
+  "hints": [
+   "恰离开锥面 ⇒ 支持力 $N=0$，小球只受重力与弹力。",
+   "弹力沿锥面母线（与竖直方向成 $\\theta$）：竖直分量平衡重力。",
+   "水平分量提供向心力，回转半径 $r=l\\sin\\theta$。"
+  ],
+  "answer": "l=l_{0}+\\frac{mg}{k\\cos\\theta},\\qquad \\omega=\\sqrt{\\frac{g}{l\\cos\\theta}}",
+  "solution": "恰离开锥面时 $N=0$，小球只受重力 $mg$ 与弹力 $F=k\\left(l-l_{0}\\right)$，弹力沿母线、与竖直方向成 $\\theta$。\n\n**竖直方向平衡**：\n\n$$k\\left(l-l_{0}\\right)\\cos\\theta=mg\\ \\Longrightarrow\\ l=l_{0}+\\frac{mg}{k\\cos\\theta}.$$\n\n**水平方向提供向心力**（回转半径 $r=l\\sin\\theta$）：\n\n$$k\\left(l-l_{0}\\right)\\sin\\theta=m\\omega^{2}l\\sin\\theta\\ \\Longrightarrow\\ \\omega^{2}=\\frac{k\\left(l-l_{0}\\right)}{ml}=\\frac{g}{l\\cos\\theta},$$\n\n$$\\omega=\\sqrt{\\frac{g}{l\\cos\\theta}}=\\sqrt{\\frac{gk\\cos\\theta}{k l_{0}\\cos\\theta+mg}}.$$\n\n**说明**：$\\omega$ 再大，小球就会脱离锥面（弹力不足以同时平衡重力与提供向心力），变成绕锥轴的圆锥摆。\n\n**易错点**：回转半径是 $l\\sin\\theta$（水平投影），不是 $l$；弹力的水平分量与竖直分量之比恰为 $\\tan\\theta$。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "rad/s",
+   "methods": [
+    "圆周运动",
+    "胡克定律"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题1-36"
+  },
+  "subject": "physics"
+ }
+]

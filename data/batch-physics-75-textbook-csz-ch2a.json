@@ -1,0 +1,99 @@
+[
+ {
+  "title": "物块撞击弹簧挡板：最大压缩量",
+  "statement": "轻弹簧一端与质量为 $m_{2}$ 的物体相连，另一端与质量可忽略的挡板相连，二者静止在光滑桌面上，弹簧劲度系数为 $k$。质量为 $m_{1}$、速度为 $v_{0}$ 的物体向弹簧运动并与挡板发生正面碰撞（碰后一起运动）。求弹簧被压缩的最大距离。",
+  "mainTag": "力学",
+  "tags": [
+   "动量与碰撞"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题2-29",
+  "hints": [
+   "碰撞瞬间动量守恒：$m_{1}v_{0}=\\left(m_{1}+m_{2}\\right)V$。",
+   "压缩到最大时两者速度相同，动能全部转为弹性势能：$\\tfrac12\\left(m_{1}+m_{2}\\right)V^{2}=\\tfrac12kx_{\\max}^{2}$。"
+  ],
+  "answer": "x_{\\max}=v_{0}\\sqrt{\\frac{m_{1}m_{2}}{k\\left(m_{1}+m_{2}\\right)}}",
+  "solution": "**碰撞瞬间**（极短，弹簧尚未形变）：$m_{1}$ 与挡板（质量可略）一起获得速度 $v_{0}$，而 $m_{2}$ 仍静止。\n\n**压缩过程**：弹簧被压缩、两侧相互推挤，直到两者速度相同——此时压缩量最大。\n\n动量守恒给出共同速度\n\n$$V=\\frac{m_{1}v_{0}}{m_{1}+m_{2}}.$$\n\n能量守恒（初态只有 $m_{1}$ 有动能，末态弹性势能最大）：\n\n$$\\frac12m_{1}v_{0}^{2}=\\frac12\\left(m_{1}+m_{2}\\right)V^{2}+\\frac12kx_{\\max}^{2},$$\n\n$$\\frac12kx_{\\max}^{2}=\\frac12m_{1}v_{0}^{2}\\left[1-\\frac{m_{1}}{m_{1}+m_{2}}\\right]\n=\\frac12\\frac{m_{1}m_{2}}{m_{1}+m_{2}}v_{0}^{2},$$\n\n$$\\boxed{x_{\\max}=v_{0}\\sqrt{\\frac{m_{1}m_{2}}{k\\left(m_{1}+m_{2}\\right)}}}.$$\n\n**检验**：\n- $m_{2}\\to\\infty$（$m_{2}$ 实际是堵墙）时 $x_{\\max}\\to v_{0}\\sqrt{m_{1}/k}$——$m_{1}$ 的动能全部变成弹簧势能，符合直觉；\n- $m_{1}\\to\\infty$ 时同理 $x_{\\max}\\to v_{0}\\sqrt{m_{2}/k}$；\n- $m_{1}=m_{2}=m$ 时 $x_{\\max}=v_{0}\\sqrt{m/\\left(2k\\right)}$，为两侧各分一半能量。\n\n**易错点**：初态动能是 $\\dfrac12m_{1}v_{0}^{2}$（**只有** $m_{1}$ 在动），不是 $\\dfrac12\\left(m_{1}+m_{2}\\right)V^{2}$；\n用后者会把压缩量算小 $\\sqrt{\\left(m_{1}+m_{2}\\right)/m_{2}}$ 倍。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "动量守恒",
+    "机械能守恒"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题2-29"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "两枚相同棋子沿同一直线的完全弹性碰撞",
+  "statement": "两个质量均为 $m$、半径均为 $R$ 的光滑棋子放在光滑水平面上。一个静止，其中心坐标为 $\\left(0,R\\right)$；另一个沿 $x$ 轴以速度 $v_{0}$ 运动（两者中心始终在同一水平线上）。设碰撞是完全弹性的，求碰撞后两棋子的速度。",
+  "mainTag": "力学",
+  "tags": [
+   "动量与碰撞"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题2-34",
+  "hints": [
+   "两球心在同一高度 ⇒ 连心线沿 $x$ 轴 ⇒ **对心**碰撞。",
+   "质量相等 + 完全弹性 ⇒ 交换速度。"
+  ],
+  "answer": "原来运动的棋子停下，原来静止的棋子以 v_{0}\\ \\text{沿}\\ +x\\ \\text{方向运动}",
+  "solution": "两棋子的中心都在 $y=R$ 上，连心线沿 $x$ 轴，故是**对心**碰撞，速度都沿同一直线。\n\n设碰后速度为 $v_{1}$（原运动者）、$v_{2}$（原静止者）。动量与能量守恒：\n\n$$mv_{0}=mv_{1}+mv_{2},\\qquad \\frac12mv_{0}^{2}=\\frac12mv_{1}^{2}+\\frac12mv_{2}^{2}.$$\n\n由第一式 $v_{1}+v_{2}=v_{0}$，第二式 $v_{1}^{2}+v_{2}^{2}=v_{0}^{2}$，两式联立得\n\n$$v_{1}=0,\\qquad v_{2}=v_{0}.$$\n\n即**质量相等的对心完全弹性碰撞交换速度**：原来运动的停下，原来静止的以 $v_{0}$ 前进。\n\n**说明**：这与\"牛顿摆\"的现象一致；若碰撞不是对心的（连心线偏离速度方向），则两球会分开一个角度，各自速度小于 $v_{0}$。\n\n**易错点**：不要因为题给了半径 $R$ 就以为有斜碰——中心同高说明是正碰；$R$ 只用来确定球心高度，不进入结果。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "动量守恒",
+    "弹性碰撞"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题2-34"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "有心力场中的面积定律",
+  "statement": "试证：质点在有心力场中运动时（作用力处处指向力心），在相等的时间内，它对力心的位矢在空间扫过相等的面积。",
+  "mainTag": "力学",
+  "tags": [
+   "角动量守恒"
+  ],
+  "kind": "证明题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题2-43",
+  "hints": [
+   "面积元 $\\mathrm{d}A=\\tfrac12\\left|\\vec r\\times\\mathrm{d}\\vec r\\right|$。",
+   "$\\dfrac{\\mathrm{d}A}{\\mathrm{d}t}=\\tfrac12\\left|\\vec r\\times\\vec v\\right|=\\dfrac{L}{2m}$。",
+   "有心力对力心的力矩为零 ⇒ $L$ 守恒。"
+  ],
+  "answer": "\\frac{\\mathrm{d}A}{\\mathrm{d}t}=\\frac{L}{2m}=\\text{常量}",
+  "solution": "质点在 $\\mathrm{d}t$ 内位移 $\\mathrm{d}\\vec r=\\vec v\\,\\mathrm{d}t$，位矢扫过的三角形面积\n\n$$\\mathrm{d}A=\\frac12\\left|\\vec r\\times\\mathrm{d}\\vec r\\right|=\\frac12\\left|\\vec r\\times\\vec v\\right|\\mathrm{d}t.$$\n\n故**面积速度**\n\n$$\\frac{\\mathrm{d}A}{\\mathrm{d}t}=\\frac12\\left|\\vec r\\times\\vec v\\right|=\\frac{L}{2m},$$\n\n其中 $L=\\left|m\\vec r\\times\\vec v\\right|$ 是对力心的角动量大小。\n\n有心力 $\\vec F$ 沿 $\\vec r$，对力心的力矩\n\n$$\\vec M=\\vec r\\times\\vec F=0,$$\n\n由角动量定理 $\\dfrac{\\mathrm{d}\\vec L}{\\mathrm{d}t}=\\vec M=0$，故 $\\vec L$ 为常矢量、$L$ 恒定。\n\n于是 $\\dfrac{\\mathrm{d}A}{\\mathrm{d}t}=\\dfrac{L}{2m}=$ 常量：**相等时间内扫过相等面积**（开普勒第二定律）。\n\n**推论**：$v_{\\perp}=\\dfrac{L}{mr}$，故近日点速率最大、远日点最小，且 $v_{1}r_{1}=v_{2}r_{2}$。\n\n**易错点**：面积速度是 $\\dfrac{L}{2m}$ 而不是 $L$；$\\vec L$ 守恒要求力矩关于**同一**力心为零，换成别的参考点一般不再守恒。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "角动量守恒",
+    "开普勒第二定律"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题2-43"
+  },
+  "subject": "physics"
+ }
+]
