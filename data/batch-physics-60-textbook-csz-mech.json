@@ -1,0 +1,323 @@
+[
+ {
+  "title": "阻力与速度平方成正比的直线运动",
+  "statement": "一物体在黏性流体中沿直线运动，其加速度与速度的关系为 $a=-kv^{2}$，其中 $k$ 为正常量。已知 $t=0$ 时物体位于 $x=0$ 处、速度为 $v_{0}$。求任意时刻的速度 $v\\left(t\\right)$ 和运动学方程 $x\\left(t\\right)$。",
+  "mainTag": "力学",
+  "tags": [
+   "质点运动学"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题1-4",
+  "hints": [
+   "把 $a$ 写成 $\\dfrac{\\mathrm{d}v}{\\mathrm{d}t}$，得可分离变量方程 $\\dfrac{\\mathrm{d}v}{v^{2}}=-k\\,\\mathrm{d}t$。",
+   "积分得 $\\dfrac{1}{v}-\\dfrac{1}{v_{0}}=kt$，再对 $v\\left(t\\right)$ 积分求 $x$。"
+  ],
+  "answer": "v=\\frac{v_{0}}{1+kv_{0}t},\\qquad x=\\frac{1}{k}\\ln\\left(1+kv_{0}t\\right)",
+  "solution": "由 $a=\\dfrac{\\mathrm{d}v}{\\mathrm{d}t}=-kv^{2}$ 分离变量：\n\n$$\\frac{\\mathrm{d}v}{v^{2}}=-k\\,\\mathrm{d}t.$$\n\n两边积分并代入初条件 $t=0$、$v=v_{0}$：\n\n$$-\\frac{1}{v}+\\frac{1}{v_{0}}=-kt\\ \\Longrightarrow\\ \\frac{1}{v}=\\frac{1}{v_{0}}+kt,$$\n\n$$\\boxed{v\\left(t\\right)=\\frac{v_{0}}{1+kv_{0}t}}.$$\n\n再积分一次，并用 $x\\left(0\\right)=0$：\n\n$$x=\\int_{0}^{t}\\frac{v_{0}}{1+kv_{0}t'}\\,\\mathrm{d}t'=\\frac{1}{k}\\ln\\left(1+kv_{0}t\\right),$$\n\n$$\\boxed{x\\left(t\\right)=\\frac{1}{k}\\ln\\left(1+kv_{0}t\\right)}.$$\n\n**物理图像**：速度按 $1/t$ 衰减而**不是**指数衰减（指数衰减对应阻力 $\\propto v$）；位移按对数增长，没有上限，但增长极慢——$t$ 增大 $e$ 倍，$x$ 只增加 $1/k$。\n\n**易错点**：不能把 $a=-kv^{2}$ 当成匀减速直接套 $v=v_{0}-at$，因为 $a$ 本身随 $v$ 变。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "可分离变量积分",
+    "变加速直线运动"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题1-4"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "加速上升的升降机顶板落下的螺帽",
+  "statement": "高度为 $2.5\\ \\mathrm{m}$ 的升降机从静止开始以加速度 $a=0.2\\ \\mathrm{m/s^{2}}$ 竖直上升，$8\\ \\mathrm{s}$ 后顶板上有一只螺帽松落。求螺帽落到升降机底板所经过的时间，以及这段时间内它相对地面下落的距离（取 $g=9.8\\ \\mathrm{m/s^{2}}$）。",
+  "mainTag": "力学",
+  "tags": [
+   "质点运动学"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题1-11",
+  "hints": [
+   "松落瞬间螺帽与升降机同速：$v=at=1.6\\ \\mathrm{m/s}$（向上）。",
+   "螺帽做竖直上抛，升降机底板继续加速上升；两者相遇时高度相等。"
+  ],
+  "answer": "t\\approx0.88\\ \\mathrm{s}；\\ \\Delta y\\approx2.4\\ \\mathrm{m}",
+  "solution": "**松落瞬间的状态**（$t_{0}=8\\ \\mathrm{s}$）：\n\n$$v_{0}=at_{0}=0.2\\times8=1.6\\ \\mathrm{m/s}\\ \\left(\\text{向上}\\right),$$\n\n升降机已上升 $s=\\tfrac12at_{0}^{2}=\\tfrac12\\times0.2\\times64=6.4\\ \\mathrm{m}$，顶板高度 $6.4+2.5=8.9\\ \\mathrm{m}$，底板高度 $6.4\\ \\mathrm{m}$。\n\n**松落后**（以松落时刻重新计时），螺帽做竖直上抛：\n\n$$y_{\\text{帽}}=8.9+1.6t-\\tfrac12gt^{2}=8.9+1.6t-4.9t^{2},$$\n\n底板随升降机继续加速：\n\n$$y_{\\text{底}}=6.4+\\tfrac12\\times0.2t^{2}=6.4+0.1t^{2}.$$\n\n令两者相等：\n\n$$8.9+1.6t-4.9t^{2}=6.4+0.1t^{2}\\ \\Longrightarrow\\ 5t^{2}-1.6t-2.5=0,$$\n\n$$t=\\frac{1.6+\\sqrt{1.6^{2}+4\\times5\\times2.5}}{10}=\\frac{1.6+7.25}{10}=0.88\\ \\mathrm{s}.$$\n\n**相对地面下落的距离**：\n\n$$\\Delta y=4.9t^{2}-1.6t=4.9\\times0.782-1.6\\times0.88=3.83-1.41=2.4\\ \\mathrm{m}.$$\n\n即落到地板时它离地 $8.9-2.4=6.5\\ \\mathrm{m}$。\n\n**易错点**：不能只用 $2.5=\\tfrac12gt^{2}$ 得 $0.71\\ \\mathrm{s}$——那是在**静止**升降机里；本题底板自己在往上跑，所以时间更短、相对地面下落的距离也更小（螺帽要先上升一段）。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "竖直上抛",
+    "相对运动"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题1-11"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "有风时飞机往返一次所需的时间",
+  "statement": "一架飞机从 $A$ 处向东飞到 $B$ 处，然后又向西飞回 $A$ 处。飞机相对空气的速率恒为 $v'$，空气相对地面的速率为 $v$（风向沿 $A$、$B$ 连线），$A$、$B$ 间距离为 $l$。求往返一次所需的时间，并与无风时比较。",
+  "mainTag": "力学",
+  "tags": [
+   "质点运动学"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题1-24",
+  "hints": [
+   "顺风段对地速率 $v'+v$，逆风段 $v'-v$。",
+   "两段时间相加后通分：$\\dfrac{l}{v'+v}+\\dfrac{l}{v'-v}=\\dfrac{2lv'}{v'^{2}-v^{2}}$。"
+  ],
+  "answer": "t=\\frac{2lv'}{v'^{2}-v^{2}}>\\frac{2l}{v'}",
+  "solution": "顺风（$A\\to B$）与逆风（$B\\to A$）时飞机相对地面的速率分别为\n\n$$v_{1}=v'+v,\\qquad v_{2}=v'-v,$$\n\n故往返总时间\n\n$$t=\\frac{l}{v'+v}+\\frac{l}{v'-v}=\\frac{l\\left(v'-v\\right)+l\\left(v'+v\\right)}{v'^{2}-v^{2}}=\\frac{2lv'}{v'^{2}-v^{2}}.$$\n\n**与无风时比较**：无风时 $t_{0}=\\dfrac{2l}{v'}$。因为\n\n$$\\frac{2lv'}{v'^{2}-v^{2}}=\\frac{2l}{v'}\\cdot\\frac{1}{1-\\left(v/v'\\right)^{2}}>t_{0},$$\n\n所以**有风时往返更慢**，且 $v\\to v'$ 时 $t\\to\\infty$（逆风段飞不动）。\n\n**易错点**：不能把往返时间算成 $\\dfrac{2l}{v'}$ 再\"加上风的影响\"，也不能指望顺风省的时间与逆风多花的时间相互抵消——分母是 $v'\\pm v$，一增一减并不对称，逆风段的损失更大。\n\n**推论**：若风垂直于 $AB$，每段对地速率都是 $\\sqrt{v'^{2}-v^{2}}$，总时间 $\\dfrac{2l}{\\sqrt{v'^{2}-v^{2}}}$，比顺逆风往返略短，但仍大于无风时。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "相对运动",
+    "速度合成"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题1-24"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "从球顶水平抛出而不与球面接触的最小初速",
+  "statement": "半径为 $r$ 的光滑球固定在水平面上，球顶点为 $P$。将一小物体自 $P$ 点沿水平方向以初速 $v_{0}$ 抛出。要使小物体离开后不再与球面接触而直接落到水平面上，$v_{0}$ 至少应为多大？",
+  "mainTag": "力学",
+  "tags": [
+   "牛顿定律与非惯性系"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题1-35",
+  "hints": [
+   "在顶点处，球面支持力 $N=mg-\\dfrac{mv_{0}^{2}}{r}$。",
+   "不接触等价于抛出瞬间就脱离，即 $N\\le0$。"
+  ],
+  "answer": "v_{0}\\ge\\sqrt{gr}",
+  "solution": "物体在球顶时受重力 $mg$ 与支持力 $N$，合力提供向心加速度：\n\n$$mg-N=\\frac{mv_{0}^{2}}{r}\\ \\Longrightarrow\\ N=mg-\\frac{mv_{0}^{2}}{r}.$$\n\n只要 $N>0$，物体就贴着球面滑动；要让它在 $P$ 点**一抛出即脱离**球面，需要\n\n$$N\\le0\\ \\Longrightarrow\\ v_{0}\\ge\\sqrt{gr}.$$\n\n**检验**：若 $v_{0}<\\sqrt{gr}$，物体会先沿球面下滑，在某个角度处 $N=0$ 才脱离，之后做抛体运动——这与\"不与球面接触\"的要求不符。\n\n**易错点**：临界条件不是\"落地时恰好切过球面\"，而是\"起抛瞬间就脱离\"；$\\sqrt{gr}$ 来自顶点处的向心条件。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "圆周运动",
+    "临界条件"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题1-35"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "特技飞行中飞行员对座椅的作用力",
+  "statement": "飞机在竖直平面内以匀速率 $v$ 沿半径为 $R$ 的圆周做特技飞行，飞行员的质量为 $m$。求他在圆周最低点和最高点时施于座椅的作用力各为多大。",
+  "mainTag": "力学",
+  "tags": [
+   "牛顿定律与非惯性系"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题1-37",
+  "hints": [
+   "最低点：座椅支持力向上，与重力的合力指向圆心。",
+   "最高点：支持力与重力都向下；若算得负值，说明人要靠安全带被拉住。"
+  ],
+  "answer": "N_{\\text{低}}=m\\left(g+\\frac{v^{2}}{R}\\right),\\qquad N_{\\text{高}}=m\\left(\\frac{v^{2}}{R}-g\\right)",
+  "solution": "**最低点**：座椅对人的支持力 $N$ 向上、重力向下，合力指向圆心：\n\n$$N-mg=\\frac{mv^{2}}{R}\\ \\Longrightarrow\\ N_{\\text{低}}=m\\left(g+\\frac{v^{2}}{R}\\right).$$\n\n人对座椅的压力与 $N$ 等大反向，方向向下。\n\n**最高点**：支持力与重力都向下：\n\n$$N+mg=\\frac{mv^{2}}{R}\\ \\Longrightarrow\\ N_{\\text{高}}=m\\left(\\frac{v^{2}}{R}-g\\right).$$\n\n- $v>\\sqrt{gR}$：$N_{\\text{高}}>0$，人仍压着座椅，但比最低点小；\n- $v=\\sqrt{gR}$：$N_{\\text{高}}=0$，完全失重；\n- $v<\\sqrt{gR}$：$N_{\\text{高}}<0$，座椅已拉不住人，必须靠安全带提供向下的拉力 $m\\left(g-\\dfrac{v^{2}}{R}\\right)$。\n\n**易错点**：最高点的向心力是 $N+mg$，不是 $N-mg$；符号搞反会得出\"最高点压力更大\"的错误结论。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "圆周运动",
+    "向心力"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题1-37"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "压紧弹簧后松手，两质点恢复原长时的速率",
+  "statement": "在光滑水平面上，质量分别为 $m_{1}$ 和 $m_{2}$ 的两个质点分别固定在自然长度为 $l_{0}$、劲度系数为 $k$ 的轻弹簧两端。压紧弹簧使两质点间距离变为 $l$（$l<l_{0}$）后突然松手。求弹簧恢复自然长度时两质点的速率。",
+  "mainTag": "力学",
+  "tags": [
+   "动量与碰撞"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题2-25",
+  "hints": [
+   "水平面光滑，系统动量守恒且初动量为零：$m_{1}v_{1}=m_{2}v_{2}$。",
+   "弹性势能全部转为动能：$\\tfrac12k\\left(l_{0}-l\\right)^{2}=\\tfrac12m_{1}v_{1}^{2}+\\tfrac12m_{2}v_{2}^{2}$。"
+  ],
+  "answer": "v_{1}=\\left(l_{0}-l\\right)\\sqrt{\\frac{km_{2}}{m_{1}\\left(m_{1}+m_{2}\\right)}},\\qquad v_{2}=\\left(l_{0}-l\\right)\\sqrt{\\frac{km_{1}}{m_{2}\\left(m_{1}+m_{2}\\right)}}",
+  "solution": "系统在水平方向不受外力，初动量为零，故任意时刻\n\n$$m_{1}v_{1}=m_{2}v_{2}\\ \\Longrightarrow\\ v_{2}=\\frac{m_{1}}{m_{2}}v_{1}.$$\n\n弹簧由 $l$ 恢复到 $l_{0}$ 时弹性势能全部转为动能：\n\n$$\\frac12k\\left(l_{0}-l\\right)^{2}=\\frac12m_{1}v_{1}^{2}+\\frac12m_{2}v_{2}^{2}.$$\n\n代入 $v_{2}$：\n\n$$k\\left(l_{0}-l\\right)^{2}=m_{1}v_{1}^{2}+\\frac{m_{1}^{2}}{m_{2}}v_{1}^{2}=m_{1}v_{1}^{2}\\cdot\\frac{m_{1}+m_{2}}{m_{2}},$$\n\n$$v_{1}=\\left(l_{0}-l\\right)\\sqrt{\\frac{km_{2}}{m_{1}\\left(m_{1}+m_{2}\\right)}},\\qquad v_{2}=\\left(l_{0}-l\\right)\\sqrt{\\frac{km_{1}}{m_{2}\\left(m_{1}+m_{2}\\right)}}.$$\n\n**检验**：$m_{1}=m_{2}=m$ 时两式都化为 $\\left(l_{0}-l\\right)\\sqrt{k/\\left(2m\\right)}$；$m_{2}\\to\\infty$ 时 $v_{1}\\to\\left(l_{0}-l\\right)\\sqrt{k/m_{1}}$、$v_{2}\\to0$，相当于弹簧一端固定。\n\n**易错点**：形变量是 $l_{0}-l$（不是 $l$）；两质点速率一般**不相等**，只有质量相等时才相等。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "动量守恒",
+    "机械能守恒"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题2-25"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "由远日点数据求地球近日点的速率",
+  "statement": "地球处于远日点时，到太阳的距离为 $r_{a}=1.52\\times10^{11}\\ \\mathrm{m}$，轨道速率为 $v_{a}=2.93\\times10^{4}\\ \\mathrm{m/s}$。半年后地球处于近日点，到太阳的距离为 $r_{p}=1.47\\times10^{11}\\ \\mathrm{m}$。求地球在近日点的速率。",
+  "mainTag": "力学",
+  "tags": [
+   "万有引力与天体运动"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题2-44",
+  "hints": [
+   "太阳引力是有心力，对太阳的角动量守恒。",
+   "远、近日点速度都垂直于位矢，故 $v_{a}r_{a}=v_{p}r_{p}$。"
+  ],
+  "answer": "v_{p}=3.03\\times10^{4}\\ \\mathrm{m/s}",
+  "solution": "太阳的引力始终指向太阳（有心力），对太阳的力矩为零，故地球的角动量守恒。在远日点与近日点速度都垂直于位矢，于是\n\n$$mv_{a}r_{a}=mv_{p}r_{p}\\ \\Longrightarrow\\ v_{p}=v_{a}\\frac{r_{a}}{r_{p}}.$$\n\n代入数据：\n\n$$v_{p}=2.93\\times10^{4}\\times\\frac{1.52\\times10^{11}}{1.47\\times10^{11}}=2.93\\times10^{4}\\times1.034=3.03\\times10^{4}\\ \\mathrm{m/s}.$$\n\n**另一种说法**：这就是开普勒第二定律（面积速度恒定）$\\tfrac12r_{a}v_{a}=\\tfrac12r_{p}v_{p}$。\n\n**易错点**：不要试图用机械能守恒\"凑\"——那需要太阳质量；角动量守恒只要两个距离和一个速度，这正是题给数据的形式。\n\n**顺带**：由 $v_{p}/v_{a}=1.034$ 可估出偏心率 $e=\\dfrac{v_{p}-v_{a}}{v_{p}+v_{a}}\\approx0.017$，与实测 $0.0167$ 一致。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "m/s",
+   "methods": [
+    "角动量守恒",
+    "开普勒第二定律"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题2-44"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "人在自由圆盘边缘行走时圆盘的角速度",
+  "statement": "在半径为 $R$、质量为 $m$ 的静止水平圆盘上，站着一个质量也为 $m$ 的人。圆盘可绕通过盘心且垂直于盘面的竖直轴无摩擦地转动。当这人开始沿着圆盘边缘以相对圆盘的速率 $u$ 匀速行走时，求圆盘的角速度。",
+  "mainTag": "力学",
+  "tags": [
+   "角动量守恒"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题3-16",
+  "hints": [
+   "系统对竖直轴无外力矩，角动量守恒且初值为零。",
+   "人对地的切向速率 = 相对圆盘的速率 $u$ + 圆盘在该处的线速度 $\\omega R$。"
+  ],
+  "answer": "\\omega=\\frac{2u}{3R}（方向与人行走方向相反）",
+  "solution": "设圆盘以角速度 $\\omega$ 转动（取人行走方向为正），则盘边缘线速度为 $\\omega R$，人对地的切向速率为\n\n$$v_{\\text{人}}=u+\\omega R.$$\n\n系统对竖直轴角动量为零（初始静止、无外力矩）：\n\n$$J\\omega+mR\\left(u+\\omega R\\right)=0,\\qquad J=\\frac12mR^{2}.$$\n\n代入得\n\n$$\\frac12mR^{2}\\omega+mR^{2}\\omega+mRu=0\\ \\Longrightarrow\\ \\frac32mR^{2}\\omega=-mRu,$$\n\n$$\\omega=-\\frac{2u}{3R}.$$\n\n负号表示圆盘转向与人的行走方向**相反**，大小 $\\dfrac{2u}{3R}$。\n\n**检验**：圆盘边缘对地速度为 $-\\dfrac{2u}{3}$，人对地速率为 $u-\\dfrac{2u}{3}=\\dfrac{u}{3}$，人与盘的总角动量 $mR\\cdot\\dfrac{u}{3}+\\dfrac12mR^{2}\\cdot\\left(-\\dfrac{2u}{3R}\\right)=0$，自洽。\n\n**易错点**：$J=\\tfrac12mR^{2}$ 是**匀质圆盘**绕中心轴的转动惯量，人的转动惯量是 $mR^{2}$（质量全在边缘）。若把盘当圆环，会得到 $\\omega=u/\\left(2R\\right)$。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "rad/s",
+   "methods": [
+    "角动量守恒"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题3-16"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "大圆筒水槽底部小孔的出流与流空时间",
+  "statement": "一直径为 $D$ 的大型圆筒水槽内盛水，水深为 $h$，底面开有一直径为 $d$ 的小孔（$d\\ll D$）。（1）若保持水深不变，求水从小孔流出的速率；（2）若水深随水流出而减少，求水深 $h\\left(t\\right)$ 的表达式以及水全部流空所需的时间（初始水深记为 $h_{0}$）。",
+  "mainTag": "力学",
+  "tags": [
+   "流体力学基础"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题3-27",
+  "hints": [
+   "（1）托里切利公式：$v=\\sqrt{2gh}$。",
+   "（2）连续性方程：$-\\dfrac{D^{2}}{4}\\pi\\dfrac{\\mathrm{d}h}{\\mathrm{d}t}=\\dfrac{d^{2}}{4}\\pi\\sqrt{2gh}$。"
+  ],
+  "answer": "v=\\sqrt{2gh},\\qquad h\\left(t\\right)=\\left(\\sqrt{h_{0}}-\\frac{d^{2}}{D^{2}}\\sqrt{\\frac{g}{2}}\\,t\\right)^{2},\\qquad t_{\\text{空}}=\\frac{D^{2}}{d^{2}}\\sqrt{\\frac{2h_{0}}{g}}",
+  "solution": "**（1）水深不变**：由伯努利方程（液面与孔口都通大气）\n\n$$p_{0}+\\rho gh=p_{0}+\\tfrac12\\rho v^{2}\\ \\Longrightarrow\\ v=\\sqrt{2gh}.$$\n\n**（2）水深变化**：设 $t$ 时刻水深为 $h$，$d\\ll D$ 时液面下降速度可略，由连续性方程\n\n$$-\\frac{D^{2}}{4}\\pi\\frac{\\mathrm{d}h}{\\mathrm{d}t}=\\frac{d^{2}}{4}\\pi\\sqrt{2gh}\n\\ \\Longrightarrow\\ \\frac{\\mathrm{d}h}{\\sqrt{h}}=-\\left(\\frac{d}{D}\\right)^{2}\\sqrt{2g}\\,\\mathrm{d}t.$$\n\n积分并代入 $h\\left(0\\right)=h_{0}$：\n\n$$2\\sqrt{h}=2\\sqrt{h_{0}}-\\left(\\frac{d}{D}\\right)^{2}\\sqrt{2g}\\,t,$$\n\n$$\\boxed{h\\left(t\\right)=\\left(\\sqrt{h_{0}}-\\frac{d^{2}}{D^{2}}\\sqrt{\\frac{g}{2}}\\,t\\right)^{2}}.$$\n\n令 $h=0$ 得流空时间\n\n$$t_{\\text{空}}=\\frac{2\\sqrt{h_{0}}}{\\left(d/D\\right)^{2}\\sqrt{2g}}=\\frac{D^{2}}{d^{2}}\\sqrt{\\frac{2h_{0}}{g}}.$$\n\n**数量级**：$D=1\\ \\mathrm{m}$、$d=1\\ \\mathrm{cm}$、$h_{0}=1\\ \\mathrm{m}$ 时 $t_{\\text{空}}=10^{4}\\times0.45\\approx1.25\\ \\mathrm{h}$——孔的面积小一百倍，时间就长一万倍。\n\n**易错点**：$h\\left(t\\right)$ 对 $t$ 是**二次**的（因为 $\\sqrt{h}$ 线性减小），不是指数衰减；流空时间也不能用\"初始速度去除以高度\"来估，那样会低估一倍。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "伯努利方程",
+    "连续性方程",
+    "托里切利出流"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题3-27"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "匀速旋转圆筒内液体的表面形状与压强分布",
+  "statement": "在重力场中有一个绕中心竖直轴以角速度 $\\omega$ 匀速旋转的圆筒容器，内盛密度为 $\\rho$ 的不可压缩流体。求：（1）液体自由表面的形状；（2）液体内部的压强分布。",
+  "mainTag": "力学",
+  "tags": [
+   "流体力学基础"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题3-28",
+  "hints": [
+   "在随筒旋转的参考系中，单位体积流体受重力 $-\\rho g$ 与惯性离心力 $\\rho\\omega^{2}r$。",
+   "等压面满足 $\\mathrm{d}p=0$；自由表面是一条等压面。"
+  ],
+  "answer": "z=\\frac{\\omega^{2}r^{2}}{2g}+C,\\qquad p=p_{0}+\\rho g\\left(z_{0}-z\\right)+\\frac12\\rho\\omega^{2}r^{2}",
+  "solution": "在随容器一起转动的参考系中取柱坐标 $\\left(r,z\\right)$，$z$ 轴竖直向上。单位体积流体受重力 $-\\rho g\\,\\hat{z}$ 与惯性离心力 $\\rho\\omega^{2}r\\,\\hat{r}$，平衡方程为\n\n$$\\mathrm{d}p=\\rho\\omega^{2}r\\,\\mathrm{d}r-\\rho g\\,\\mathrm{d}z.$$\n\n**（2）压强分布**：直接积分，\n\n$$p\\left(r,z\\right)=\\frac12\\rho\\omega^{2}r^{2}-\\rho gz+C_{1}.$$\n\n设轴线上（$r=0$）液面高度为 $z_{0}$，该处 $p=p_{0}$，则 $C_{1}=p_{0}+\\rho gz_{0}$，于是\n\n$$\\boxed{p=p_{0}+\\rho g\\left(z_{0}-z\\right)+\\frac12\\rho\\omega^{2}r^{2}}.$$\n\n**（1）自由表面**：表面是 $p=p_{0}$ 的等压面，令上式等于 $p_{0}$ 得\n\n$$z=z_{0}+\\frac{\\omega^{2}r^{2}}{2g}\\ \\left(\\text{即 }z=\\frac{\\omega^{2}r^{2}}{2g}+C\\right),$$\n\n是一条**旋转抛物面**：越靠外越高，顶点在轴线上；$r$ 处液面比轴线高出 $\\dfrac{\\omega^{2}r^{2}}{2g}$。\n\n**应用**：等压面族都是形状相同的抛物面，这正是离心分离与液态镜面望远镜（旋转水银镜）的原理。\n\n**易错点**：惯性离心力是 $\\rho\\omega^{2}r$（**单位体积**），与 $r$ 成正比；积分后得 $\\tfrac12\\rho\\omega^{2}r^{2}$，这个 $\\tfrac12$ 来自对 $r$ 积分，漏掉会把液面高度算大一倍。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "非惯性系",
+    "流体静力学",
+    "等压面"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题3-28"
+  },
+  "subject": "physics"
+ }
+]

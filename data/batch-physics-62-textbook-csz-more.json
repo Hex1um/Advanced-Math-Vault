@@ -1,0 +1,166 @@
+[
+ {
+  "title": "铁块沿光滑劈尖下滑时劈尖的反冲速度",
+  "statement": "一质量为 $m$ 的铁块静止在质量为 $m_{0}$ 的劈尖上，劈尖本身又静止在水平桌面上。劈尖斜面与桌面的夹角为 $\\alpha$，所有接触面都光滑。当铁块位于高出桌面 $h$ 处时，铁块—劈尖系统由静止开始运动。求铁块落到桌面时劈尖的速度。",
+  "mainTag": "力学",
+  "tags": [
+   "动量与碰撞"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题2-27",
+  "hints": [
+   "水平方向无外力，动量守恒：$m_{0}V+m\\left(V+u\\cos\\alpha\\right)=0$。",
+   "能量守恒：$mgh=\\tfrac12m_{0}V^{2}+\\tfrac12m\\left[\\left(V+u\\cos\\alpha\\right)^{2}+\\left(u\\sin\\alpha\\right)^{2}\\right]$。"
+  ],
+  "answer": "V=\\frac{m\\cos\\alpha}{m_{0}+m}\\sqrt{\\frac{2gh\\left(m_{0}+m\\right)}{m_{0}+m\\sin^{2}\\alpha}}",
+  "solution": "设劈尖速度为 $V$（向左为正），铁块相对劈尖沿斜面下滑的速度为 $u$。铁块对地速度的分量为\n\n$$v_{x}=V+u\\cos\\alpha,\\qquad v_{y}=-u\\sin\\alpha.$$\n\n**水平动量守恒**（系统水平方向不受外力，初动量为零）：\n\n$$m_{0}V+m\\left(V+u\\cos\\alpha\\right)=0\\ \\Longrightarrow\\ V=-\\frac{mu\\cos\\alpha}{m_{0}+m}.$$\n\n**机械能守恒**：\n\n$$mgh=\\frac12m_{0}V^{2}+\\frac12m\\left[\\left(V+u\\cos\\alpha\\right)^{2}+\\left(u\\sin\\alpha\\right)^{2}\\right].$$\n\n把 $V$ 代入并整理（中间用到 $V^{2}$ 与 $Vu\\cos\\alpha$ 的抵消）：\n\n$$mgh=\\frac12mu^{2}\\cdot\\frac{m_{0}+m\\sin^{2}\\alpha}{m_{0}+m},$$\n\n$$u=\\sqrt{\\frac{2gh\\left(m_{0}+m\\right)}{m_{0}+m\\sin^{2}\\alpha}},$$\n\n$$V=\\frac{mu\\cos\\alpha}{m_{0}+m}=\\frac{m\\cos\\alpha}{m_{0}+m}\\sqrt{\\frac{2gh\\left(m_{0}+m\\right)}{m_{0}+m\\sin^{2}\\alpha}}.$$\n\n**检验**：$\\alpha=90^{\\circ}$（竖直落体）时 $\\cos\\alpha=0$，$V=0$——铁块竖直下落不推劈尖；$\\alpha=0$（水平面）时 $h$ 无处可降，公式退化。$m_{0}\\to\\infty$ 时 $V\\to0$，符合\"劈尖固定\"。\n\n**易错点**：铁块相对**劈尖**的速度方向沿斜面，但对地速度的水平分量是 $V+u\\cos\\alpha$，不能漏掉 $V$；也不能对铁块单独用机械能守恒（支持力做功不为零）。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "动量守恒",
+    "机械能守恒",
+    "约束关系"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题2-27"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "子弹射入悬垂木棒后的角速度与最大偏角",
+  "statement": "一长 $l=0.40\\ \\mathrm{m}$ 的均匀木棒，质量 $m'=1.00\\ \\mathrm{kg}$，可绕水平轴 $O$ 在竖直平面内转动，开始时棒自然竖直悬垂。现有一质量 $m=8\\ \\mathrm{g}$ 的子弹以 $v=200\\ \\mathrm{m/s}$ 的速率从 $A$ 点水平射入棒中并留在棒内，$A$ 点与 $O$ 点的距离为 $\\dfrac{l}{4}$。求：（1）棒开始运动时的角速度；（2）棒的最大偏转角（取 $g=9.8\\ \\mathrm{m/s^{2}}$）。",
+  "mainTag": "力学",
+  "tags": [
+   "角动量守恒"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题3-22",
+  "hints": [
+   "碰撞瞬间对轴 $O$ 角动量守恒：$mvr=I\\omega$。",
+   "$I=\\tfrac13m'l^{2}+m\\left(\\dfrac{l}{4}\\right)^{2}$。",
+   "摆起过程用机械能守恒：$\\tfrac12I\\omega^{2}=\\left(m'g\\dfrac{l}{2}+mg\\dfrac{l}{4}\\right)\\left(1-\\cos\\theta\\right)$。"
+  ],
+  "answer": "\\omega=3.0\\ \\mathrm{rad/s},\\qquad \\theta\\approx29^{\\circ}",
+  "solution": "**（1）碰撞瞬间**：轴 $O$ 处的约束力对 $O$ 无力矩，子弹与棒的角动量守恒。\n\n棒绕端点：$I_{\\text{棒}}=\\tfrac13m'l^{2}=\\tfrac13\\times1.00\\times0.16=0.0533\\ \\mathrm{kg\\cdot m^{2}}$；子弹在 $r=l/4=0.10\\ \\mathrm{m}$ 处：$I_{\\text{弹}}=m r^{2}=0.008\\times0.01=8\\times10^{-5}\\ \\mathrm{kg\\cdot m^{2}}$。\n\n$$I=0.0533+0.00008=0.0534\\ \\mathrm{kg\\cdot m^{2}}.$$\n\n$$mvr=I\\omega\\ \\Longrightarrow\\ \\omega=\\frac{0.008\\times200\\times0.10}{0.0534}=\\frac{0.16}{0.0534}=3.0\\ \\mathrm{rad/s}.$$\n\n**（2）最大偏角**：摆起过程中只有重力做功，机械能守恒：\n\n$$\\frac12I\\omega^{2}=\\left(m'g\\frac{l}{2}+mg\\frac{l}{4}\\right)\\left(1-\\cos\\theta\\right).$$\n\n$$\\frac12\\times0.0534\\times3.0^{2}=0.240\\ \\mathrm{J},$$\n\n$$m'g\\frac{l}{2}+mg\\frac{l}{4}=1.00\\times9.8\\times0.20+0.008\\times9.8\\times0.10=1.96+0.0078=1.97\\ \\mathrm{J}.$$\n\n$$1-\\cos\\theta=\\frac{0.240}{1.97}=0.122\\ \\Longrightarrow\\ \\cos\\theta=0.878,\\qquad \\theta\\approx29^{\\circ}.$$\n\n**易错点**：子弹射入的位置是 $\\dfrac{l}{4}$（不是 $l$），力臂与转动惯量都用这个距离；碰撞后**不能**用机械能守恒（完全非弹性碰撞损失能量），只有摆起阶段才守恒。\n\n**能量核对**：碰前子弹动能 $\\tfrac12\\times0.008\\times200^{2}=160\\ \\mathrm{J}$，碰后转动动能仅 $0.24\\ \\mathrm{J}$——$99.8\\%$ 的能量变成了热，绝大部分质量（棒）几乎没被带动。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "rad/s",
+   "methods": [
+    "角动量守恒",
+    "机械能守恒",
+    "转动惯量"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题3-22"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "水枪活塞受力与喷出速度",
+  "statement": "一装有喷嘴的水枪，在活塞上施加力 $F$ 时，水枪内的水从喷嘴喷出。设水枪筒的半径为 $R$、喷嘴半径为 $d$（$d\\ll R$），水的密度为 $\\rho$。求施加力 $F$ 时水的喷出速度。",
+  "mainTag": "力学",
+  "tags": [
+   "流体力学基础"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题3-29",
+  "hints": [
+   "活塞产生的附加压强 $p=\\dfrac{F}{\\pi R^{2}}$。",
+   "伯努利方程：$p+\\tfrac12\\rho v_{1}^{2}=\\tfrac12\\rho v^{2}$，且 $v_{1}=v\\left(d/R\\right)^{2}\\ll v$。"
+  ],
+  "answer": "v=\\sqrt{\\frac{2F}{\\rho\\pi R^{2}}}",
+  "solution": "**活塞压强**：力 $F$ 作用在面积 $\\pi R^{2}$ 上，筒内相对大气的压强\n\n$$p=\\frac{F}{\\pi R^{2}}.$$\n\n**伯努利方程**（筒内与喷嘴出口，同一高度）：\n\n$$p+\\frac12\\rho v_{1}^{2}=\\frac12\\rho v^{2},$$\n\n其中 $v_{1}$ 是筒内水面下降速度，由连续性方程 $v_{1}=v\\left(\\dfrac{d}{R}\\right)^{2}$，因 $d\\ll R$ 可略去 $\\tfrac12\\rho v_{1}^{2}$：\n\n$$\\frac{F}{\\pi R^{2}}=\\frac12\\rho v^{2}\\ \\Longrightarrow\\ v=\\sqrt{\\frac{2F}{\\rho\\pi R^{2}}}.$$\n\n**说明**：喷出速度只由 $F$、$R$、$\\rho$ 决定，与喷嘴半径 $d$ **无关**（$d$ 只影响流量 $Q=v\\pi d^{2}$）。这与\"用大拇指掐住水管口，水喷得更远\"并不矛盾——掐细后流量变小，但若供水压强不变，速度仍由压强决定。\n\n**易错点**：面积要用**筒**的截面积 $\\pi R^{2}$（力作用在活塞上），不是喷嘴面积；漏掉 $\\tfrac12\\rho v_{1}^{2}$ 项会略微高估速度。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "伯努利方程",
+    "连续性方程"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题3-29"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "0.30c 飞船飞往月球：地球钟与飞船钟的时间",
+  "statement": "宇宙飞船从地球射出，沿直线飞向月球，距离为 $L=3.84\\times10^{8}\\ \\mathrm{m}$，它相对地球的速率为 $v=0.30c$。求：（1）按地球上的时钟，这次旅行花多长时间？（2）按飞船所在参考系测量，地球与月球的距离是多少？（3）由（2）求出的距离，飞船上的钟读出的旅行时间是多少？",
+  "mainTag": "近代物理",
+  "tags": [
+   "狭义相对论时空观"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题4-7",
+  "hints": [
+   "地球系：$t=L/v$。",
+   "飞船系看到地球与月球的距离收缩为 $L/\\gamma$。",
+   "$\\gamma=1/\\sqrt{1-0.30^{2}}=1.048$。"
+  ],
+  "answer": "（1）t=4.3\\ \\mathrm{s}；（2）L'=3.7\\times10^{8}\\ \\mathrm{m}；（3）t'=4.1\\ \\mathrm{s}",
+  "solution": "取 $\\beta=0.30$，则\n\n$$\\gamma=\\frac{1}{\\sqrt{1-\\beta^{2}}}=\\frac{1}{\\sqrt{0.91}}=1.048.$$\n\n**（1）地球系的时间**：\n\n$$t=\\frac{L}{v}=\\frac{3.84\\times10^{8}}{0.30\\times3.0\\times10^{8}}=\\frac{3.84}{0.90}=4.3\\ \\mathrm{s}.$$\n\n**（2）飞船系测得的距离**：地球—月球系统相对飞船以 $0.30c$ 运动，长度收缩：\n\n$$L'=\\frac{L}{\\gamma}=\\frac{3.84\\times10^{8}}{1.048}=3.66\\times10^{8}\\ \\mathrm{m}\\approx3.7\\times10^{8}\\ \\mathrm{m}.$$\n\n**（3）飞船钟的读数**：飞船系中月球以 $0.30c$ 迎面而来，走过 $L'$ 需要\n\n$$t'=\\frac{L'}{v}=\\frac{3.66\\times10^{8}}{0.90\\times10^{8}}=4.07\\ \\mathrm{s}\\approx4.1\\ \\mathrm{s}.$$\n\n这也正是 $t'=t/\\gamma=4.3/1.048=4.1\\ \\mathrm{s}$——**固有时最短**，飞船上的人比地球上的人\"老得慢\"。\n\n**易错点**：飞船系的距离与时间必须配套使用（$L'$ 配 $t'$），不能拿 $L'$ 除以地球钟的 $t$；另外 $0.30c$ 中的 $c$ 要换成 $3.0\\times10^{8}\\ \\mathrm{m/s}$，不能当作符号留在分母里。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "s",
+   "methods": [
+    "时间膨胀",
+    "长度收缩"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题4-7"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "从 0.8c 飞船上看百米跑：长度、时间与平均速度",
+  "statement": "在地面上有一条长 $100\\ \\mathrm{m}$ 的跑道，运动员从起点跑到终点用时 $10\\ \\mathrm{s}$。现从以 $v=0.8c$ 沿跑道方向飞行的飞船参考系中观测，求：（1）跑道有多长？（2）运动员跑过的距离和所用的时间；（3）运动员的平均速度。",
+  "mainTag": "近代物理",
+  "tags": [
+   "狭义相对论时空观"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题4-10",
+  "hints": [
+   "跑道在飞船系中收缩：$L'=L/\\gamma$，$\\gamma=1/0.6=1.667$。",
+   "用洛伦兹变换：$x'=\\gamma\\left(x-vt\\right)$，$t'=\\gamma\\left(t-vx/c^{2}\\right)$。"
+  ],
+  "answer": "（1）60\\ \\mathrm{m}；（2）4.0\\times10^{9}\\ \\mathrm{m}，16.7\\ \\mathrm{s}；（3）0.8c",
+  "solution": "取地面为 $S$ 系、飞船为 $S'$ 系，$\\beta=0.8$、$\\gamma=1/\\sqrt{1-0.64}=1.667$。\n\n**（1）跑道长度**：\n\n$$L'=\\frac{L}{\\gamma}=\\frac{100}{1.667}=60\\ \\mathrm{m}.$$\n\n**（2）运动员的位移与时间**：两个事件——起跑 $\\left(x_{1}=0,\\ t_{1}=0\\right)$、到达终点 $\\left(x_{2}=100\\ \\mathrm{m},\\ t_{2}=10\\ \\mathrm{s}\\right)$。用洛伦兹变换：\n\n$$\\Delta x'=\\gamma\\left(\\Delta x-v\\Delta t\\right)=1.667\\times\\left(100-0.8\\times3.0\\times10^{8}\\times10\\right)\n=1.667\\times\\left(100-2.4\\times10^{9}\\right)\\approx-4.0\\times10^{9}\\ \\mathrm{m},$$\n\n$$\\Delta t'=\\gamma\\left(\\Delta t-\\frac{v\\Delta x}{c^{2}}\\right)=1.667\\times\\left(10-\\frac{0.8\\times100}{3.0\\times10^{8}}\\right)\n=1.667\\times\\left(10-2.7\\times10^{-7}\\right)=16.7\\ \\mathrm{s}.$$\n\n即飞船上看，运动员向**后方**跑了 $4.0\\times10^{9}\\ \\mathrm{m}$，用时 $16.7\\ \\mathrm{s}$。\n\n**（3）平均速度**：\n\n$$\\left|u'\\right|=\\frac{4.0\\times10^{9}}{16.7}=2.4\\times10^{8}\\ \\mathrm{m/s}=0.8c.$$\n\n**说明**：运动员 10 m/s 的速度在 $0.8c$ 面前几乎可以忽略，所以从飞船上看他几乎\"跟着地面一起后退\"，速度就是 $0.8c$。这也说明：**相对速度不能超过 $c$**，用伽利略变换会得到 $0.8c+10\\ \\mathrm{m/s}$，虽未超光速但已经错了。\n\n**易错点**：（2）里不能用\"跑道长度 60 m 除以运动员速度\"来算时间——飞船系中运动员与跑道的速度关系不是简单的相对运动，必须用洛伦兹变换同时算 $\\Delta x'$ 与 $\\Delta t'$。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "长度收缩",
+    "洛伦兹变换"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题4-10"
+  },
+  "subject": "physics"
+ }
+]
