@@ -1,3 +1,29 @@
+## v3.13.33 — 2026-12-02
+
+**继续简化后端：论坛配额与题目反馈的纯工具拆出 `core.js`**（行为不变，仅整理结构）。
+
+### 一、拆出两个无状态模块
+
+`lib/core.js` 此前把论坛配额、验证码、反馈视图、AI 审阅解析都混在 1400 行的组合根里。
+本次把其中**不读写库、不调用 LLM** 的纯函数搬到独立文件：
+
+- `lib/forum-quota.js`：`postQuota` / `noteQuota` / `recentCount` / `HOUR`（未绑邮箱每小时发帖、回复各 1 条）；
+- `lib/feedback.js`：`FEEDBACK_TYPES` / `genCode` / `parseFeedbackReview` / `publicFeedback`。
+
+`core.js` 通过 `require` 引入后保留原导出名，`routes/forum.js`、`routes/auth.js`、`routes/admin.js`
+不需要改。搬迁前后用去空白、去注释的文本逐函数比对，六个函数全部一致。
+
+### 二、core.js 体量
+
+2054 行（v3.12.0）→ 1279 行。仍留在 core 的是需要读写 `db`、调用 `saveDb` 或 LLM 的部分
+（`scheduleForumReply`、`scheduleFeedbackReview`、`generateFeedbackReview`、`sendMailCode`），
+它们依赖闭包状态，需要注入 `getDb` 后再搬，本次不动。
+
+### 验证
+
+冒烟 190 项全部通过（其中「未绑邮箱第二帖被限流 → 绑定后解除」与「反馈提交 → AI 审阅 → 管理员处理」
+两条链路直接覆盖了本次搬迁的函数）。lint 扫描 127 个文件，0 违规。
+
 ## v3.13.32 — 2026-12-02
 
 **简化后端：上传模块独立成文件，删除已下线的一次性脚本**（行为不变，仅整理结构）。
