@@ -1,0 +1,100 @@
+[
+ {
+  "title": "划船与步行往返码头：相对速度与到达先后",
+  "statement": "一条河在某段直线岸边同一侧有 $A$、$B$ 两个码头，相距 $1\\ \\mathrm{km}$。甲、乙两人都要从码头 $A$ 到码头 $B$，再立即由 $B$ 返回 $A$。甲划船前往，船相对河水的速度为 $4\\ \\mathrm{km/h}$；乙沿岸步行，速度也是 $4\\ \\mathrm{km/h}$。河水流速为 $2\\ \\mathrm{km/h}$，方向由 $A$ 到 $B$。求：（1）在两人都从 $B$ 返回 $A$ 的过程中，乙相对甲的速度是多少？（2）谁先回到码头 $A$？先到几分钟？",
+  "mainTag": "力学",
+  "tags": [
+   "质点运动学"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题1-25",
+  "hints": [
+   "甲顺流对地速率 $4+2=6$、逆流 $4-2=2\\ \\mathrm{km/h}$；乙步行速率恒为 $4\\ \\mathrm{km/h}$。",
+   "两人都在返回途中时走的是同一段 $B\\to A$，直接作速度差。"
+  ],
+  "answer": "（1）2\\ \\mathrm{km/h}（方向由\\ B\\ 指向\\ A）；（2）乙先到，早\\ 10\\ \\mathrm{min}",
+  "solution": "**甲的时间**：\n\n- 顺流 $A\\to B$：$v=4+2=6\\ \\mathrm{km/h}$，$t_{1}=\\dfrac{1}{6}\\ \\mathrm{h}=10\\ \\mathrm{min}$；\n- 逆流 $B\\to A$：$v=4-2=2\\ \\mathrm{km/h}$，$t_{2}=\\dfrac{1}{2}\\ \\mathrm{h}=30\\ \\mathrm{min}$；\n\n$$t_{\\text{甲}}=40\\ \\mathrm{min}.$$\n\n**乙的时间**：往返各 $1\\ \\mathrm{km}$，速率 $4\\ \\mathrm{km/h}$，\n\n$$t_{\\text{乙}}=2\\times\\frac{1}{4}\\ \\mathrm{h}=30\\ \\mathrm{min}.$$\n\n**（1）返回途中乙相对甲的速度**：两人都沿 $B\\to A$ 方向运动，甲（划船逆流）对地 $2\\ \\mathrm{km/h}$、乙 $4\\ \\mathrm{km/h}$，故\n\n$$\\left|v_{\\text{乙}}-v_{\\text{甲}}\\right|=4-2=2\\ \\mathrm{km/h},$$\n\n方向由 $B$ 指向 $A$（乙追向甲）。注意只有 $15\\sim30\\ \\mathrm{min}$ 这段时间两人都在返回途中（甲 $10\\ \\mathrm{min}$ 从 $B$ 出发、乙 $15\\ \\mathrm{min}$ 才从 $B$ 出发）。\n\n**（2）谁先到**：$t_{\\text{乙}}=30\\ \\mathrm{min}<t_{\\text{甲}}=40\\ \\mathrm{min}$，乙先到，早\n\n$$\\Delta t=40-30=10\\ \\mathrm{min}.$$\n\n**易错点**：甲顺流很快、逆流很慢，平均速率 $\\dfrac{2}{\\frac16+\\frac12}=3\\ \\mathrm{km/h}$，**低于**水流速率的两倍关系——往返速度的调和平均总小于算术平均，这正是上一题（1-24 飞机往返）的同一结论。\n\n**推广**：若水流为零，甲往返 $30\\ \\mathrm{min}$ 与乙同时到达。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "相对运动",
+    "速度合成"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题1-25"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "滑块上保持 A、B 相对静止所需的外力",
+  "statement": "光滑水平面上有一质量为 $M$ 的滑块 $C$，其平台上放有质量为 $m_{1}$ 的物体 $A$，$A$ 通过细绳和固定在 $C$ 上的定滑轮与悬挂的物体 $B$（质量 $m_{2}$，$m_{2}>m_{1}$）相连。在 $C$ 上施加水平力 $F$，使 $A$、$B$ 与 $C$ 保持相对静止。（1）若 $A$ 与 $C$ 的接触面光滑，$F$ 应为多大？（2）若 $A$ 与 $C$ 间的摩擦因数为 $\\mu$，且 $m_{1}=m_{2}=m'$，$F$ 至少为多大？",
+  "mainTag": "力学",
+  "tags": [
+   "牛顿定律与非惯性系"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题1-31",
+  "hints": [
+   "三者相对静止 ⇒ 加速度相同，设为 $a$。",
+   "$B$ 竖直方向不加速 ⇒ 绳张力 $T=m_{2}g$；$A$ 的水平加速度全靠 $T$ 提供。",
+   "（2）中 $A$ 还受静摩擦，$T\\pm f=m'a$，$f\\le\\mu m'g$。"
+  ],
+  "answer": "（1）F=\\frac{\\left(M+m_{1}+m_{2}\\right)m_{2}g}{m_{1}}；（2）F_{\\min}=\\left(M+2m'\\right)g\\left(1-\\mu\\right)",
+  "solution": "**（1）接触面光滑**：三者相对静止，具有共同加速度 $a$（指向使 $A$ 被绳拉紧的一侧）。\n\n对 $B$：竖直方向无加速度（相对 $C$ 静止），故绳张力\n\n$$T=m_{2}g.$$\n\n对 $A$：水平方向只受绳张力，\n\n$$T=m_{1}a\\ \\Longrightarrow\\ a=\\frac{m_{2}g}{m_{1}}.$$\n\n对整个系统（$C+A+B$）：\n\n$$\\boxed{F=\\left(M+m_{1}+m_{2}\\right)a=\\frac{\\left(M+m_{1}+m_{2}\\right)m_{2}g}{m_{1}}}.$$\n\n**（2）有摩擦、$m_{1}=m_{2}=m'$**：此时 $T=m'g$，对 $A$ 的水平方程是\n\n$$T\\pm f=m'a,\\qquad f\\le\\mu m'g.$$\n\n- 若 $a$ 很大，$A$ 有\"向后滑\"的趋势，摩擦向前帮 $T$：$a$ 可到 $\\dfrac{m'g+\\mu m'g}{m'}=g\\left(1+\\mu\\right)$；\n- 若 $a$ 很小，$T$ 太大，$A$ 有\"向前滑\"的趋势，摩擦向后：$m'g-\\mu m'g=m'a$ ⇒ $a_{\\min}=g\\left(1-\\mu\\right)$。\n\n要保持相对静止，$a$ 必须落在 $\\left[g\\left(1-\\mu\\right),\\ g\\left(1+\\mu\\right)\\right]$ 内，故**最小**外力\n\n$$\\boxed{F_{\\min}=\\left(M+2m'\\right)g\\left(1-\\mu\\right)}.$$\n\n**检验**：$\\mu=0$ 时 $F_{\\min}=\\left(M+2m'\\right)g$，与（1）令 $m_{1}=m_{2}=m'$ 结果一致；$\\mu\\ge1$ 时 $F_{\\min}\\to0$——摩擦足够大，不推也能\"挂住\"。\n\n**易错点**：（1）中 $F$ 作用的是**整个系统**（含 $B$ 的质量），漏掉 $m_{2}$ 会偏小；$B$ 虽然竖直悬挂，但它随 $C$ 一起水平加速，绳张力不等于 $m_{2}g$ 之外还有水平分量——本题绳在滑轮处转向，水平段提供 $A$ 的加速度、竖直段平衡 $B$ 的重力，所以 $T=m_{2}g$ 成立。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "牛顿第二定律",
+    "连接体",
+    "临界摩擦"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题1-31"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "链条滑离桌边时的速度",
+  "statement": "一链条总长为 $l$、质量为 $m$，放在光滑桌面上，其中一端下垂，下垂长度为 $a$。假定开始时链条静止。求链条刚刚离开桌边时的速度。",
+  "mainTag": "力学",
+  "tags": [
+   "功与机械能"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题2-14",
+  "hints": [
+   "只有下垂部分的重力做功（桌面对链条的支持力不做功）。",
+   "势能：下垂长 $x$ 时 $U=-\\dfrac{mg}{2l}x^{2}$；刚离桌时 $x=l$。"
+  ],
+  "answer": "v=\\sqrt{\\frac{g\\left(l^{2}-a^{2}\\right)}{l}}",
+  "solution": "设下垂部分长为 $x$，则下垂部分质量 $\\dfrac{m}{l}x$，其质心在桌边下方 $\\dfrac{x}{2}$ 处，势能\n\n$$U\\left(x\\right)=-\\frac{m}{l}xg\\cdot\\frac{x}{2}=-\\frac{mg}{2l}x^{2}.$$\n\n（桌面上那部分高度不变，不贡献势能变化。）\n\n**初态** $x=a$、速度为零；**末态** $x=l$、速度为 $v$。机械能守恒：\n\n$$0-\\frac{mg}{2l}a^{2}=\\frac12mv^{2}-\\frac{mg}{2l}l^{2},$$\n\n$$\\frac12mv^{2}=\\frac{mg}{2l}\\left(l^{2}-a^{2}\\right),$$\n\n$$\\boxed{v=\\sqrt{\\frac{g\\left(l^{2}-a^{2}\\right)}{l}}}.$$\n\n**检验**：$a\\to l$（几乎整条链已下垂）时 $v\\to0$，符合；$a\\to0$ 时 $v\\to\\sqrt{gl}$，即\"整条链从静止自由落下 $l/2$ 的等效高度\"对应的速率——注意不是 $\\sqrt{2gl}$，因为链条只有部分在加速，等效质量随下垂长度变化。\n\n**另解（牛顿定律）**：$a=\\dfrac{gx}{l}$，而 $a=v\\dfrac{\\mathrm{d}v}{\\mathrm{d}x}$，积分 $\\displaystyle\\int_{0}^{v}v\\,\\mathrm{d}v=\\int_{a}^{l}\\frac{gx}{l}\\mathrm{d}x$ 得同一结果。\n\n**易错点**：不能用\"整条链自由落体\"的 $\\sqrt{2gl}$；也不能只用下垂部分的能量（桌面部分虽不动，但其质量参与动能，末态整条链都在动）。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "机械能守恒",
+    "变质量系统"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题2-14"
+  },
+  "subject": "physics"
+ }
+]

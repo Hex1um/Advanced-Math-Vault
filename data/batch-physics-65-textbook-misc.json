@@ -1,0 +1,133 @@
+[
+ {
+  "title": "软绳挂在光滑木钉上滑落时的加速度与速度",
+  "statement": "一根长为 $L$、质量均匀的软绳挂在一半径很小的光滑木钉上，绳的两侧自然下垂。设某一侧（记为 $BC$）的长度为 $x$，另一侧为 $L-x$，绳的线密度为 $\\lambda=m/L$。（1）求任意 $x$ 时绳的加速度 $a\\left(x\\right)$；（2）若开始时 $BC=b$（$b>L/2$），求当 $BC=2L/3$ 时绳的加速度与速度（取 $g=9.8\\ \\mathrm{m/s^{2}}$，结果用 $g$、$L$、$b$ 表示）。",
+  "mainTag": "力学",
+  "tags": [
+   "牛顿定律与非惯性系"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题1-40",
+  "hints": [
+   "两侧长度差为 $2x-L$，重量差提供整个绳的加速度：$\\lambda g\\left(2x-L\\right)=\\lambda La$。",
+   "速度用能量：势能 $U=-\\frac{\\lambda g}{2}\\left[x^{2}+\\left(L-x\\right)^{2}\\right]$（以钉为势能零点）。"
+  ],
+  "answer": "a\\left(x\\right)=\\frac{g\\left(2x-L\\right)}{L},\\qquad a\\left(\\frac{2L}{3}\\right)=\\frac{g}{3},\\qquad v=\\sqrt{g\\left(2b-\\frac{2b^{2}}{L}-\\frac{4L}{9}\\right)}",
+  "solution": "绳不可伸，整根绳加速度相同。两侧长度分别为 $x$ 与 $L-x$，重量差\n\n$$\\lambda g x-\\lambda g\\left(L-x\\right)=\\lambda g\\left(2x-L\\right),$$\n\n由牛顿第二定律 $\\lambda g\\left(2x-L\\right)=\\lambda L\\,a$：\n\n$$\\boxed{a\\left(x\\right)=\\frac{g\\left(2x-L\\right)}{L}}.$$\n\n**（2）$x=\\dfrac{2L}{3}$ 时**：\n\n$$a=\\frac{g}{L}\\left(\\frac{4L}{3}-L\\right)=\\frac{g}{3}.$$\n\n**速度**：以钉为势能零点，绳的势能\n\n$$U=-\\frac{\\lambda g}{2}\\left[x^{2}+\\left(L-x\\right)^{2}\\right].$$\n\n由机械能守恒（初态 $x=b$、$v=0$）：\n\n$$\\frac12\\lambda Lv^{2}-\\frac{\\lambda g}{2}\\left[x^{2}+\\left(L-x\\right)^{2}\\right]=-\\frac{\\lambda g}{2}\\left[b^{2}+\\left(L-b\\right)^{2}\\right],$$\n\n$$v^{2}=\\frac{g}{L}\\left\\{\\left[x^{2}+\\left(L-x\\right)^{2}\\right]-\\left[b^{2}+\\left(L-b\\right)^{2}\\right]\\right\\}.$$\n\n代入 $x=\\dfrac{2L}{3}$，其中 $x^{2}+\\left(L-x\\right)^{2}=\\dfrac{5L^{2}}{9}$：\n\n$$v^{2}=g\\left[\\frac{5L}{9}-\\frac{b^{2}+\\left(L-b\\right)^{2}}{L}\\right]=g\\left(2b-\\frac{2b^{2}}{L}-\\frac{4L}{9}\\right),$$\n\n$$\\boxed{v=\\sqrt{g\\left(2b-\\frac{2b^{2}}{L}-\\frac{4L}{9}\\right)}}.$$\n\n**讨论**：只有当 $\\dfrac{L}{2}<b<\\dfrac{2L}{3}$ 时绳才朝 $x$ 增大的方向滑、并且能到达 $x=\\dfrac{2L}{3}$（$b=\\dfrac{2L}{3}$ 时 $v=0$，正好停在那里）。$x=\\dfrac{L}{2}$ 是**不稳定平衡**：略短的一侧上升、长的一侧下降，越滑越快。\n\n**易错点**：加速度用的是**重量差除以总质量**（不是除以运动部分质量）；势能不能只看一侧，两侧都要算。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "变质量系统",
+    "机械能守恒",
+    "牛顿第二定律"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题1-40"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "太阳每秒因辐射损失的质量",
+  "statement": "太阳由于向四面八方辐射能量，其辐射功率为 $P=3.6\\times10^{26}\\ \\mathrm{W}$。问太阳每秒钟损失多少质量？（$c=3.0\\times10^{8}\\ \\mathrm{m/s}$）",
+  "mainTag": "近代物理",
+  "tags": [
+   "相对论动力学"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题4-19",
+  "hints": [
+   "质能关系 $E=mc^{2}$ ⇒ $\\Delta m=\\dfrac{\\Delta E}{c^{2}}$。",
+   "每秒辐射的能量就是功率 $P$（单位 $\\mathrm{J/s}$）。"
+  ],
+  "answer": "\\Delta m=4.0\\times10^{9}\\ \\mathrm{kg}",
+  "solution": "由质能关系 $E=mc^{2}$，能量减少 $\\Delta E$ 对应质量减少\n\n$$\\Delta m=\\frac{\\Delta E}{c^{2}}.$$\n\n每秒辐射的能量即功率 $P$，故每秒损失的质量\n\n$$\\frac{\\Delta m}{\\Delta t}=\\frac{P}{c^{2}}=\\frac{3.6\\times10^{26}}{\\left(3.0\\times10^{8}\\right)^{2}}=\\frac{3.6\\times10^{26}}{9.0\\times10^{16}}=4.0\\times10^{9}\\ \\mathrm{kg/s}.$$\n\n即太阳每秒\"瘦\"约 400 万吨。按此速率，太阳（约 $2\\times10^{30}\\ \\mathrm{kg}$）在 $5\\times10^{20}\\ \\mathrm{s}\\approx1.6\\times10^{13}$ 年内才会耗尽——远长于其主序寿命（约 $10^{10}$ 年），所以太阳的寿命由**核燃料**而非质量亏损决定。\n\n**易错点**：$c^{2}$ 不能漏（漏掉会得到 $1.2\\times10^{18}$ 这种荒谬数值）；功率是**每秒**的能量，结果自然就是每秒的质量损失。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "kg",
+   "methods": [
+    "质能关系"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题4-19"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "2.8 GeV 电子：与光速之差、动量、向心力与偏转磁场",
+  "statement": "在北京正负电子对撞机中，电子可被加速到 $E=2.8\\ \\mathrm{GeV}$（$1\\ \\mathrm{GeV}=10^{9}\\ \\mathrm{eV}$）。求：（1）这种电子的速率与光速相差多少？（2）它的动量多大？（3）它在周长为 $240\\ \\mathrm{m}$ 的储存环内绕行时，受的向心力多大？需要多大的偏转磁场（已知电子静止能量 $m_{e}c^{2}=0.511\\ \\mathrm{MeV}$，$e=1.6\\times10^{-19}\\ \\mathrm{C}$，$c=3.0\\times10^{8}\\ \\mathrm{m/s}$）？",
+  "mainTag": "近代物理",
+  "tags": [
+   "相对论动力学"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题4-22",
+  "hints": [
+   "$\\gamma=\\dfrac{E}{m_{e}c^{2}}$，当 $\\gamma\\gg1$ 时 $1-\\beta\\approx\\dfrac{1}{2\\gamma^{2}}$。",
+   "$p\\approx E/c$；圆周运动 $F=\\dfrac{pc}{r}$，$r=\\dfrac{240}{2\\pi}$。",
+   "偏转磁场 $B=\\dfrac{F}{ev}\\approx\\dfrac{F}{ec}$。"
+  ],
+  "answer": "（1）c-v\\approx5\\ \\mathrm{m/s}；（2）p\\approx1.5\\times10^{-18}\\ \\mathrm{kg\\cdot m/s}；（3）F\\approx1.2\\times10^{-11}\\ \\mathrm{N}，B\\approx0.24\\ \\mathrm{T}",
+  "solution": "**（1）速率**：$\\gamma=\\dfrac{E}{m_{e}c^{2}}=\\dfrac{2.8\\times10^{9}}{0.511\\times10^{6}}=5.48\\times10^{3}$。\n\n$$\\gamma=\\frac{1}{\\sqrt{1-\\beta^{2}}}\\ \\Longrightarrow\\ 1-\\beta\\approx\\frac{1}{2\\gamma^{2}}=\\frac{1}{2\\times\\left(5.48\\times10^{3}\\right)^{2}}=1.7\\times10^{-8},$$\n\n$$c-v=3.0\\times10^{8}\\times1.7\\times10^{-8}=5.0\\ \\mathrm{m/s}.$$\n\n即电子的速率只比光速小约 $5\\ \\mathrm{m/s}$（$99.999998\\%c$）。\n\n**（2）动量**：$\\gamma\\gg1$ 时 $p\\approx\\dfrac{E}{c}$，\n\n$$p=\\frac{2.8\\times10^{9}\\times1.602\\times10^{-19}}{3.0\\times10^{8}}=\\frac{4.49\\times10^{-10}}{3.0\\times10^{8}}=1.5\\times10^{-18}\\ \\mathrm{kg\\cdot m/s}.$$\n\n**（3）向心力与磁场**：环半径 $r=\\dfrac{240}{2\\pi}=38.2\\ \\mathrm{m}$，\n\n$$F=\\frac{pv}{r}\\approx\\frac{pc}{r}=\\frac{1.5\\times10^{-18}\\times3.0\\times10^{8}}{38.2}=1.2\\times10^{-11}\\ \\mathrm{N},$$\n\n$$B=\\frac{F}{ev}\\approx\\frac{F}{ec}=\\frac{1.2\\times10^{-11}}{1.6\\times10^{-19}\\times3.0\\times10^{8}}=0.24\\ \\mathrm{T}.$$\n\n**说明**：$0.24\\ \\mathrm{T}$ 是常规电磁铁就能达到的场强（约地磁场的 5000 倍），所以这类对撞机用\"弱场大半径\"方案；若想用更强磁场，环半径可缩小，但同步辐射损失会急剧上升。\n\n**易错点**：$2.8\\ \\mathrm{GeV}$ 是**总能量**（不是动能）；用经典 $\\tfrac12mv^{2}$ 会得到 $v>c$ 的荒谬结果，必须用相对论关系。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "相对论能量",
+    "相对论动量",
+    "洛伦兹力"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题4-22"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "在匀速伸长的弹性绳上爬行的小虫",
+  "statement": "长 $L$ 的均匀弹性绳 $AB$ 自由伸直地放在光滑水平桌面上，绳的 $A$ 端固定。$t=0$ 时，一小虫从 $A$ 端出发，以相对绳的匀速 $u$ 在绳上朝 $B$ 端爬去，同时绳的 $B$ 端以匀速度 $V$ 沿绳的伸长方向运动。求小虫爬到 $B$ 端所需的时间 $T$。",
+  "mainTag": "力学",
+  "tags": [
+   "质点运动学"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "舒幼生《力学（物理类）》 习题1-28",
+  "hints": [
+   "绳各处均匀伸长，到 $A$ 距离为 $x$ 的点速度为 $\\dfrac{x}{L\\left(t\\right)}V$，其中 $L\\left(t\\right)=L+Vt$。",
+   "用小虫在绳上的**相对位置** $\\xi=x/L\\left(t\\right)$ 作变量，方程化为 $\\dfrac{\\mathrm{d}\\xi}{\\mathrm{d}t}=\\dfrac{u}{L+Vt}$。"
+  ],
+  "answer": "T=\\frac{L}{V}\\left(\\mathrm{e}^{V/u}-1\\right)",
+  "solution": "设 $t$ 时刻绳长为 $L\\left(t\\right)=L+Vt$，小虫到 $A$ 的距离为 $x\\left(t\\right)$。\n\n由于绳均匀伸长，绳上距 $A$ 为 $x$ 的点本身的速度为 $\\dfrac{x}{L\\left(t\\right)}V$（越靠 $B$ 越快）。小虫相对绳以 $u$ 爬行，故\n\n$$\\frac{\\mathrm{d}x}{\\mathrm{d}t}=u+\\frac{x}{L+Vt}V.$$\n\n令**相对位置** $\\xi=\\dfrac{x}{L\\left(t\\right)}$（$\\xi=1$ 即到达 $B$ 端），则\n\n$$\\frac{\\mathrm{d}\\xi}{\\mathrm{d}t}=\\frac{1}{L}\\frac{\\mathrm{d}x}{\\mathrm{d}t}-\\frac{x}{L^{2}}\\frac{\\mathrm{d}L}{\\mathrm{d}t}\n=\\frac{u+\\xi V}{L}-\\frac{\\xi V}{L}=\\frac{u}{L+Vt}.$$\n\n这个方程里 $V$ 完全消失——**在\"绳的分数坐标\"里，小虫只是以\"每单位时间 $u/L\\left(t\\right)$ 的分数长度\"匀速前进**。积分：\n\n$$\\xi\\left(t\\right)=\\int_{0}^{t}\\frac{u\\,\\mathrm{d}t'}{L+Vt'}=\\frac{u}{V}\\ln\\left(1+\\frac{Vt}{L}\\right).$$\n\n令 $\\xi=1$：\n\n$$1=\\frac{u}{V}\\ln\\left(1+\\frac{VT}{L}\\right)\\ \\Longrightarrow\\ \\boxed{T=\\frac{L}{V}\\left(\\mathrm{e}^{V/u}-1\\right)}.$$\n\n**检验与讨论**：\n- $V\\to0$（绳不伸长）时 $\\mathrm{e}^{V/u}-1\\approx\\dfrac{V}{u}$，得 $T\\to\\dfrac{L}{u}$，正确；\n- $V$ 越大，$T$ 按指数增长——绳伸长得快，小虫要爬的\"新绳\"越来越多，$V/u$ 稍大就几乎永远爬不到头；\n- 与\"蚂蚁在橡皮筋上爬行\"是同一模型，$T$ 与绳的伸长方式无关（只要均匀伸长）。\n\n**易错点**：不能用 $x=ut$（那是对地速度恒定）；也不能用 $L\\left(T\\right)=uT$（到达时绳已伸长到 $L+VT$，小虫走的路程并不是这个）。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "相对运动",
+    "变长度坐标",
+    "微分方程"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题1-28"
+  },
+  "subject": "physics"
+ }
+]
