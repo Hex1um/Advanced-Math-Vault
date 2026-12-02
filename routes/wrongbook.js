@@ -10,6 +10,7 @@
 'use strict';
 
 const tagTax = require('../tag-taxonomy');
+const errcause = require('../lib/errcause');
 
 module.exports = function registerWrongbookRoutes(router, ctx) {
   const { send, fail, readBody, clientIp, parseCookies, isHttps } = ctx.http;
@@ -119,6 +120,11 @@ module.exports = function registerWrongbookRoutes(router, ctx) {
         overdueDays: fsrs.overdueDays(v, Date.now()),
         note: v.note || '',
         lastResult: v.lastResult || '',
+        lastCause: v.lastCause || '',
+        lastCauseLabel: errcause.labelOf(v.lastCause),
+        causes: Array.isArray(v.causes) ? v.causes.slice(-3).map((c) => ({
+          cause: c.cause, label: errcause.labelOf(c.cause), note: c.note || '', at: c.at || ''
+        })) : [],
         due: (v.nextReviewAt || 0) <= Date.now(),
         best: (user.best[code] || {}).score || v.score,
         solved: !!(user.solved[code] && user.solved[code].done),
@@ -161,6 +167,29 @@ module.exports = function registerWrongbookRoutes(router, ctx) {
     return send(res, 200, {
       ok: true, code: code, existed: existed, total: Object.keys(user.wrong).length
     });
+  }
+
+  /* ---- 补记错因：结构化字段，进错因统计，不动复习排期 ---- */
+  const causeMatch = pathname.match(/^\/api\/wrongbook\/([A-Za-z0-9-]+)\/cause$/);
+  if (causeMatch && method === 'POST') {
+    if (!user) return fail(res, 401, '请先登录');
+    const code = causeMatch[1].toUpperCase();
+    const card = user.wrong && user.wrong[code];
+    if (!card) return fail(res, 404, '这道题不在你的错题本里');
+    const body = await readBody(req);
+    const cause = errcause.normalizeCause(body.cause);
+    if (!cause) return fail(res, 400, '不认识的错因');
+    const note = String(body.note == null ? '' : body.note).trim().slice(0, 200);
+    card.causes = Array.isArray(card.causes) ? card.causes : [];
+    card.causes.push({ cause: cause, note: note, at: new Date().toISOString() });
+    card.causes = card.causes.slice(-10);
+    card.lastCause = cause;
+    user.errLog = Array.isArray(user.errLog) ? user.errLog : [];
+    user.errLog.push({ code: code, cause: cause, note: note, at: new Date().toISOString(), score: card.score || null });
+    if (user.errLog.length > 300) user.errLog = user.errLog.slice(-300);
+    logActivity(user, '给 ' + code + ' 记了错因：' + errcause.labelOf(cause), code);
+    saveDb();
+    return send(res, 200, { ok: true, code: code, cause: cause, label: errcause.labelOf(cause) });
   }
 
   /* ---- 错题个人备注：只改备注，不影响复习排期 ---- */

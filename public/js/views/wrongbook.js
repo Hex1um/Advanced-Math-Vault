@@ -30,8 +30,21 @@
     return days > 0 ? days + ' 天后' : '今天到期';
   }
 
+  /* 错因分类：和后端 lib/errcause.js 一一对应。放常量而不是每次拉接口，
+     是因为错题本可能在离线兜底包里渲染（那时没有接口）。 */
+  const CAUSES = [
+    ['concept', '概念不清'], ['strategy', '没思路'], ['method', '方法选错'], ['formula', '公式记错'],
+    ['calc', '计算失误'], ['sign', '符号错'], ['reading', '审题偏差'], ['step', '步骤不严']
+  ];
+
   function noteBox(x) {
     return '<div class="wrong-note" data-note-for="' + x.code + '">'
+      + '<select class="control" data-causepick="' + x.code + '" style="max-width:130px">'
+      + '<option value="">记错因…</option>'
+      + CAUSES.map(function (c) {
+        return '<option value="' + c[0] + '"' + (x.lastCause === c[0] ? ' selected' : '') + '>' + c[1] + '</option>';
+      }).join('')
+      + '</select>'
       + '<input class="control" data-noteinput="' + x.code + '" maxlength="200" placeholder="记一句错因（例如：换元后忘了回代）" value="' + window.Md.esc(x.note || '') + '" />'
       + '<button class="chip" data-savenote="' + x.code + '">保存</button>'
       + '</div>';
@@ -91,8 +104,12 @@
         const input = document.querySelector('[data-noteinput="' + code + '"]');
         const note = input ? input.value.trim() : '';
         saveBtn.disabled = true;
-        window.API.post('/api/wrongbook/' + code + '/note', { note: note }).then(function () {
-          window.UI.toast(note ? '备注已保存' : '备注已清空', 'ok');
+        const pick = document.querySelector('[data-causepick="' + code + '"]');
+        const cause = pick ? pick.value : '';
+        const jobs = [window.API.post('/api/wrongbook/' + code + '/note', { note: note })];
+        if (cause) jobs.push(window.API.post('/api/wrongbook/' + code + '/cause', { cause: cause, note: note }));
+        Promise.all(jobs).then(function () {
+          window.UI.toast(cause ? '备注与错因已保存' : (note ? '备注已保存' : '备注已清空'), 'ok');
         }).catch(function (e) {
           window.UI.toast(window.API.describe ? window.API.describe(e) : e.message, 'err');
         }).finally(function () {
@@ -240,7 +257,9 @@
               + '<div class="pmain"><div class="pexcerpt"><a href="#/problem/' + x.code + '">' + window.Md.inlineTex(x.excerpt) + '</a></div>'
               + '<div class="tags">' + (x.tags || []).map(function (t) { return '<span class="tag">' + window.Md.esc(t) + '</span>'; }).join('')
               + '<span class="tag gold">难度 ' + x.difficulty + '</span>'
-              + '<span class="tag">' + (x.state === 'relearning' ? '重学中' : x.state === 'learning' ? '学习中' : x.state === 'review' ? '复习中' : '新错题') + '</span></div>'
+              + '<span class="tag">' + (x.state === 'relearning' ? '重学中' : x.state === 'learning' ? '学习中' : x.state === 'review' ? '复习中' : '新错题') + '</span>'
+              + (x.lastCauseLabel ? '<span class="tag" style="border-color:rgba(240,160,80,.5);color:#f0a050">错因 · ' + window.Md.esc(x.lastCauseLabel) + '</span>' : '')
+              + '</div>'
               + noteBox(x)
               + '</div>'
               + '<div class="pdiff"><span class="rate">' + (x.myScore === null ? '—' : x.myScore + ' 分') + '</span>'

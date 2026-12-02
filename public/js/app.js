@@ -34,12 +34,13 @@
     if (seg[0] === 'sprint') return { name: 'sprint', params: params, nav: 'sprint' };
     if (seg[0] === 'forum' && seg[1]) return { name: 'post', params: Object.assign({ id: seg[1] }, params), nav: 'forum' };
     if (seg[0] === 'forum') return { name: 'forum', params: params, nav: 'forum' };
-    if (seg[0] === 'generate') return { name: 'generate', params: params, nav: 'generate' };
-    if (seg[0] === 'wrong') return { name: 'wrongbook', params: params, nav: 'wrong' };
+    /* v4.0.1：AI 出题 / 错题本 / 分析 三页并入导师，旧链接一律重定向到对应标签 */
+    if (seg[0] === 'generate') return { name: 'tutor', params: Object.assign({ tab: 'generate' }, params), nav: 'tutor' };
+    if (seg[0] === 'wrong') return { name: 'tutor', params: Object.assign({ tab: 'wrong' }, params), nav: 'tutor' };
     if (seg[0] === 'paper') return { name: 'paper', params: params, nav: 'paper' };
     if (seg[0] === 'exam') return { name: 'exam', params: params, nav: 'paper' };
     if (seg[0] === 'submit') return { name: 'submit', params: params, nav: 'submit' };
-    if (seg[0] === 'analytics') return { name: 'analytics', params: params, nav: 'analytics' };
+    if (seg[0] === 'analytics') return { name: 'tutor', params: Object.assign({ tab: 'analysis' }, params), nav: 'tutor' };
     if (seg[0] === 'tutor') return { name: 'tutor', params: params, nav: 'tutor' };
     /* 题单功能已下线（2026-11-27）：旧链接统一回题库，不留死页 */
     if (seg[0] === 'collections') return { name: 'library', params: params, nav: 'problems' };

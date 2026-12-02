@@ -18,6 +18,7 @@
 'use strict';
 
 const tagTax = require('../tag-taxonomy');
+const errcause = require('../lib/errcause');
 
 const DAY = 86400000;
 
@@ -149,11 +150,19 @@ module.exports = function registerTutorRoutes(router, ctx) {
       const wrong = user.wrong || {};
       const due = Object.values(wrong).filter((c) => (c.nextReviewAt || 0) <= Date.now()).length;
       const acc = recentAccuracy(db, user);
+      const since30 = Date.now() - 30 * DAY;
+      const recentErr = (user.errLog || []).filter((e) => Date.parse(e.at || '') >= since30);
       return send(res, 200, {
         ok: true,
         wrong: { total: Object.keys(wrong).length, due: due },
         recent: acc,
         weak: weakPoints(db, user, 6),
+        causes: {
+          taxonomy: errcause.CAUSES,
+          mine: errcause.tally(recentErr),
+          total: recentErr.length,
+          window: '近 30 天'
+        },
         packs: packProgress(ctx.sprint, user),
         exp: user.exp || 0,
         level: levelOf ? levelOf(user.exp || 0).name : ''
@@ -170,6 +179,9 @@ module.exports = function registerTutorRoutes(router, ctx) {
       const weak = weakPoints(db, user, 3);
       const acc = recentAccuracy(db, user);
 
+      const since30p = Date.now() - 30 * DAY;
+      const errTop = errcause.tally((user.errLog || []).filter((e) => Date.parse(e.at || '') >= since30p))[0] || null;
+
       const steps = [];
       if (dueCodes.length) {
         steps.push({
@@ -185,14 +197,16 @@ module.exports = function registerTutorRoutes(router, ctx) {
         steps.push({
           kind: 'teach',
           title: '讲清「' + w.tag + '」',
-          why: '近 30 天你在这一类上错 ' + (w.wrong + w.low) + ' 次，是最该补的一环。',
+          why: '近 30 天你在这一类上错 ' + (w.wrong + w.low) + ' 次，是最该补的一环。'
+            + (errTop ? '你最近的错因多是「' + errTop.label + '」，讲解会按这个来。' : ''),
           tag: w.tag,
           minutes: 10
         });
         steps.push({
           kind: 'drill',
           title: '练 4 道「' + w.tag + '」',
-          why: '刚讲完就练，趁热把方法用起来；题面会换，逼你判断该用哪一招。',
+          why: '刚讲完就练，趁热把方法用起来；题面会换，逼你判断该用哪一招。'
+            + (errTop && errTop.advice ? '（' + errTop.advice + '）' : ''),
           tag: w.tag,
           count: 4,
           minutes: Math.max(10, minutes - 25)
@@ -292,6 +306,9 @@ module.exports = function registerTutorRoutes(router, ctx) {
       if (!p) return fail(res, 404, '题目不存在');
       const score = Math.max(0, Math.min(100, Number(body.score) || 0));
       const verdict = score >= 85 ? 'correct' : (score >= 50 ? 'partial' : 'wrong');
+      /* 错因：结构化字段。做对了也可以记（比如「第三问卡在符号」），但不进错因统计 */
+      const cause = errcause.normalizeCause(body.cause);
+      const causeNote = String(body.causeNote || body.note || '').slice(0, 200);
 
       db.submissions = db.submissions || [];
       db.submissions.push({
@@ -301,10 +318,12 @@ module.exports = function registerTutorRoutes(router, ctx) {
         name: user.name,
         at: new Date().toISOString(),
         mode: 'tutor',
-        process: String(body.note || '').slice(0, 500),
+        process: String(body.process || body.note || '').slice(0, 500),
         hasImage: false,
         score: score,
         verdict: verdict,
+        cause: cause || '',
+        causeNote: causeNote,
         comment: '导师模式下记录的自评'
       });
       if (db.submissions.length > 5000) db.submissions = db.submissions.slice(-5000);
@@ -315,16 +334,28 @@ module.exports = function registerTutorRoutes(router, ctx) {
       const prev = user.best[code];
       if (!prev || score > (prev.score || 0)) user.best[code] = { score: score, at: new Date().toISOString() };
 
+      /* 错因统计：只统计「没做对」的记录，避免把状态良好的练习也算成毛病 */
+      if (cause && score < 85) {
+        user.errLog = Array.isArray(user.errLog) ? user.errLog : [];
+        user.errLog.push({ code: code, cause: cause, note: causeNote, at: new Date().toISOString(), score: score });
+        if (user.errLog.length > 300) user.errLog = user.errLog.slice(-300);
+      }
+
       let graduated = false;
       if (score < 60) {
         user.wrong = user.wrong || {};
+        const hist = (user.wrong[code] && user.wrong[code].causes) || [];
+        if (cause) hist.push({ cause: cause, note: causeNote, at: new Date().toISOString() });
         if (!user.wrong[code]) {
           user.wrong[code] = Object.assign({}, fsrs.emptyCard(Date.now()), {
-            at: new Date().toISOString(), score: score, tries: 1, nextReviewAt: Date.now()
+            at: new Date().toISOString(), score: score, tries: 1, nextReviewAt: Date.now(),
+            causes: hist.slice(-10), lastCause: cause || ''
           });
         } else {
           user.wrong[code].score = score;
           user.wrong[code].tries = (user.wrong[code].tries || 0) + 1;
+          user.wrong[code].causes = hist.slice(-10);
+          user.wrong[code].lastCause = cause || user.wrong[code].lastCause || '';
         }
       } else if (user.wrong && user.wrong[code]) {
         /* 做对了：推下一次复习；间隔够长就出本 */
@@ -335,6 +366,13 @@ module.exports = function registerTutorRoutes(router, ctx) {
       logActivity(user, '导师模式练了 ' + code + '（' + score + ' 分）', code);
       saveDb();
       return send(res, 200, { ok: true, code: code, score: score, verdict: verdict, graduated: graduated });
+    }
+
+    /* ---- 错因分类表（前端渲染选项用，不需要登录） ---- */
+    if (pathname === '/api/tutor/causes' && method === 'GET') {
+      const since = Date.now() - 30 * DAY;
+      const mine = user ? errcause.tally((user.errLog || []).filter((e) => Date.parse(e.at || '') >= since)) : [];
+      return send(res, 200, { ok: true, taxonomy: errcause.CAUSES, mine: mine });
     }
 
     return false;
