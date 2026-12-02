@@ -1,0 +1,134 @@
+[
+ {
+  "title": "航天器能在星球着陆的最大瞄准距离",
+  "statement": "一不带动力的航天器质量为 $m_{0}$，自远方以速度 $v_{0}$ 射向某星球。星球质量为 $M$、半径为 $R$。设 $b$ 为星球中心到航天器初速度方向线的垂直距离（瞄准距离）。求 $b$ 的最大值为多大时，航天器能在星球上着陆（不计大气阻力）。",
+  "mainTag": "力学",
+  "tags": [
+   "万有引力与天体运动"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题2-47",
+  "hints": [
+   "有心力场：角动量守恒 $v_{0}b=v_{p}r_{p}$，机械能守恒 $\\tfrac12v_{0}^{2}=\\tfrac12v_{p}^{2}-\\dfrac{GM}{r_{p}}$。",
+   "着陆条件是最近距离 $r_{p}\\le R$，临界时取等号。"
+  ],
+  "answer": "b_{\\max}=R\\sqrt{1+\\frac{2GM}{Rv_{0}^{2}}}",
+  "solution": "航天器在引力场中只受有心力，角动量与机械能都守恒。设到达最近点（近星点）时距离为 $r_{p}$、速率为 $v_{p}$。\n\n**角动量**：\n\n$$m_{0}v_{0}b=m_{0}v_{p}r_{p}\\ \\Longrightarrow\\ v_{p}=\\frac{v_{0}b}{r_{p}}.$$\n\n**机械能**（无穷远处势能为零）：\n\n$$\\frac12v_{0}^{2}=\\frac12v_{p}^{2}-\\frac{GM}{r_{p}}.$$\n\n代入 $v_{p}$：\n\n$$\\frac12v_{0}^{2}=\\frac12\\frac{v_{0}^{2}b^{2}}{r_{p}^{2}}-\\frac{GM}{r_{p}}\n\\ \\Longrightarrow\\ b^{2}=r_{p}^{2}\\left(1+\\frac{2GM}{r_{p}v_{0}^{2}}\\right).$$\n\n**着陆条件** $r_{p}\\le R$：由上式 $b$ 随 $r_{p}$ 单调增，临界情况是 $r_{p}=R$：\n\n$$\\boxed{b_{\\max}=R\\sqrt{1+\\frac{2GM}{Rv_{0}^{2}}}}.$$\n\n**检验**：$v_{0}\\to\\infty$ 时 $b_{\\max}\\to R$（直线飞行，只需打中星球的圆盘）；$v_{0}\\to0$ 时 $b_{\\max}\\to\\infty$——再远的瞄准距离也会被引力吸下来，这正是引力聚焦的经典结论。\n\n**易错点**：不能用\"能量守恒 + 到表面时速度为零\"来算——那不是最近点条件；最近点的标志是**径向速度为零**，必须靠角动量守恒定 $v_{p}$。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "角动量守恒",
+    "机械能守恒",
+    "有效势"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题2-47"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "空气中两球的相对运动与相遇时间",
+  "statement": "质量同为 $m$ 的两个小球，在空气中以速率 $u$ 运动时所受阻力大小为 $f=\\alpha mu$，其中 $\\alpha$ 为常量；两球位于同一竖直线上，球 1 在球 2 上方 $h$ 处，球 2 离地足够高。自由释放球 1 的同时，以初速度 $v_{0}$ 竖直向上抛出球 2。求经过多长时间 $t_{0}$ 两球相遇。",
+  "mainTag": "力学",
+  "tags": [
+   "牛顿定律与非惯性系"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "舒幼生《力学（物理类）》 习题2-26",
+  "hints": [
+   "阻力 $f=\\alpha mu$ 意味着单位质量的阻力加速度为 $-\\alpha\\vec{v}$，与速率成正比。",
+   "看**相对运动**：相对加速度 $\\vec{a}_{\\text{rel}}=-\\alpha\\vec{v}_{\\text{rel}}$，重力相消。"
+  ],
+  "answer": "t_{0}=-\\frac{1}{\\alpha}\\ln\\left(1-\\frac{\\alpha h}{v_{0}}\\right)",
+  "solution": "两球质量相同、重力加速度相同，各自受阻力 $\\alpha m\\vec{v}$，故加速度\n\n$$\\vec{a}=-\\alpha\\vec{v}-g\\hat{y}.$$\n\n相减得**相对加速度**\n\n$$\\vec{a}_{12}=\\vec{a}_{1}-\\vec{a}_{2}=-\\alpha\\left(\\vec{v}_{1}-\\vec{v}_{2}\\right)=-\\alpha\\vec{v}_{12},$$\n\n重力被完全消掉——这是本题的关键。\n\n取球 1 相对球 2 的位移为 $y$（向上为正），初始 $y\\left(0\\right)=h$、$v_{12}\\left(0\\right)=0-v_{0}=-v_{0}$。解\n\n$$\\frac{\\mathrm{d}v_{12}}{\\mathrm{d}t}=-\\alpha v_{12}\\ \\Longrightarrow\\ v_{12}=-v_{0}\\mathrm{e}^{-\\alpha t},$$\n\n$$y=h+\\int_{0}^{t}\\left(-v_{0}\\mathrm{e}^{-\\alpha t'}\\right)\\mathrm{d}t'=h-\\frac{v_{0}}{\\alpha}\\left(1-\\mathrm{e}^{-\\alpha t}\\right).$$\n\n相遇即 $y=0$：\n\n$$\\mathrm{e}^{-\\alpha t_{0}}=1-\\frac{\\alpha h}{v_{0}}\\ \\Longrightarrow\\ \\boxed{t_{0}=-\\frac{1}{\\alpha}\\ln\\left(1-\\frac{\\alpha h}{v_{0}}\\right)}.$$\n\n**讨论**：\n- 要求 $\\alpha h<v_{0}$，否则相对速度衰减太快，两球永远不能相遇（$t_{0}\\to\\infty$）；\n- $\\alpha\\to0$（无阻力）时用 $\\ln\\left(1-x\\right)\\approx-x$ 得 $t_{0}\\to h/v_{0}$，即\"初速 $v_{0}$ 匀速接近\"的经典结果；\n- 本题**不需要**知道两球各自的绝对运动——相对运动把重力消掉后是一阶线性方程，这是\"两体受同样形式的力\"问题的通用技巧。\n\n**易错点**：只有**相对**加速度才不含重力；若错误地用绝对运动分别积分，会陷入两个耦合的非线性方程。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "相对运动",
+    "线性阻力",
+    "微分方程"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题2-26"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "绕端点旋转的匀质细杆内的张力分布",
+  "statement": "质量 $m$、长 $l$ 的匀质细杆 $OA$，在光滑水平面上绕其固定端 $O$ 以恒定角速度 $\\omega$ 旋转。以 $O$ 为原点、沿 $OA$ 方向建立 $x$ 轴。求杆内张力 $T$ 随 $x$ 的分布函数。",
+  "mainTag": "力学",
+  "tags": [
+   "刚体定轴转动"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "舒幼生《力学（物理类）》 习题2-3",
+  "hints": [
+   "取 $x$ 到 $l$ 这一段为研究对象，其质心在 $\\dfrac{x+l}{2}$。",
+   "这段的向心力由 $x$ 处截面张力提供：$T\\left(x\\right)=m_{\\text{段}}\\omega^{2}r_{c}$。"
+  ],
+  "answer": "T\\left(x\\right)=\\frac{m\\omega^{2}}{2l}\\left(l^{2}-x^{2}\\right)",
+  "solution": "取 $x$ 到 $l$ 的一段（外侧部分）为研究对象。该段质量\n\n$$m_{\\text{段}}=m\\frac{l-x}{l},$$\n\n质心到轴的距离 $r_{c}=\\dfrac{x+l}{2}$。这段做匀速圆周运动，向心力全部由 $x$ 处截面上的张力提供（自由端 $x=l$ 处张力为零）：\n\n$$T\\left(x\\right)=m_{\\text{段}}\\omega^{2}r_{c}=m\\frac{l-x}{l}\\omega^{2}\\cdot\\frac{x+l}{2}=\\frac{m\\omega^{2}}{2l}\\left(l^{2}-x^{2}\\right).$$\n\n**检验**：\n- $x=l$（自由端）时 $T=0$，符合；\n- $x=0$（转轴处）时 $T=\\tfrac12m\\omega^{2}l$，正好等于整根杆所需向心力 $\\displaystyle\\int_{0}^{l}\\frac{m}{l}\\omega^{2}x\\,\\mathrm{d}x=\\tfrac12m\\omega^{2}l$；\n- 张力沿杆按抛物线分布，最大在转轴处。\n\n**易错点**：不能取 $0$ 到 $x$ 的**内侧**段（那段还受转轴的未知约束力）；取外侧段才能只含一个未知量。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "向心力",
+    "微元法"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题2-3"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "兄弟推车游戏：恰好追不上时的三者速度与质量关系",
+  "statement": "在水平冰面上兄弟俩做推车游戏：哥哥质量 $m_{1}$、弟弟质量 $m_{2}$、小车质量 $m$。开始时哥哥与小车静止在同一地点，弟弟静止在另一地点。哥哥将小车朝弟弟推去，小车推出后相对哥哥的速度大小为 $u$；弟弟接到小车后又把小车推向哥哥，推出后相对弟弟的速度大小仍为 $u$；如此反复，冰面光滑且足够大。（1）若某次弟弟推出的小车恰好追不上哥哥，求三者各自的速率；（2）若无论 $u$ 取什么非零值，弟弟第一次推出的小车都恰好追不上哥哥，求 $m_{1}$、$m_{2}$、$m$ 之间需满足的关系。",
+  "mainTag": "力学",
+  "tags": [
+   "动量与碰撞"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "舒幼生《力学（物理类）》 习题3-19",
+  "hints": [
+   "哥哥推车：$m_{1}v_{1}+mv_{c}=0$，且 $v_{c}-v_{1}=u$。",
+   "弟弟接车是完全非弹性过程，再推车时再用「相对速度 $u$ + 动量守恒」。",
+   "「恰好追不上」即小车与哥哥速度等大反向。"
+  ],
+  "answer": "（1）v_{\\text{哥}}=v_{\\text{车}}=\\frac{m_{1}u}{m_{1}+m},\\ v_{\\text{弟}}=\\frac{mu\\left(2m_{1}+m\\right)}{\\left(m_{1}+m\\right)\\left(m_{2}+m\\right)}；（2）m_{1}=\\frac{m^{2}}{m_{2}-m}",
+  "solution": "取 $+x$ 由哥哥指向弟弟。\n\n**第一步：哥哥推车**。设车速度 $v_{c}$、哥哥速度 $v_{1}$，相对速度 $v_{c}-v_{1}=u$，动量守恒：\n\n$$m_{1}v_{1}+mv_{c}=0\\ \\Longrightarrow\\ v_{1}=-\\frac{mu}{m_{1}+m},\\qquad v_{c}=\\frac{m_{1}u}{m_{1}+m}.$$\n\n**第二步：弟弟接车**（完全非弹性）：\n\n$$mv_{c}=\\left(m_{2}+m\\right)v_{2}'\\ \\Longrightarrow\\ v_{2}'=\\frac{mm_{1}u}{\\left(m_{1}+m\\right)\\left(m_{2}+m\\right)}.$$\n\n**第三步：弟弟推车**。设推出后车速度 $v_{c}'$、弟弟速度 $v_{2}$，相对速度 $v_{c}'-v_{2}=-u$，动量守恒：\n\n$$\\left(m_{2}+m\\right)v_{2}'=mv_{c}'+m_{2}v_{2},\\qquad v_{c}'=v_{2}-u.$$\n\n解得\n\n$$v_{2}=\\frac{mu\\left(2m_{1}+m\\right)}{\\left(m_{1}+m\\right)\\left(m_{2}+m\\right)},\\qquad\nv_{c}'=v_{2}-u=-u\\left[1-\\frac{m\\left(2m_{1}+m\\right)}{\\left(m_{1}+m\\right)\\left(m_{2}+m\\right)}\\right].$$\n\n**（1）恰好追不上**：小车与哥哥都沿 $-x$ 方向运动，两者速度等大时刚好追不上：\n\n$$\\left|v_{c}'\\right|=\\frac{m_{1}u}{m_{1}+m}.$$\n\n故三者速率为\n\n$$v_{\\text{哥}}=v_{\\text{车}}=\\frac{m_{1}u}{m_{1}+m},\\qquad\nv_{\\text{弟}}=\\frac{mu\\left(2m_{1}+m\\right)}{\\left(m_{1}+m\\right)\\left(m_{2}+m\\right)}.$$\n\n**（2）对任意 $u$ 都成立**：上式两边都含 $u$，约去后\n\n$$1-\\frac{m\\left(2m_{1}+m\\right)}{\\left(m_{1}+m\\right)\\left(m_{2}+m\\right)}=\\frac{m_{1}}{m_{1}+m}\n\\ \\Longrightarrow\\ m_{1}\\left(m_{2}-m\\right)=m^{2},$$\n\n$$\\boxed{m_{1}=\\frac{m^{2}}{m_{2}-m}}\\quad\\left(m_{2}>m\\right).$$\n\n**说明**：$m_{2}>m$ 是必需的——弟弟太轻时，推车后自己会被反冲得很快，\"推出去的车追不上哥哥\"这种情况反而不会出现。\n\n**易错点**：每一步都要用当时的动量与相对速度条件，不能把全程当成一次碰撞；「恰好追不上」是速度相等，不是位置相等。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "动量守恒",
+    "相对速度",
+    "完全非弹性碰撞"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题3-19"
+  },
+  "subject": "physics"
+ }
+]

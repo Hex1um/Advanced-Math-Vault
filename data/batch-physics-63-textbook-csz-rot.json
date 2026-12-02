@@ -1,0 +1,229 @@
+[
+ {
+  "title": "用弹簧压缩量测子弹速度（含摩擦）",
+  "statement": "一种测定子弹速度的方法：子弹水平射入一端固定在弹簧上的木块内，由弹簧被压缩的距离求出子弹速度。已知子弹质量 $m=0.02\\ \\mathrm{kg}$，木块质量 $M=8.98\\ \\mathrm{kg}$，弹簧劲度系数 $k=100\\ \\mathrm{N/m}$，子弹射入木块后弹簧被压缩 $x=10\\ \\mathrm{cm}$，木块与平面间的动摩擦因数为 $\\mu=0.2$。求子弹的速度（取 $g=9.8\\ \\mathrm{m/s^{2}}$）。",
+  "mainTag": "力学",
+  "tags": [
+   "动量与碰撞"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题2-26",
+  "hints": [
+   "射入瞬间动量守恒：$mv=\\left(M+m\\right)V$。",
+   "压缩过程用功能原理：$\\tfrac12\\left(M+m\\right)V^{2}=\\tfrac12kx^{2}+\\mu\\left(M+m\\right)gx$。"
+  ],
+  "answer": "v\\approx3.2\\times10^{2}\\ \\mathrm{m/s}",
+  "solution": "**射入瞬间**（时间极短，弹簧与摩擦来不及起作用，动量守恒）：\n\n$$mv=\\left(M+m\\right)V\\ \\Longrightarrow\\ V=\\frac{m}{M+m}v.$$\n\n**压缩过程**：碰后系统的动能一部分变成弹簧的弹性势能，一部分被摩擦消耗：\n\n$$\\frac12\\left(M+m\\right)V^{2}=\\frac12kx^{2}+\\mu\\left(M+m\\right)gx.$$\n\n两边除以 $\\left(M+m\\right)$：\n\n$$V^{2}=\\frac{kx^{2}}{M+m}+2\\mu gx=\\frac{100\\times0.10^{2}}{9.00}+2\\times0.2\\times9.8\\times0.10=0.111+0.392=0.503,$$\n\n$$V=0.71\\ \\mathrm{m/s}.$$\n\n于是\n\n$$v=\\frac{M+m}{m}V=\\frac{9.00}{0.02}\\times0.71=3.2\\times10^{2}\\ \\mathrm{m/s}.$$\n\n**注意**：若忽略摩擦，$V^{2}=kx^{2}/\\left(M+m\\right)=0.111$，$V=0.33\\ \\mathrm{m/s}$，$v\\approx1.5\\times10^{2}\\ \\mathrm{m/s}$——摩擦使答案翻了一倍多，不能略。\n\n**易错点**：摩擦做功的位移就是压缩量 $x$（木块从开始压缩到停止移动 $x$），不是别的；动能要用 $\\left(M+m\\right)$（子弹留在木块内）。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "m/s",
+   "methods": [
+    "动量守恒",
+    "功能原理",
+    "摩擦生热"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题2-26"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "挖去两个圆孔的圆盘对中心轴的转动惯量",
+  "statement": "在质量为 $m$、半径为 $R$ 的匀质圆盘上，挖去两个半径均为 $r$ 的圆孔，两孔心都在半径的中点（距盘心 $R/2$ 处）。求剩余部分对过盘心且垂直于盘面的轴的转动惯量。",
+  "mainTag": "力学",
+  "tags": [
+   "刚体定轴转动"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题3-9",
+  "hints": [
+   "补偿法（负质量法）：剩余部分的 $I$ = 完整圆盘 $I$ − 两个小圆盘各自对**同一轴**的 $I$。",
+   "每个小圆盘质量 $m_{h}=m\\dfrac{r^{2}}{R^{2}}$，对自身中心轴 $\\tfrac12m_{h}r^{2}$，再用平行轴定理加 $m_{h}\\left(\\dfrac{R}{2}\\right)^{2}$。"
+  ],
+  "answer": "I=\\frac12mR^{2}-\\frac12mr^{2}-\\frac{mr^{4}}{R^{2}}",
+  "solution": "**补偿法**：把挖去的部分看作\"负质量\"，剩余部分的转动惯量等于完整圆盘减去两个小圆盘对同一轴的转动惯量。\n\n**完整圆盘**：\n\n$$I_{0}=\\frac12mR^{2}.$$\n\n**每个小圆盘**：面积比等于质量比，\n\n$$m_{h}=m\\frac{\\pi r^{2}}{\\pi R^{2}}=m\\frac{r^{2}}{R^{2}}.$$\n\n它对自身中心轴 $\\tfrac12m_{h}r^{2}$，由平行轴定理（轴间距 $R/2$）：\n\n$$I_{h}=\\frac12m_{h}r^{2}+m_{h}\\left(\\frac{R}{2}\\right)^{2}=m_{h}\\left(\\frac{r^{2}}{2}+\\frac{R^{2}}{4}\\right).$$\n\n**剩余部分**：\n\n$$I=I_{0}-2I_{h}=\\frac12mR^{2}-2m\\frac{r^{2}}{R^{2}}\\left(\\frac{r^{2}}{2}+\\frac{R^{2}}{4}\\right)\n=\\frac12mR^{2}-\\frac{mr^{4}}{R^{2}}-\\frac12mr^{2},$$\n\n$$\\boxed{I=\\frac12m\\left(R^{2}-r^{2}\\right)-\\frac{mr^{4}}{R^{2}}}.$$\n\n**检验**：$r\\to0$ 时 $I\\to\\tfrac12mR^{2}$（完整圆盘），合格；$r=R/2$ 且两孔正好占满半径中点附近时结果仍为正，说明公式合理。\n\n**易错点**：小孔的质量是 $m r^{2}/R^{2}$（面积比），不是 $m$；平行轴定理里加的是 $m_{h}\\left(R/2\\right)^{2}$，不是 $m\\left(R/2\\right)^{2}$。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "转动惯量",
+    "补偿法",
+    "平行轴定理"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题3-9"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "冲床飞轮的转动动能与每次冲压做功",
+  "statement": "某冲床上飞轮的转动惯量为 $J=4.00\\times10^{2}\\ \\mathrm{kg\\cdot m^{2}}$。当它的转速达到 $30\\ \\mathrm{r/min}$ 时，它的转动动能是多少？每冲一次，转速降为 $10\\ \\mathrm{r/min}$，求每冲一次飞轮对外所做的功。",
+  "mainTag": "力学",
+  "tags": [
+   "刚体定轴转动"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题3-10",
+  "hints": [
+   "$E_{k}=\\tfrac12J\\omega^{2}$，$\\omega=2\\pi n/60$。",
+   "每次做功 $W=E_{k1}-E_{k2}$。"
+  ],
+  "answer": "E_{k1}=2.0\\times10^{3}\\ \\mathrm{J},\\qquad W=1.8\\times10^{3}\\ \\mathrm{J}",
+  "solution": "**角速度换算**：\n\n$$\\omega_{1}=2\\pi\\frac{30}{60}=\\pi=3.14\\ \\mathrm{rad/s},\\qquad \\omega_{2}=2\\pi\\frac{10}{60}=\\frac{\\pi}{3}=1.05\\ \\mathrm{rad/s}.$$\n\n**转动动能**：\n\n$$E_{k1}=\\frac12J\\omega_{1}^{2}=\\frac12\\times400\\times3.14^{2}=1.97\\times10^{3}\\ \\mathrm{J}\\approx2.0\\times10^{3}\\ \\mathrm{J},$$\n\n$$E_{k2}=\\frac12\\times400\\times1.05^{2}=2.2\\times10^{2}\\ \\mathrm{J}.$$\n\n**每次冲压做功**（飞轮动能的减少量）：\n\n$$W=E_{k1}-E_{k2}=1.97\\times10^{3}-2.2\\times10^{2}=1.75\\times10^{3}\\ \\mathrm{J}\\approx1.8\\times10^{3}\\ \\mathrm{J}.$$\n\n**说明**：飞轮的作用就是\"储能—瞬时释放\"，转速降到原来的 $\\dfrac13$，动能只剩 $\\dfrac19$，其余 $\\dfrac89$ 全部用于冲压。\n\n**易错点**：$\\mathrm{r/min}$ 换 $\\mathrm{rad/s}$ 要乘 $2\\pi/60$，漏掉 $2\\pi$ 会把动能算小 $39$ 倍；转动动能是 $\\tfrac12J\\omega^{2}$，与平动的 $\\tfrac12mv^{2}$ 类比。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "J",
+   "methods": [
+    "转动动能",
+    "功能原理"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题3-10"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "弹簧—轮子—重物系统：下落 40 cm 时的速率",
+  "statement": "弹簧的劲度系数 $k=2.0\\times10^{2}\\ \\mathrm{N/m}$，轮子的转动惯量为 $I=0.5\\ \\mathrm{kg\\cdot m^{2}}$、半径 $r=30\\ \\mathrm{cm}$，质量为 $m=60\\ \\mathrm{kg}$ 的物体由绕在轮上的绳悬挂。当物体从静止下落 $h=40\\ \\mathrm{cm}$ 时（开始时弹簧无伸长），其速率是多大？",
+  "mainTag": "力学",
+  "tags": [
+   "刚体平面平行运动"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题3-12",
+  "hints": [
+   "能量守恒：$mgh=\\tfrac12mv^{2}+\\tfrac12I\\omega^{2}+\\tfrac12kh^{2}$。",
+   "绳不打滑：$\\omega=v/r$。"
+  ],
+  "answer": "v\\approx2.6\\ \\mathrm{m/s}",
+  "solution": "物体下降 $h$ 时，重力势能减少 $mgh$，转化为物体动能、轮子转动动能与弹簧弹性势能：\n\n$$mgh=\\frac12mv^{2}+\\frac12I\\omega^{2}+\\frac12kh^{2}.$$\n\n绳与轮无相对滑动，$\\omega=\\dfrac{v}{r}$，故 $\\tfrac12I\\omega^{2}=\\tfrac12I\\dfrac{v^{2}}{r^{2}}$：\n\n$$mgh=\\frac12v^{2}\\left(m+\\frac{I}{r^{2}}\\right)+\\frac12kh^{2}.$$\n\n代入数据（$m+\\dfrac{I}{r^{2}}=60+\\dfrac{0.5}{0.09}=60+5.56=65.6\\ \\mathrm{kg}$）：\n\n$$60\\times9.8\\times0.40=\\frac12\\times65.6v^{2}+\\frac12\\times200\\times0.16,$$\n\n$$235=32.8v^{2}+16\\ \\Longrightarrow\\ v^{2}=\\frac{219}{32.8}=6.68,\\qquad v=2.6\\ \\mathrm{m/s}.$$\n\n**说明**：若轮子质量可略（$I=0$），$v^{2}=\\left(235-16\\right)/30=7.3$，$v=2.7\\ \\mathrm{m/s}$——轮子的转动惯量使下落速率只降了约 $4\\%$，但能量分配上它拿走了 $\\tfrac12\\times0.5\\times\\left(2.6/0.3\\right)^{2}=18.8\\ \\mathrm{J}$。\n\n**易错点**：弹簧伸长量等于物体下落距离 $h$（绳不可伸）；$\\omega=v/r$ 中的 $r$ 是**轮**半径 $0.30\\ \\mathrm{m}$，不要与弹簧混淆。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "m/s",
+   "methods": [
+    "机械能守恒",
+    "刚体定轴转动",
+    "约束关系"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题3-12"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "斜面—滑轮—弹簧系统：最远滑行距离与 1 m 处的速率",
+  "statement": "滑轮的转动惯量 $J=0.5\\ \\mathrm{kg\\cdot m^{2}}$、半径 $r=30\\ \\mathrm{cm}$，弹簧的劲度系数 $k=20\\ \\mathrm{N/m}$，重物质量 $m=2.0\\ \\mathrm{kg}$。斜面倾角 $37^{\\circ}$，系统从静止开始启动，开始时弹簧没有伸长，各处摩擦可忽略。问：（1）物体能沿斜面滑下多远？（2）当物体沿斜面滑下 $1.00\\ \\mathrm{m}$ 时，它的速率有多大（取 $g=9.8\\ \\mathrm{m/s^{2}}$，$\\sin37^{\\circ}=0.60$）？",
+  "mainTag": "力学",
+  "tags": [
+   "刚体定轴转动"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题3-13",
+  "hints": [
+   "能量：$mgs\\sin37^{\\circ}=\\tfrac12ks^{2}+\\tfrac12mv^{2}+\\tfrac12J\\dfrac{v^{2}}{r^{2}}$。",
+   "最远距离处 $v=0$，得 $s_{\\max}=\\dfrac{2mg\\sin37^{\\circ}}{k}$。"
+  ],
+  "answer": "s_{\\max}\\approx1.2\\ \\mathrm{m},\\qquad v\\left(1.00\\ \\mathrm{m}\\right)\\approx0.68\\ \\mathrm{m/s}",
+  "solution": "**（1）最远滑行距离**：滑到最远处速度为零，重力做功全部转为弹性势能：\n\n$$mgs_{\\max}\\sin37^{\\circ}=\\frac12ks_{\\max}^{2}\\ \\Longrightarrow\\ s_{\\max}=\\frac{2mg\\sin37^{\\circ}}{k}=\\frac{2\\times2.0\\times9.8\\times0.60}{20}=1.18\\ \\mathrm{m}\\approx1.2\\ \\mathrm{m}.$$\n\n**（2）滑下 $1.00\\ \\mathrm{m}$ 时的速率**：设速率为 $v$，轮子 $\\omega=v/r$，能量守恒：\n\n$$mgs\\sin37^{\\circ}=\\frac12ks^{2}+\\frac12v^{2}\\left(m+\\frac{J}{r^{2}}\\right).$$\n\n$$2.0\\times9.8\\times1.00\\times0.60=11.8\\ \\mathrm{J},\\qquad \\frac12ks^{2}=\\frac12\\times20\\times1=10.0\\ \\mathrm{J},$$\n\n剩余动能\n\n$$\\frac12v^{2}\\left(2.0+\\frac{0.5}{0.09}\\right)=\\frac12v^{2}\\times7.56=1.8\\ \\mathrm{J},$$\n\n$$v^{2}=\\frac{3.6}{7.56}=0.476,\\qquad v=0.69\\ \\mathrm{m/s}.$$\n\n**说明**：滑到 $1.18\\ \\mathrm{m}$ 处速度为零，随后弹簧把物体拉回，物体在斜面上做往复振动（平衡位置在 $s=\\dfrac{mg\\sin37^{\\circ}}{k}=0.59\\ \\mathrm{m}$，振幅 $0.59\\ \\mathrm{m}$）。\n\n**易错点**：$J/r^{2}=0.5/0.09=5.56\\ \\mathrm{kg}$ 是轮子的**等效质量**，必须与 $m$ 相加；弹簧势能用的是 $\\tfrac12ks^{2}$，$s$ 就是物体沿斜面的位移（绳不可伸）。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "机械能守恒",
+    "刚体定轴转动"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题3-13"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "圆锥体细槽内滑块下滑后的角速度与相对速度",
+  "statement": "一个高为 $h$、底面半径为 $R$ 的圆锥体可绕其固定的竖直对称轴自由转动，转动惯量为 $J_{0}$。在其表面沿母线有一条光滑细槽。开始时锥体以角速度 $\\omega_{0}$ 转动，此时将质量为 $m$ 的小滑块从槽顶（锥顶）无初速释放，使其在槽内下滑。求：（1）滑块滑到底边时圆锥体的角速度；（2）此时滑块相对圆锥体的速度。",
+  "mainTag": "力学",
+  "tags": [
+   "角动量守恒"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题3-14",
+  "hints": [
+   "槽光滑，滑块对锥体的作用力沿母线，无方位角分量 ⇒ 系统对竖直轴角动量守恒。",
+   "滑块对地速度 = 沿母线的相对速度 + 随锥体转动的方位速度 $\\omega R$，两者垂直。"
+  ],
+  "answer": "\\omega=\\frac{J_{0}\\omega_{0}}{J_{0}+mR^{2}},\\qquad v_{\\text{rel}}=\\sqrt{2gh+\\frac{J_{0}}{m}\\left(\\omega_{0}^{2}-\\omega^{2}\\right)-R^{2}\\omega^{2}}",
+  "solution": "**（1）角动量守恒**：槽光滑，滑块对锥体的力沿母线，对竖直轴没有力矩，故系统对竖直轴的角动量守恒。\n\n滑块在底边时到轴的距离为 $R$，其方位速度（随锥体一起转）为 $\\omega R$，方位角动量为 $mR^{2}\\omega$：\n\n$$J_{0}\\omega_{0}=J_{0}\\omega+mR^{2}\\omega\\ \\Longrightarrow\\ \\omega=\\frac{J_{0}\\omega_{0}}{J_{0}+mR^{2}}.$$\n\n**（2）相对速度**：滑块对地速度由两个**互相垂直**的分量合成——沿母线的 $v_{\\text{rel}}$ 与方位方向的 $\\omega R$，故 $v^{2}=v_{\\text{rel}}^{2}+\\omega^{2}R^{2}$。由机械能守恒：\n\n$$mgh+\\frac12J_{0}\\omega_{0}^{2}=\\frac12m\\left(v_{\\text{rel}}^{2}+\\omega^{2}R^{2}\\right)+\\frac12J_{0}\\omega^{2},$$\n\n$$\\boxed{v_{\\text{rel}}=\\sqrt{2gh+\\frac{J_{0}}{m}\\left(\\omega_{0}^{2}-\\omega^{2}\\right)-R^{2}\\omega^{2}}}.$$\n\n**检验**：$J_{0}\\to\\infty$（锥体固定）时 $\\omega\\to\\omega_{0}$ 且含 $J_{0}$ 的项相消，得 $v_{\\text{rel}}=\\sqrt{2gh-R^{2}\\omega_{0}^{2}}$——正是\"固定圆锥、槽随锥转动\"的经典结果（$\\omega_{0}$ 太大时无解，滑块被\"甩\"住滑不下去）。\n\n**易错点**：滑块的角动量只来自方位分量 $\\omega R$，沿母线的相对速度对竖直轴没有角动量；但**能量**里两部分速度都要算，不能只算 $v_{\\text{rel}}$。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "角动量守恒",
+    "机械能守恒"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题3-14"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "一对伞形齿轮啮合后的角速度",
+  "statement": "一对伞形齿轮 $A$ 和 $B$，其圆半径分别为 $r_{1}$ 和 $r_{2}$，对通过各自对称轴的转动惯量分别为 $J_{1}$ 和 $J_{2}$。开始时 $A$ 轮以角速度 $\\omega_{0}$ 转动，$B$ 轮静止，然后使两轮正交啮合。求啮合后两轮的角速度。",
+  "mainTag": "力学",
+  "tags": [
+   "刚体定轴转动"
+  ],
+  "kind": "计算题",
+  "thinking": 4,
+  "difficulty": 4,
+  "calc": 3,
+  "source": "程守洙《普通物理学》第7版 习题3-20",
+  "hints": [
+   "啮合处无相对滑动：$r_{1}\\omega_{1}=r_{2}\\omega_{2}$。",
+   "对每个轮用角动量定理：切向冲量 $P$ 满足 $Pr_{1}=J_{1}\\left(\\omega_{0}-\\omega_{1}\\right)$、$Pr_{2}=J_{2}\\omega_{2}$。"
+  ],
+  "answer": "\\omega_{1}=\\frac{J_{1}\\omega_{0}r_{2}^{2}}{J_{1}r_{2}^{2}+J_{2}r_{1}^{2}},\\qquad \\omega_{2}=\\frac{J_{1}\\omega_{0}r_{1}r_{2}}{J_{1}r_{2}^{2}+J_{2}r_{1}^{2}}",
+  "solution": "**约束**：啮合处两轮线速度相同，\n\n$$r_{1}\\omega_{1}=r_{2}\\omega_{2}\\ \\Longrightarrow\\ \\omega_{1}=\\frac{r_{2}}{r_{1}}\\omega_{2}.$$\n\n**冲量关系**：设啮合处切向冲量为 $P$（对 $A$ 是阻力、对 $B$ 是动力）：\n\n$$-Pr_{1}=J_{1}\\left(\\omega_{1}-\\omega_{0}\\right),\\qquad Pr_{2}=J_{2}\\omega_{2}.$$\n\n由上两式消去 $P$：\n\n$$\\frac{J_{1}\\left(\\omega_{0}-\\omega_{1}\\right)}{r_{1}}=\\frac{J_{2}\\omega_{2}}{r_{2}}.$$\n\n代入 $\\omega_{1}=\\dfrac{r_{2}}{r_{1}}\\omega_{2}$：\n\n$$\\frac{J_{1}}{r_{1}}\\left(\\omega_{0}-\\frac{r_{2}}{r_{1}}\\omega_{2}\\right)=\\frac{J_{2}\\omega_{2}}{r_{2}}\n\\ \\Longrightarrow\\ \\omega_{2}\\left(\\frac{J_{1}r_{2}}{r_{1}^{2}}+\\frac{J_{2}}{r_{2}}\\right)=\\frac{J_{1}\\omega_{0}}{r_{1}},$$\n\n$$\\omega_{2}=\\frac{J_{1}\\omega_{0}r_{1}r_{2}}{J_{1}r_{2}^{2}+J_{2}r_{1}^{2}},\\qquad\n\\omega_{1}=\\frac{r_{2}}{r_{1}}\\omega_{2}=\\frac{J_{1}\\omega_{0}r_{2}^{2}}{J_{1}r_{2}^{2}+J_{2}r_{1}^{2}}.$$\n\n**检验**：$J_{1}\\to\\infty$（主动轮惯性极大）时 $\\omega_{1}\\to\\omega_{0}$、$\\omega_{2}\\to\\omega_{0}r_{1}/r_{2}$，符合\"大轮带小轮、按半径比变速\"的直觉；若 $J_{2}\\to\\infty$，则 $\\omega_{2}\\to0$、$\\omega_{1}\\to0$——从动轮转不动，主动轮被\"刹死\"。\n\n**易错点**：**不能**对整个系统用角动量守恒（两轮轴向不同，啮合处有外部冲量矩）；要用\"切向冲量相等 + 线速度相同\"两条关系联立。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "角动量定理",
+    "啮合约束"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题3-20"
+  },
+  "subject": "physics"
+ }
+]
