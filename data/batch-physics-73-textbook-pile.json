@@ -1,0 +1,42 @@
+[
+ {
+  "title": "蒸汽打桩机：桩靠自重下沉、锤击一次的下沉量",
+  "statement": "大型蒸汽打桩机如图：铁塔高 $40\\ \\mathrm{m}$，锤的质量为 $10\\ \\mathrm{t}$。现将长 $38.5\\ \\mathrm{m}$ 的钢筋混凝土桩打入地层，桩的质量为 $24\\ \\mathrm{t}$，横截面是边长 $0.50\\ \\mathrm{m}$ 的正方形，桩侧面单位面积所受的泥土阻力为 $k=2.65\\times10^{4}\\ \\mathrm{N/m^{2}}$。（1）桩依靠自重能下沉多深？（2）桩稳定后把锤提高 $1\\ \\mathrm{m}$，让锤自由下落击桩，设锤与桩发生完全非弹性碰撞，一锤能打下多深？（3）当桩已下沉 $35\\ \\mathrm{m}$ 时，一锤又能打下多深？设此时锤击桩后要反跳 $5\\ \\mathrm{cm}$（取 $g=9.8\\ \\mathrm{m/s^{2}}$）。",
+  "mainTag": "力学",
+  "tags": [
+   "动量与碰撞"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "程守洙《普通物理学》第7版 习题2-31",
+  "hints": [
+   "桩侧面积 = 周长 × 入土深度，故阻力 $f=k\\cdot4a\\cdot h$（$a=0.50\\ \\mathrm{m}$，周长 $2.0\\ \\mathrm{m}$）。",
+   "（1）自重与阻力平衡：$M_{\\text{桩}}g=k\\cdot4a\\cdot h$。",
+   "（2）完全非弹性：$m_{\\text{锤}}v=\\left(m_{\\text{锤}}+M_{\\text{桩}}\\right)V$，再用功能原理（阻力随深度线性增加）。",
+   "（3）锤反跳 $5\\ \\mathrm{cm}$ ⇒ 反弹速率 $\\sqrt{2g\\times0.05}$，动量守恒时注意符号。"
+  ],
+  "answer": "（1）h\\approx4.4\\ \\mathrm{m}；（2）\\Delta\\approx4.0\\ \\mathrm{m}；（3）\\Delta\\approx3.8\\ \\mathrm{cm}",
+  "solution": "**几何**：桩截面 $0.50\\ \\mathrm{m}\\times0.50\\ \\mathrm{m}$，周长 $4a=2.0\\ \\mathrm{m}$。入土深度 $h$ 时侧面积 $2.0h\\ \\left(\\mathrm{m^{2}}\\right)$，阻力\n\n$$f=k\\cdot2.0h=2.65\\times10^{4}\\times2.0h=5.3\\times10^{4}h\\ \\left(\\mathrm{N}\\right).$$\n\n**（1）靠自重下沉**：自重 $M g=24\\times10^{3}\\times9.8=2.352\\times10^{5}\\ \\mathrm{N}$，与阻力平衡：\n\n$$5.3\\times10^{4}h=2.352\\times10^{5}\\ \\Longrightarrow\\ h=\\frac{2.352\\times10^{5}}{5.3\\times10^{4}}=4.4\\ \\mathrm{m}.$$\n\n**（2）完全非弹性碰撞后一锤的下沉量**：锤自由下落 $1\\ \\mathrm{m}$，\n\n$$v=\\sqrt{2g\\times1}=4.43\\ \\mathrm{m/s},\\qquad m v=1.0\\times10^{4}\\times4.43=4.43\\times10^{4}\\ \\mathrm{kg\\cdot m/s}.$$\n\n碰后共同速度\n\n$$V=\\frac{m v}{m+M}=\\frac{4.43\\times10^{4}}{3.4\\times10^{4}}=1.30\\ \\mathrm{m/s},$$\n\n碰后动能\n\n$$E_{k}=\\frac12\\left(m+M\\right)V^{2}=\\frac12\\times3.4\\times10^{4}\\times1.30^{2}=2.88\\times10^{4}\\ \\mathrm{J}.$$\n\n设这一锤打下 $\\Delta$。阻力做的功（阻力随深度从 $h_{0}=4.4\\ \\mathrm{m}$ 增到 $h_{0}+\\Delta$）：\n\n$$W_{f}=\\int_{h_{0}}^{h_{0}+\\Delta}5.3\\times10^{4}h\\,\\mathrm{d}h=2.65\\times10^{4}\\left(2h_{0}\\Delta+\\Delta^{2}\\right).$$\n\n功能原理（重力做正功、阻力做负功，末动能为零）：\n\n$$E_{k}+\\left(m+M\\right)g\\Delta=W_{f},$$\n\n$$2.88\\times10^{4}+3.33\\times10^{5}\\Delta=2.65\\times10^{4}\\left(8.8\\Delta+\\Delta^{2}\\right).$$\n\n整理：$2.65\\Delta^{2}-9.8\\Delta-2.88=0$（单位 $\\mathrm{m}$），解得\n\n$$\\Delta=\\frac{9.8+\\sqrt{9.8^{2}+4\\times2.65\\times2.88}}{2\\times2.65}=4.0\\ \\mathrm{m}.$$\n\n**（3）桩已下沉 $35\\ \\mathrm{m}$ 时**：此深度阻力 $5.3\\times10^{4}\\times35=1.86\\times10^{6}\\ \\mathrm{N}$，已远大于桩重 $2.35\\times10^{5}\\ \\mathrm{N}$。\n\n锤反跳 $5\\ \\mathrm{cm}$，反弹速率 $v'=\\sqrt{2g\\times0.05}=0.99\\ \\mathrm{m/s}$。取向下为正，动量守恒：\n\n$$m v=m\\left(-v'\\right)+MV\\ \\Longrightarrow\\ V=\\frac{m\\left(v+v'\\right)}{M}=\\frac{10^{4}\\times\\left(4.43+0.99\\right)}{2.4\\times10^{4}}=2.26\\ \\mathrm{m/s}.$$\n\n桩的动能\n\n$$E_{k}=\\frac12\\times2.4\\times10^{4}\\times2.26^{2}=6.1\\times10^{4}\\ \\mathrm{J}.$$\n\n同样用功能原理（阻力从 $35$ 增到 $35+\\Delta$）：\n\n$$6.1\\times10^{4}+2.35\\times10^{5}\\Delta=2.65\\times10^{4}\\left[2\\times35\\Delta+\\Delta^{2}\\right],$$\n\n$$2.65\\Delta^{2}+1.62\\times10^{3}\\Delta-6.1=0\\ \\Longrightarrow\\ \\Delta\\approx3.8\\times10^{-2}\\ \\mathrm{m}\\approx3.8\\ \\mathrm{cm}.$$\n\n**结论**：越往下越难打——$4.4\\ \\mathrm{m}$ 处一锤能进 $4\\ \\mathrm{m}$，到 $35\\ \\mathrm{m}$ 处只能进 $3.8\\ \\mathrm{cm}$，相差两个数量级；这也是打桩后期要换重锤、甚至用射水/振动助沉的原因。\n\n**易错点**：阻力与深度成正比，做功要用积分（$\\frac12k\\cdot4a\\cdot\\Delta^{2}$ 这类项），不能拿\"当前阻力×$\\Delta$\"近似；第（3）问锤有反弹，动量守恒里 $v'$ 的符号必须与 $v$ 相反。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "动量守恒",
+    "功能原理",
+    "变力做功"
+   ],
+   "constants": [],
+   "diagrams": [
+    {
+     "src": "assets/diagrams/physics/tb-2-31-p123-2.webp",
+     "alt": "题 2-31 图：蒸汽打桩机示意，铁塔、锤、桩帽与桩，右上角为汽锤与气阀结构"
+    }
+   ],
+   "textbookRef": "程守洙《普通物理学》第7版 习题2-31"
+  },
+  "subject": "physics"
+ }
+]
