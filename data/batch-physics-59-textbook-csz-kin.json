@@ -1,0 +1,129 @@
+[
+ {
+  "title": "超车时与迎面来车相距 80 m 的相遇时间",
+  "statement": "一辆卡车为了超车，以 $90\\ \\mathrm{km/h}$ 的速度驶入左侧逆行道时，猛然发现前方 $80\\ \\mathrm{m}$ 处有一辆汽车正迎面驶来。假定该汽车以 $65\\ \\mathrm{km/h}$ 的速度行驶，两车刹车后都做匀减速运动（卡车减速度 $5.0\\ \\mathrm{m/s^2}$、汽车 $4.0\\ \\mathrm{m/s^2}$）。试判断两车是否相撞；若相撞，求相撞时卡车行驶的距离（取 $g$ 无关，结果保留两位有效数字）。",
+  "mainTag": "力学",
+  "tags": [
+   "质点运动学"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "程守洙《普通物理学》第7版 习题1-9",
+  "hints": [
+   "相对运动：接近速度 $v_{\\text{rel}}=v_1+v_2=43.1\\ \\mathrm{m/s}$，相对减速度 $9.0\\ \\mathrm{m/s^2}$。",
+   "令 $80-v_{\\text{rel}}t+\\frac12a_{\\text{rel}}t^2=0$ 求相遇时刻，再回代卡车位移。"
+  ],
+  "answer": "47\\ \\mathrm{m}",
+  "solution": "取卡车方向为正：$v_1=25\\ \\mathrm{m/s}$、$v_2=18.1\\ \\mathrm{m/s}$，接近速度 $43.1\\ \\mathrm{m/s}$，相对减速度 $a_{\\text{rel}}=5.0+4.0=9.0\\ \\mathrm{m/s^2}$。\n\n相对位移为零（相遇）时：\n\n$$80-43.1t+\\frac12\\times9.0t^2=0\\ \\Longrightarrow\\ 4.5t^2-43.1t+80=0.$$\n\n$$t=\\frac{43.1\\pm\\sqrt{43.1^2-4\\times4.5\\times80}}{9}=\\frac{43.1\\pm20.4}{9},$$\n\n取小的根 $t=2.5\\ \\mathrm{s}$（第一次相遇，即相撞）。\n\n相撞时卡车已行驶\n\n$$s_1=v_1t-\\frac12a_1t^2=25\\times2.52-\\frac12\\times5.0\\times2.52^2=63.0-15.9=47\\ \\mathrm{m}.$$\n\n（另一根 $t=7.1\\ \\mathrm{s}$ 对应\"若两车能穿过后再相遇\"的数学解，物理上不存在。）\n\n**易错点**：把两车各自刹车距离相加（$25^2/10+18.1^2/8=62.5+40.9=103\\ \\mathrm{m}>80\\ \\mathrm{m}$）只能判断\"来不及停\"，不能算相撞位置；求位置必须解相对运动的方程。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "m",
+   "methods": [
+    "相对运动",
+    "匀减速"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题1-9"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "第 8 节车厢经过观察者所需的时间",
+  "statement": "站台上一观察者，在火车开动时站在第一节车厢的最前端。第一节车厢在 $\\Delta t=4.0\\ \\mathrm{s}$ 内从他身旁驶过，设火车做匀加速直线运动，各节车厢等长。问第 8 节车厢从他身旁驶过需要多长时间？",
+  "mainTag": "力学",
+  "tags": [
+   "质点运动学"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "程守洙《普通物理学》第7版 习题1-12",
+  "hints": [
+   "从静止匀加速，位移 $\\propto t^2$：第 $n$ 节车厢末端通过时 $t_n\\propto\\sqrt n$。",
+   "第 8 节通过的时间 $=t_8-t_7=\\Delta t\\left(\\sqrt8-\\sqrt7\\right)$。"
+  ],
+  "answer": "0.73\\ \\mathrm{s}",
+  "solution": "设每节车厢长 $l$，加速度 $a$，从静止开始。第 $n$ 节车厢末端经过观察者的时刻满足\n\n$$\\frac12at_n^2=nl\\ \\Longrightarrow\\ t_n=\\sqrt{\\frac{2l}{a}}\\sqrt n.$$\n\n第一节（$t_1=\\Delta t=4.0\\ \\mathrm{s}$）给出 $\\sqrt{2l/a}=4.0$，故\n\n$$t_n=4.0\\sqrt n\\ \\mathrm{s}.$$\n\n第 8 节车厢通过的时间\n\n$$\\Delta t_8=t_8-t_7=4.0\\left(\\sqrt8-\\sqrt7\\right)=4.0\\times0.1827=0.73\\ \\mathrm{s}.$$\n\n越往后越快：第 2 节 $4.0\\left(\\sqrt2-1\\right)=1.66\\ \\mathrm{s}$，第 8 节只剩 $0.73\\ \\mathrm{s}$。\n\n**易错点**：不能用 $4.0/8=0.5\\ \\mathrm{s}$（等分时间）——位移与 $t^2$ 成正比，是\"等距离不等时\"，时间按 $\\sqrt n$ 递增。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "s",
+   "methods": [
+    "匀加速直线运动",
+    "位移与时间平方成正比"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题1-12"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "电子运动的切向与法向加速度",
+  "statement": "一电子在电场中运动，其运动学方程为 $x=3t$、$y=12-3t^2$，其中 $x$、$y$ 以 $\\mathrm{m}$ 为单位，$t$ 以 $\\mathrm{s}$ 为单位。计算 $t=1\\ \\mathrm{s}$ 时电子的切向加速度和法向加速度。",
+  "mainTag": "力学",
+  "tags": [
+   "质点运动学"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "程守洙《普通物理学》第7版 习题1-18",
+  "hints": [
+   "先求 $v_x,v_y$ 与 $a_x,a_y$；$a_t=\\dfrac{\\vec a\\cdot\\vec v}{v}$，$a_n=\\sqrt{a^2-a_t^2}$。"
+  ],
+  "answer": "a_t=5.4\\ \\mathrm{m/s^2},\\ a_n=2.7\\ \\mathrm{m/s^2}",
+  "solution": "由运动学方程\n\n$$v_x=3,\\ v_y=-6t;\\qquad a_x=0,\\ a_y=-6.$$\n\n$t=1\\ \\mathrm{s}$ 时：$\\vec v=\\left(3,-6\\right)$，$v=\\sqrt{9+36}=6.71\\ \\mathrm{m/s}$；$\\vec a=\\left(0,-6\\right)$，$a=6.0\\ \\mathrm{m/s^2}$。\n\n**切向加速度**（加速度在速度方向的投影）：\n\n$$a_t=\\frac{\\vec a\\cdot\\vec v}{v}=\\frac{0\\times3+\\left(-6\\right)\\times\\left(-6\\right)}{6.71}=\\frac{36}{6.71}=5.4\\ \\mathrm{m/s^2}.$$\n\n**法向加速度**：\n\n$$a_n=\\sqrt{a^2-a_t^2}=\\sqrt{36-28.8}=2.7\\ \\mathrm{m/s^2}.$$\n\n也可由 $a_n=v^2/\\rho$ 反求曲率半径 $\\rho=6.71^2/2.7=17\\ \\mathrm{m}$。\n\n**易错点**：$a_y=-6$ 不能直接当法向加速度；$a_t$ 是投影，$a_n$ 由勾股关系得出。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "自然坐标",
+    "切向与法向加速度"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题1-18"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "汽车沿圆环减速行驶时的圆半径",
+  "statement": "一辆汽车沿圆形环路以初速 $v_0=7.0\\ \\mathrm{m/s}$ 做匀减速行驶，经过 $t_1=5\\ \\mathrm{s}$ 后，汽车的加速度与速度之间的夹角 $\\theta_1=135^\\circ$；又经 $3\\ \\mathrm{s}$ 后，夹角变为 $\\theta_2=150^\\circ$。求圆形环路的半径（保留两位有效数字）。",
+  "mainTag": "力学",
+  "tags": [
+   "牛顿定律与非惯性系"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "程守洙《普通物理学》第7版 习题1-19",
+  "hints": [
+   "加速度与速度的夹角满足 $\\tan\\left(180^\\circ-\\theta\\right)=\\dfrac{a_n}{\\left|a_t\\right|}$。",
+   "$135^\\circ$ ⇒ $a_n=\\left|a_t\\right|$；$150^\\circ$ ⇒ $a_n=\\left|a_t\\right|/\\sqrt3$。"
+  ],
+  "answer": "62\\ \\mathrm{m}",
+  "solution": "设匀减速度大小为 $a$（$a_t=-a$），则 $v\\left(t\\right)=7.0-at$，法向加速度 $a_n=v^2/R$。\n\n加速度与速度的夹角 $\\theta>90^\\circ$，说明 $a_t$ 与 $v$ 反向；几何上\n\n$$\\tan\\left(180^\\circ-\\theta\\right)=\\frac{a_n}{a}.$$\n\n**$t_1=5\\ \\mathrm{s}$，$\\theta_1=135^\\circ$**：$\\tan45^\\circ=1$，故\n\n$$a_n=\\frac{\\left(7.0-5a\\right)^2}{R}=a.$$\n\n**$t_2=8\\ \\mathrm{s}$，$\\theta_2=150^\\circ$**：$\\tan30^\\circ=1/\\sqrt3$，故\n\n$$\\frac{\\left(7.0-8a\\right)^2}{R}=\\frac{a}{\\sqrt3}.$$\n\n两式相除：\n\n$$\\frac{\\left(7.0-8a\\right)^2}{\\left(7.0-5a\\right)^2}=\\frac{1}{\\sqrt3}=0.577\\ \\Longrightarrow\\ \\frac{7.0-8a}{7.0-5a}=0.760.$$\n\n解得 $a=0.40\\ \\mathrm{m/s^2}$，代回得\n\n$$R=\\frac{\\left(7.0-5\\times0.40\\right)^2}{0.40}=\\frac{25}{0.40}=62\\ \\mathrm{m}.$$\n\n**易错点**：夹角 $\\theta$ 是加速度与**速度**的夹角（钝角），不是与切向的锐角；用 $\\tan\\theta$ 会得到负值，应取 $\\tan\\left(180^\\circ-\\theta\\right)=a_n/\\left|a_t\\right|$。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "m",
+   "methods": [
+    "圆周运动",
+    "切向与法向加速度"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题1-19"
+  },
+  "subject": "physics"
+ }
+]
