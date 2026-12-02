@@ -289,7 +289,7 @@
   "calc": 4,
   "source": "漆安慎《力学》第4版 习题11.2.9",
   "hints": [
-   "下沉 $x$ 时浮力增加 $\rho gSx$，方向向上。",
+   "下沉 $x$ 时浮力增加 $\\rho gSx$，方向向上。",
    "与 $F=-kx$ 比较得 $k=\\rho gS$。"
   ],
   "answer": "T=2\\pi\\sqrt{\\frac{m}{\\rho gS}}",
