@@ -169,7 +169,13 @@ function loadProblems() {
   // 新克隆没有运行时 db.json：退回仓库内的 batch 题库，保证脚本开箱可跑
   const dir = path.join(ROOT, 'data');
   let problems = [];
+  /* batch-hust.json 是「整份试卷 LaTeX 源码」的参考转储，从未导入题库（库内 0 条），
+     里面的 answer 是 PDF 抽取的整页内容（含 ^H 等控制字符、跨段的 \[ \]），
+     必然在 KaTeX 里报错。它与 check-unclosed-delims.mjs 的豁免清单保持一致：
+     不参与逐题门禁，否则 CI 会长期红在这一份从未上线的转储上。 */
+  const SKIP_IN_FALLBACK = new Set(['batch-hust.json']);
   for (const f of fs.readdirSync(dir).filter((x) => /^batch.*\.json$/.test(x)).sort()) {
+    if (SKIP_IN_FALLBACK.has(f)) continue;
     const arr = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
     if (Array.isArray(arr)) problems = problems.concat(arr);
   }

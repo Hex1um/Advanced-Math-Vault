@@ -12,7 +12,7 @@
   "calc": 4,
   "source": "程守洙《普通物理学》第7版 习题1-21",
   "hints": [
-   "音轨条数 $N=\\left(R_2-R_1\\right)n$，总长按平均半径 $\bar r=\\left(R_1+R_2\\right)/2$ 估：$L\\approx2\\pi\\bar r N$。",
+   "音轨条数 $N=\\left(R_2-R_1\\right)n$，总长按平均半径 $\\bar r=\\left(R_1+R_2\\right)/2$ 估：$L\\approx2\\pi\\bar r N$。",
    "$\\omega=v/r$；角加速度由 $\\omega^2=\\omega_0^2+2\\alpha\\theta$ 或 $\\alpha=-\\dfrac{v}{r^2}\\dfrac{\\mathrm{d}r}{\\mathrm{d}t}$ 求。"
   ],
   "answer": "t=4.2\\times10^{2}\\ \\mathrm{s}",
