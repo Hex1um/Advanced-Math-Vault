@@ -233,6 +233,22 @@
         html += '<div class="judge-extra">过程没挑出问题。</div>';
       }
 
+      /* 错因：阅卷模型（或关键词推断）给出的分类，学生可以直接改；
+         改完写进 errLog，导师的错因分布与练法会跟着变。 */
+      if (res.cause || (!res.passed && res.verdict !== 'unclear')) {
+        const CAUSES = [['concept', '概念不清'], ['strategy', '没思路'], ['method', '方法选错'], ['formula', '公式记错'],
+          ['calc', '计算失误'], ['sign', '符号错'], ['reading', '审题偏差'], ['step', '步骤不严']];
+        html += '<div class="judge-extra" id="causeRow" data-code="' + window.Md.esc(p.code) + '" data-sid="' + window.Md.esc(res.submissionId || '') + '">'
+          + '错因：<b id="causeNow">' + window.Md.esc(res.causeLabel || '未判定') + '</b>'
+          + (res.causeAdvice ? '<span class="muted" style="margin-left:8px">' + window.Md.esc(res.causeAdvice) + '</span>' : '')
+          + '　<select class="control" id="causePick" style="max-width:132px">'
+          + '<option value="">改一下…</option>'
+          + CAUSES.map(function (c) {
+            return '<option value="' + c[0] + '"' + (res.cause === c[0] ? ' selected' : '') + '>' + c[1] + '</option>';
+          }).join('')
+          + '</select></div>';
+      }
+
       const bits = [];
       if (res.attempt) bits.push('第 ' + res.attempt + ' 次提交');
       if (res.isBest) bits.push('刷新了你的最高分');
@@ -269,6 +285,27 @@
       window.Md.renderMath(resultBox);
       const apBtn = resultBox.querySelector('#appealBtn');
       if (apBtn) apBtn.addEventListener('click', function () { openAppealModal(p, apBtn.dataset.sid); });
+      /* 改错因：选完立刻覆盖，导师那边的分布同步更新 */
+      const causeSel = resultBox.querySelector('#causePick');
+      if (causeSel) {
+        causeSel.addEventListener('change', function () {
+          const row = resultBox.querySelector('#causeRow');
+          if (!causeSel.value || !row) return;
+          causeSel.disabled = true;
+          window.API.post('/api/tutor/cause', {
+            code: row.dataset.code, cause: causeSel.value, submissionId: row.dataset.sid || ''
+          }).then(function (d) {
+            const now = resultBox.querySelector('#causeNow');
+            if (now && d && d.label) now.textContent = d.label;
+            window.UI.toast('错因已改为「' + ((d && d.label) || '') + '」', 'ok');
+            causeSel.disabled = false;
+          }).catch(function (e) {
+            causeSel.disabled = false;
+            window.UI.toast((e && e.message) || '改错因失败', 'err');
+          });
+        });
+      }
+
       const awBtn = resultBox.querySelector('#addWrongBtn');
       if (awBtn) awBtn.addEventListener('click', function () {
         const code = awBtn.dataset.code;

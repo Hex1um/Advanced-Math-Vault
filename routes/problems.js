@@ -24,6 +24,8 @@ function mathEquivalentAnswer(userAns, refAns) {
   }
 }
 
+const errcause = require('../lib/errcause');
+
 function createProblemsRoutes(deps) {
   const getDb = deps.getDb;
   const {
@@ -338,6 +340,14 @@ function createProblemsRoutes(deps) {
         }
       }
 
+      /* 留一份原始判语：下面的防抄答案/防注入分支会把 comment 覆盖成通用话术，
+         那样「错因」就推不出来了（实测：模型判 partial，被覆盖后评语里一个错因关键词都没有） */
+      const judgeRaw = {
+        cause: judged.cause || '',
+        comment: judged.comment || '',
+        errors: (judged.errors || []).slice(0, 6)
+      };
+
       // 分数线与给分规则（2026-11-25 调整）：
       //   正确答案 + 简要思路/过程 → 100 分，中间跳步不扣分
       //   只交正确答案            → 80 分，通过
@@ -398,6 +408,22 @@ function createProblemsRoutes(deps) {
       const PASS = 80;
       const passed = verdict === 'correct' && score >= PASS;
 
+      /* 错因：阅卷模型若按要求给了 [CAUSE] 就用它；没给就按评语关键词推断。
+         只在「没做对」的提交上记录 —— 做对了还记错因，统计出来的分布会失真。 */
+      let cause = errcause.normalizeCause(judgeRaw.cause) || '';
+      let causeBy = cause ? 'model' : '';
+      if (!cause && verdict !== 'correct') {
+        cause = errcause.inferFromText([judgeRaw.comment].concat(judgeRaw.errors).join('\n'));
+        if (cause) causeBy = 'text';
+      }
+      if (!cause && verdict !== 'correct') {
+        /* 最后一档：学生自己的过程里常写「符号写反了」「算错了」——
+           这是用户的自述，可信度低于模型判语，但在模型没给 [CAUSE] 时总比空着好 */
+        cause = errcause.inferFromText(only);
+        if (cause) causeBy = 'process';
+      }
+      if (verdict === 'correct') { cause = ''; causeBy = ''; }
+
       // 记录这次提交
       const submission = {
         id: 'S' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
@@ -412,7 +438,9 @@ function createProblemsRoutes(deps) {
         verdict: verdict,
         comment: judged.comment || '',
         errors: (judged.errors || []).slice(0, 6),
-        judgedBy: judgedBy
+        judgedBy: judgedBy,
+        cause: cause || '',
+        causeBy: causeBy || ''
       };
       db.submissions.push(submission);
       // 每人每题最多留 10 条，避免库无限膨胀
@@ -420,6 +448,22 @@ function createProblemsRoutes(deps) {
       if (same.length > 10) {
         const drop = same.slice(0, same.length - 10).map((x) => x.id);
         db.submissions = db.submissions.filter((x) => drop.indexOf(x.id) < 0);
+      }
+
+      /* 错因落到用户层：errLog 供导师做分布，错题卡上的 lastCause 供错题本展示 */
+      if (cause) {
+        user.errLog = Array.isArray(user.errLog) ? user.errLog : [];
+        user.errLog.push({
+          code: p.code, cause: cause, note: '', score: score,
+          at: submission.at, sid: submission.id, by: 'judge', causeBy: causeBy || ''
+        });
+        if (user.errLog.length > 300) user.errLog = user.errLog.slice(-300);
+        if (user.wrong && user.wrong[p.code]) {
+          user.wrong[p.code].lastCause = cause;
+          user.wrong[p.code].causes = (user.wrong[p.code].causes || []).concat([{
+            cause: cause, note: '', at: submission.at
+          }]).slice(-10);
+        }
       }
 
       // 题目统计
@@ -440,6 +484,10 @@ function createProblemsRoutes(deps) {
         comment: judged.comment || '',
         errors: judged.errors || [],
         judgedBy: judgedBy,
+        cause: cause || '',
+        causeBy: causeBy || '',
+        causeLabel: errcause.labelOf(cause),
+        causeAdvice: errcause.adviceOf(cause),
         submissionId: submission.id,
         appealable: !passed,
         attempt: prior.length + 1,

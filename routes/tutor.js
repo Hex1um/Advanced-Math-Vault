@@ -337,7 +337,7 @@ module.exports = function registerTutorRoutes(router, ctx) {
       /* 错因统计：只统计「没做对」的记录，避免把状态良好的练习也算成毛病 */
       if (cause && score < 85) {
         user.errLog = Array.isArray(user.errLog) ? user.errLog : [];
-        user.errLog.push({ code: code, cause: cause, note: causeNote, at: new Date().toISOString(), score: score });
+        user.errLog.push({ code: code, cause: cause, note: causeNote, at: new Date().toISOString(), score: score, by: 'self', causeBy: 'self' });
         if (user.errLog.length > 300) user.errLog = user.errLog.slice(-300);
       }
 
@@ -366,6 +366,58 @@ module.exports = function registerTutorRoutes(router, ctx) {
       logActivity(user, '导师模式练了 ' + code + '（' + score + ' 分）', code);
       saveDb();
       return send(res, 200, { ok: true, code: code, score: score, verdict: verdict, graduated: graduated });
+    }
+
+    /* ---- 改错因：AI 判错因只是猜测，用户能直接覆盖 ---- */
+    if (pathname === '/api/tutor/cause' && method === 'POST') {
+      if (!user) return fail(res, 401, '请先登录');
+      const body = await readBody(req);
+      const code = String(body.code || '').trim().toUpperCase();
+      const cause = errcause.normalizeCause(body.cause);
+      if (!code || !cause) return fail(res, 400, '缺少题号或错因');
+      const sid = String(body.submissionId || '').trim();
+      const note = String(body.note || '').slice(0, 200);
+
+      /* 1) 同步提交记录：带 id 就改那一条，否则改这道题最近一次 */
+      db.submissions = db.submissions || [];
+      let sub = null;
+      if (sid) sub = db.submissions.find((x) => x.id === sid && x.uid === user.id);
+      if (!sub) {
+        for (let i = db.submissions.length - 1; i >= 0; i--) {
+          const x = db.submissions[i];
+          if (x.uid === user.id && x.code === code) { sub = x; break; }
+        }
+      }
+      if (sub) { sub.cause = cause; if (note) sub.causeNote = note; }
+
+      /* 2) 同步 errLog：有 sid 就替换那一条，否则覆盖这道题最近一条，没有就补一条 */
+      user.errLog = Array.isArray(user.errLog) ? user.errLog : [];
+      let hit = -1;
+      if (sub) hit = user.errLog.map((e) => e.sid).lastIndexOf(sub.id);
+      if (hit < 0) {
+        for (let i = user.errLog.length - 1; i >= 0; i--) {
+          if (user.errLog[i].code === code) { hit = i; break; }
+        }
+      }
+      if (hit >= 0) {
+        user.errLog[hit].cause = cause;
+        if (note) user.errLog[hit].note = note;
+        if (sub) user.errLog[hit].sid = sub.id;
+      } else {
+        user.errLog.push({ code: code, cause: cause, note: note, score: sub ? sub.score : null, at: new Date().toISOString(), sid: sub ? sub.id : '', by: 'user' });
+        if (user.errLog.length > 300) user.errLog = user.errLog.slice(-300);
+      }
+
+      /* 3) 错题卡上的「最近错因」也跟着改 */
+      if (user.wrong && user.wrong[code]) {
+        user.wrong[code].lastCause = cause;
+        const hist = (user.wrong[code].causes || []);
+        if (hist.length) hist[hist.length - 1].cause = cause;
+        else hist.push({ cause: cause, note: note, at: new Date().toISOString() });
+        user.wrong[code].causes = hist.slice(-10);
+      }
+      saveDb();
+      return send(res, 200, { ok: true, code: code, cause: cause, label: errcause.labelOf(cause) });
     }
 
     /* ---- 错因分类表（前端渲染选项用，不需要登录） ---- */
