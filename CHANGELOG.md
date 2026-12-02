@@ -1,3 +1,37 @@
+## v3.13.32 — 2026-12-02
+
+**简化后端：上传模块独立成文件，删除已下线的一次性脚本**（行为不变，仅整理结构）。
+
+### 一、图片上传拆出 `lib/core.js`
+
+上传落盘（PNG/JPEG/WebP 文件头校验、4 MB 上限、最多 3 张）原先内联在 1400 行的 `core.js` 里，
+与数据层、AI、论坛混在一起，要读到第 1300 行以后才能找到。现移到 `lib/upload.js`（约 60 行、
+无共享状态），`core.js` 仅保留同名导出（`saveUpload` / `saveUploads` / `UPLOAD_DIR`），
+调用方 `routes/forum.js` 不需要改。
+
+安全行为未变：只认文件头，伪装成 .png 的 SVG / HTML 仍被拒（`detectSafeImageExt` 返回 null）。
+
+### 二、删除 `tools/archive/`（9 个一次性脚本）
+
+`audit-kaoyan` / `retitle-hust` / `rescore` 等九个历史作业。`tools/README.md` 早已记为「v3.12.0 整体删除」，
+但目录一直残留在磁盘上，容易让人误以为是可复用工具。CI 与文档均不引用。
+需要时 `git log -- tools/archive/` 可取回。
+
+### 三、数据修正（单独一个提交，`6924cee`）
+
+`batch-physics-13` 第 14 题、`batch-physics-14` 第 7 题的提示公式中，远端的 `ho` 被录成
+回车符 + `ho`，渲染失败。本地为正确版本，已覆盖。同步了 `data/subjects/README.md` 的当前状态。
+
+### 没有改的（有意保留）
+
+- `lib/core.js` 的每日一题逻辑（`dailyProblem` 等）：保留「老缓存重挑」「题干指纹认题」等分支，
+  这些是为修过的线上事故加的防御，删除会让事故复发。
+- `clamp` / `clampScore` / `intParam` 三个数值夹取函数：语义不同（取整方式、回落值、下限不同），不合并。
+
+### 验证
+
+冒烟 190 项全部通过，lint 扫描 125 个文件 0 违规。
+
 ## v3.13.31 — 2026-12-02
 
 **前端再挡一层**：`public/js/views/sprint.js` 拉取科目包后按 `id` 过滤掉 `bnu-*`。
