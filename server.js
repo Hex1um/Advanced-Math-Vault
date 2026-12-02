@@ -86,6 +86,7 @@ for (const mod of [
   './routes/sprint',
   './routes/collections',
   './routes/problems',
+  './routes/tutor',
 ]) {
   const register = require(mod);
   if (typeof register === 'function') register(router, ctx);

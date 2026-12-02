@@ -175,6 +175,7 @@
         + '    <button class="btn btn-primary" data-act="explain">AI 讲解这个考点</button>'
         + '    <button class="btn" data-act="similar">找类似题（真题优先）</button>'
         + '    <button class="btn btn-ghost" data-act="generate">AI 再出 3 道</button>'
+        + '    <button class="btn btn-ghost" data-act="tutor">交给导师</button>'
         + '  </div>'
         + '  <div class="sp-ai" id="spAi"' + (state.aiText ? '' : ' hidden') + '>'
         + '    <div class="sp-ai-head"><span>讲解</span><span class="sp-ai-mode">' + esc(modeLabel(state.aiMode)) + '</span></div>'
@@ -805,6 +806,13 @@
       if (what === 'explain') explain('');
       else if (what === 'similar') loadSimilar(false);
       else if (what === 'generate') loadSimilar(true);
+      /* 交给导师：把当前科目包 + 考点带过去，导师会用同一套错题/薄弱数据接着讲 */
+      else if (what === 'tutor') {
+        const pid = state.point && state.point.id ? state.point.id : '';
+        const tag = state.point && state.point.title ? state.point.title : '';
+        location.hash = '#/tutor?pack=' + encodeURIComponent(packId)
+          + (tag ? '&tag=' + encodeURIComponent(tag) : '') + (pid ? '&point=' + encodeURIComponent(pid) : '');
+      }
       else if (what === 'reveal') reveal(act.getAttribute('data-q'));
       else if (what === 'fillgrade') fillGrade(act.getAttribute('data-q'));
       else if (what === 'aigrade') aiGrade(act.getAttribute('data-q'));

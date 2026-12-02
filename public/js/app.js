@@ -40,6 +40,7 @@
     if (seg[0] === 'exam') return { name: 'exam', params: params, nav: 'paper' };
     if (seg[0] === 'submit') return { name: 'submit', params: params, nav: 'submit' };
     if (seg[0] === 'analytics') return { name: 'analytics', params: params, nav: 'analytics' };
+    if (seg[0] === 'tutor') return { name: 'tutor', params: params, nav: 'tutor' };
     /* 题单功能已下线（2026-11-27）：旧链接统一回题库，不留死页 */
     if (seg[0] === 'collections') return { name: 'library', params: params, nav: 'problems' };
     if (seg[0] === 'practice') return { name: 'practice', params: params, nav: 'analytics' };
