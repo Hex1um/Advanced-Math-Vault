@@ -1,0 +1,99 @@
+[
+ {
+  "title": "钟摆（细杆+圆盘）对悬挂点的转动惯量",
+  "statement": "钟摆由一根均匀细杆和匀质圆盘构成：圆盘的半径为 $r$、质量为 $4m$，细杆长为 $6r$、质量为 $m$，圆盘固定在细杆的下端。试求钟摆对过悬挂点且垂直于摆面的轴的转动惯量。",
+  "mainTag": "力学",
+  "tags": [
+   "刚体定轴转动"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "程守洙《普通物理学》第7版 习题3-8",
+  "hints": [
+   "细杆绕端点：$\\frac13m\\left(6r\\right)^2$。",
+   "圆盘先算绕自身直径的 $\\frac12\\left(4m\\right)r^2$，再用平行轴定理加上 $4m\\left(6r\\right)^2$。"
+  ],
+  "answer": "158mr^2",
+  "solution": "**细杆**（绕端点）：\n\n$$I_{\\text{杆}}=\\frac13m\\left(6r\\right)^2=12mr^2.$$\n\n**圆盘**：绕自身中心轴 $\\frac12\\left(4m\\right)r^2=2mr^2$，盘心距悬挂点 $6r$，由平行轴定理\n\n$$I_{\\text{盘}}=2mr^2+4m\\left(6r\\right)^2=2mr^2+144mr^2=146mr^2.$$\n\n**合计**：\n\n$$I=I_{\\text{杆}}+I_{\\text{盘}}=12mr^2+146mr^2=158mr^2.$$\n\n**易错点**：圆盘对自身中心轴是 $\\frac12m'r^2$（$m'=4m$），不是 $\\frac12\\cdot4m\\cdot(6r)^2$；平行轴那一项用盘心到轴的距离 $6r$，很容易漏掉。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "转动惯量",
+    "平行轴定理"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题3-8"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "学生依次上车、教员恰好赶不上：求学生人数",
+  "statement": "平直轨道上停着一节质量 $M=20m$ 的车厢，车厢与铁轨间摩擦可略。有 $N$ 名学生列队前行，教员在最后，每名学生质量同为 $m$。当他们发现前面车厢时，都以相同速度 $v$ 跑步；每名学生在接近车厢时又以 $2v$ 的速度跑着上车坐下。教员却因跑步速度没有改变而恰好未能上车。试求 $N$。",
+  "mainTag": "力学",
+  "tags": [
+   "动量与碰撞"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题2-18",
+  "hints": [
+   "学生逐个上车，每次都是完全非弹性\"碰撞\"，用动量守恒逐个推。",
+   "教员速度始终为 $v$，恰好追不上 ⇒ 第 $N$ 名学生上车后车速等于 $v$。"
+  ],
+  "answer": "N=20",
+  "solution": "设上完 $k$ 名学生后车速为 $u_k$。每次上车动量守恒：\n\n$$\\left(M+\\left(k-1\\right)m\\right)u_{k-1}+m\\cdot2v=\\left(M+km\\right)u_k.$$\n\n猜解 $u_k=\\dfrac{2kv}{M/m+k}$，代入 $M=20m$ 验证：设 $u_{k-1}=\\dfrac{2\\left(k-1\\right)v}{19+k}$，则\n\n$$\\left(19+k\\right)m\\cdot\\frac{2\\left(k-1\\right)v}{19+k}+2mv=\\left(20+k\\right)m\\,u_k,$$\n\n$$2\\left(k-1\\right)v+2v=2kv=\\left(20+k\\right)u_k\\ \\Longrightarrow\\ u_k=\\frac{2kv}{20+k}.$$\n\n教员速度恒为 $v$，恰好追不上意味着 $u_N\\ge v$（车厢已跑到他与车同速甚至更快）：\n\n$$\\frac{2N}{20+N}\\ge1\\ \\Longrightarrow\\ 2N\\ge20+N\\ \\Longrightarrow\\ N\\ge20.$$\n\n取最小整数 $N=20$（此时 $u_{20}=v$，教员与车同速，永远差一点）。\n\n**易错点**：不能用\"总动量 = $N\\cdot2mv$ 除以总质量\"一次算完——学生是**逐个**上车的，每次都要用当时的总质量；顺序不影响最终速度，但中间过程必须逐个推。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "动量守恒",
+    "完全非弹性碰撞"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题2-18"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "旋转轮子放到地面后的动量与角动量",
+  "statement": "半径为 $r$、质量为 $m$ 的匀质轮子，以角速度 $\\omega_0$ 绕中心轴旋转。现将轮子轻轻地放在水平地面上，轮与地面间的摩擦因数处处相同。求运动稳定后轮子的动量大小及对轮心的角动量大小。",
+  "mainTag": "力学",
+  "tags": [
+   "刚体平面平行运动"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题5-24",
+  "hints": [
+   "稳定后是无滑滚动 $v=r\\omega$。",
+   "对**接触点**取角动量守恒（摩擦力过接触点，力矩为零）：$\\frac12mr^2\\omega_0=\\frac32mr^2\\omega$。"
+  ],
+  "answer": "p=\\frac13mr\\omega_0,\\ L=\\frac16mr^2\\omega_0",
+  "solution": "放置瞬间轮子只有自转、没有平动，随后地面摩擦力使它加速平动、同时减小自转，直到 $v=r\\omega$（无滑滚动）为止。\n\n摩擦力沿地面作用，对**接触点**的力矩为零，故对接触点角动量守恒。初始（只有自转）：\n\n$$L_0=I_C\\omega_0=\\frac12mr^2\\omega_0.$$\n\n末态（无滑滚动，绕接触点转动惯量 $I_C+mr^2=\\frac32mr^2$）：\n\n$$\\frac12mr^2\\omega_0=\\frac32mr^2\\omega\\ \\Longrightarrow\\ \\omega=\\frac{\\omega_0}{3},\\qquad v=r\\omega=\\frac{r\\omega_0}{3}.$$\n\n于是\n\n$$p=mv=\\frac13mr\\omega_0,\\qquad L_C=I_C\\omega=\\frac12mr^2\\cdot\\frac{\\omega_0}{3}=\\frac16mr^2\\omega_0.$$\n\n动能减少：$\\Delta E_k=\\frac12\\cdot\\frac32mr^2\\omega^2-\\frac12\\cdot\\frac12mr^2\\omega_0^2=-\\frac{1}{12}mr^2\\omega_0^2$，正是摩擦力做负功的结果。\n\n**易错点**：不能对**轮心**用角动量守恒（摩擦力对轮心有矩）；必须对接触点取矩。末态角速度是 $\\omega_0/3$ 而不是 $\\omega_0/2$——因为末态的转动惯量要加 $mr^2$ 的平动项。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "角动量守恒",
+    "纯滚动",
+    "摩擦"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题5-24"
+  },
+  "subject": "physics"
+ }
+]

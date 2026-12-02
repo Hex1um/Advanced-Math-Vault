@@ -1,0 +1,67 @@
+[
+ {
+  "title": "CD 光盘的放音时间与某处的角速度",
+  "statement": "一张致密光盘（CD）音轨区域的内半径 $R_1=2.2\\ \\mathrm{cm}$、外半径 $R_2=5.6\\ \\mathrm{cm}$，径向音轨密度 $n=650\\ \\mathrm{条/mm}$。在 CD 唱机内，光盘每转一圈，激光头沿径向向外移动一条音轨，激光束相对光盘以恒定线速度 $v=1.3\\ \\mathrm{m/s}$ 运动。（1）求这张光盘的全部放音时间；（2）求激光束到达离盘心 $r=5.0\\ \\mathrm{cm}$ 处时，光盘转动的角速度和角加速度。",
+  "mainTag": "力学",
+  "tags": [
+   "质点运动学"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "程守洙《普通物理学》第7版 习题1-21",
+  "hints": [
+   "音轨条数 $N=\\left(R_2-R_1\\right)n$，总长按平均半径 $\bar r=\\left(R_1+R_2\\right)/2$ 估：$L\\approx2\\pi\\bar r N$。",
+   "$\\omega=v/r$；角加速度由 $\\omega^2=\\omega_0^2+2\\alpha\\theta$ 或 $\\alpha=-\\dfrac{v}{r^2}\\dfrac{\\mathrm{d}r}{\\mathrm{d}t}$ 求。"
+  ],
+  "answer": "t=4.2\\times10^{2}\\ \\mathrm{s}",
+  "solution": "**（1）放音时间**：音轨条数\n\n$$N=\\left(R_2-R_1\\right)n=\\left(5.6-2.2\\right)\\ \\mathrm{mm}\\times650\\ \\mathrm{条/mm}=2210\\ \\text{条}.$$\n\n按平均半径 $\\bar r=\\dfrac{R_1+R_2}{2}=3.9\\ \\mathrm{cm}$ 估算总长\n\n$$L\\approx2\\pi\\bar rN=2\\pi\\times0.039\\times2210=5.4\\times10^{2}\\ \\mathrm{m},$$\n\n故\n\n$$t=\\frac{L}{v}=\\frac{541}{1.3}=4.2\\times10^{2}\\ \\mathrm{s}\\approx7.0\\ \\mathrm{min}.$$\n\n**（2）$r=5.0\\ \\mathrm{cm}$ 处**：\n\n$$\\omega=\\frac{v}{r}=\\frac{1.3}{0.050}=26\\ \\mathrm{rad/s}.$$\n\n激光头每转一圈外移 $1/n=1/650\\ \\mathrm{mm}$，故 $\\dfrac{\\mathrm{d}r}{\\mathrm{d}t}=\\dfrac{v}{2\\pi rn}=6.4\\times10^{-6}\\ \\mathrm{m/s}$，于是\n\n$$\\alpha=\\frac{\\mathrm{d}\\omega}{\\mathrm{d}t}=-\\frac{v}{r^2}\\frac{\\mathrm{d}r}{\\mathrm{d}t}=-\\frac{1.3}{0.05^2}\\times6.4\\times10^{-6}=-3.3\\times10^{-3}\\ \\mathrm{rad/s^2}.$$\n\n（角速度在减小：光盘转速随激光头外移而降低，这正是 CLV 恒线速度的由来。）\n\n**易错点**：$n$ 是\"条/mm\"不是\"条/m\"；总长要用平均半径近似，直接拿外半径算会把时间高估 40%。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "s",
+   "methods": [
+    "圆周运动",
+    "线速度与角速度",
+    "角加速度"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题1-21"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "车厢坐标系中看站台上的抛球",
+  "statement": "一列车以 $5\\ \\mathrm{m/s}$ 的速度沿 $Ox$ 轴正方向行驶，某旅客在车厢中观察一个站在站台上的小孩竖直向上抛出的球。相对站台坐标系，球的运动学方程为 $x=0$、$y=v_0t-\\frac12gt^2$（$v_0$、$g$ 为常量）。若旅客用随车一起运动的坐标系 $O'x'y'$ 来描写小球，试写出球在车厢系中的运动方程，并说明轨迹形状。",
+  "mainTag": "力学",
+  "tags": [
+   "质点运动学"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "程守洙《普通物理学》第7版 习题1-22",
+  "hints": [
+   "伽利略变换：$x'=x-ut$，$y'=y$，$u=5\\ \\mathrm{m/s}$。",
+   "消去 $t$ 后最高次项为 $x'^2$，故轨迹是抛物线。"
+  ],
+  "answer": "x'=-5t,\\ y'=v_0t-\\frac12gt^2（抛物线，开口向下）",
+  "solution": "车速 $u=5\\ \\mathrm{m/s}$，由伽利略变换\n\n$$x'=x-ut=0-5t=-5t,\\qquad y'=y=v_0t-\\frac12gt^2.$$\n\n消去 $t=\\dfrac{-x'}{5}=-\\dfrac{x'}{5}$：\n\n$$y'=v_0\\left(-\\frac{x'}{5}\\right)-\\frac12g\\frac{x'^2}{25}=-\\frac{v_0}{5}x'-\\frac{g}{50}x'^2.$$\n\n这是**开口向下**的抛物线（二次项系数 $-g/50<0$）。物理图像：在车厢里的人看来，球除了竖直上抛，还以 $5\\ \\mathrm{m/s}$ 向 $-x'$ 方向\"后退\"，所以是一条向后倾斜的抛物线。\n\n顶点位置由 $\\dfrac{\\mathrm{d}y'}{\\mathrm{d}x'}=0$ 给出：$x'=-\\dfrac{5v_0}{g}$，此时 $y'_{\\max}=\\dfrac{v_0^2}{2g}$——上升高度与站台系相同。\n\n**易错点**：$x'=-ut$ 的负号容易漏；两条轨迹的最高点高度相同，但水平位置不同。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "symbolic",
+   "unit": "",
+   "methods": [
+    "伽利略变换",
+    "相对运动"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "程守洙《普通物理学》第7版 习题1-22"
+  },
+  "subject": "physics"
+ }
+]

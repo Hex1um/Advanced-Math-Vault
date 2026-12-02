@@ -1,0 +1,66 @@
+[
+ {
+  "title": "U 型管一侧注水后水银面的升降",
+  "statement": "两端开口、向上直立的 U 型试管内盛有水银。今从试管右端缓慢注入 $13.6\\ \\mathrm{cm}$ 高的水柱，左管水银未外溢。已知水银密度是水的 $13.6$ 倍，求左管水银面上升多少。",
+  "mainTag": "力学",
+  "tags": [
+   "流体力学基础"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题6-1",
+  "hints": [
+   "$13.6\\ \\mathrm{cm}$ 水柱产生的压强正好等于 $1\\ \\mathrm{cm}$ 水银柱。",
+   "水银总体积不变：一侧升 $x$，另一侧必降 $x$，液面差为 $2x$。"
+  ],
+  "answer": "0.5\\ \\mathrm{cm}",
+  "solution": "水柱产生的压强\n\n$$p=\\rho_{\\text{水}}gh_{\\text{水}}=13.6\\ \\mathrm{cm}\\ \\text{水柱}$$\n\n由于 $\\rho_{\\text{Hg}}=13.6\\rho_{\\text{水}}$，这段压强恰好等于 $1.0\\ \\mathrm{cm}$ 水银柱。\n\n它由左右两管水银面的高度差平衡。设左管上升 $x$，由水银总体积不变，右管必下降 $x$，故液面差为 $2x$：\n\n$$2x=1.0\\ \\mathrm{cm}\\ \\Longrightarrow\\ x=0.5\\ \\mathrm{cm}.$$\n\n**易错点**：$13.6\\ \\mathrm{cm}$ 水柱只相当于 $1\\ \\mathrm{cm}$ 水银柱，而这一厘米是**两侧液面之差**；水银此升彼降，每侧只变 $0.5\\ \\mathrm{cm}$。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "cm",
+   "methods": [
+    "液体静压强",
+    "等压面"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题6-1"
+  },
+  "subject": "physics"
+ },
+ {
+  "title": "油水分层油箱底部小孔的出流速度",
+  "statement": "圆桶形油箱内盛有水和石油，水的厚度为 $1\\ \\mathrm{m}$，油的厚度为 $4\\ \\mathrm{m}$，石油密度为 $0.9\\times10^3\\ \\mathrm{kg/m^3}$。试求水从箱底小孔流出的速度（取 $g=9.8\\ \\mathrm{m/s^2}$，水的密度 $1.0\\times10^3\\ \\mathrm{kg/m^3}$）。",
+  "mainTag": "力学",
+  "tags": [
+   "流体力学基础"
+  ],
+  "kind": "计算题",
+  "thinking": 5,
+  "difficulty": 5,
+  "calc": 4,
+  "source": "舒幼生《力学（物理类）》 习题6-10",
+  "hints": [
+   "孔口处是水，故 $v=\\sqrt{2p/\\rho_{\\text{水}}}$。",
+   "$p=\\rho_{\\text{水}}g\\times1+\\rho_{\\text{油}}g\\times4$。"
+  ],
+  "answer": "9.5\\ \\mathrm{m/s}",
+  "solution": "孔在水层底部，从孔口流出的是**水**。孔口处相对大气的压强\n\n$$p=\\rho_{\\text{水}}g\\times1.0+\\rho_{\\text{油}}g\\times4.0=9.8\\times\\left(1.0\\times10^3+0.9\\times10^3\\times4\\right)=4.51\\times10^4\\ \\mathrm{Pa}.$$\n\n由托里切利公式（孔外为大气）：\n\n$$v=\\sqrt{\\frac{2p}{\\rho_{\\text{水}}}}=\\sqrt{\\frac{2\\times4.51\\times10^4}{1.0\\times10^3}}=\\sqrt{90.2}=9.5\\ \\mathrm{m/s}.$$\n\n若忽略油水密度差异、把 $5\\ \\mathrm{m}$ 全按水算，会得 $9.9\\ \\mathrm{m/s}$，偏大 4%。\n\n**易错点**：孔口流出的是水，所以分母用**水的密度**；但驱动压强要把上面两层液体的重量都算进去（油按 $0.9$ 倍折算）。",
+  "physicsMeta": {
+   "course": "general",
+   "answerType": "numeric_unit",
+   "unit": "m/s",
+   "methods": [
+    "液体静压强",
+    "托里切利出流"
+   ],
+   "constants": [],
+   "diagrams": [],
+   "textbookRef": "舒幼生《力学（物理类）》 习题6-10"
+  },
+  "subject": "physics"
+ }
+]
