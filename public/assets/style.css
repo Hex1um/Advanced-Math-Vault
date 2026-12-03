@@ -356,6 +356,13 @@ html[data-theme="dark"] .btn-primary:hover { background:#2650b8; border-color:#2
 .btn-ok:hover { background:var(--surface-2); border-color:#9ad3a9; color:var(--green); }
 .btn-danger { color:var(--red); border-color:#f0c4c4; background:var(--surface-2); }
 .btn-danger:hover { background:var(--surface-2); border-color:#e3a5a5; color:var(--red); }
+/* 刷题：跳过本题是主操作，用蓝色强调；退出刷题低调处理 */
+.btn-skip { color:var(--blue); border-color:var(--blue); background:var(--blue-weak); }
+.btn-skip:hover { background:var(--blue); border-color:var(--blue); color:#fff; }
+html[data-theme="dark"] .btn-skip { color:#8fb4ff; border-color:#4a6fbf; }
+html[data-theme="dark"] .btn-skip:hover { background:#2f5fd0; border-color:#2f5fd0; color:#fff; }
+.btn-skip-exit { color:var(--muted); border-color:transparent; background:transparent; }
+.btn-skip-exit:hover { color:var(--text); border-color:var(--line); background:var(--surface-2); }
 
 .chip {
   display: inline-flex; align-items: center; gap: 5px;

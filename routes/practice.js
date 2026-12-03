@@ -49,10 +49,14 @@ module.exports = function registerPracticeRoutes(router, ctx) {
     const dmin = intParam(query.dmin, 1, 1, 5);
     const dmax = intParam(query.dmax, DIFF_MAX, 1, 5);
     const focus = String(query.focus || '').trim();
+    /* 跳过本题：从候选池排除指定题号（逗号分隔，大小写不敏感）。
+       顺序刷靠 after 单调推进，随机刷靠 exclude 避免跳到刚跳过的题。 */
+    const exclude = new Set(String(query.exclude || '').split(',').map((x) => x.trim().toUpperCase()).filter(Boolean));
     /* 学科：不传按数学；每日一积（/api/daily）保持纯数学不动 */
     const subject = tagTax.subjectOf(query.subject);
     const method = String(query.method || '').trim();
     let pool = db.problems.filter((p) => p.status === 'approved' && tagTax.subjectOf(p.subject) === subject);
+    if (exclude.size) pool = pool.filter((p) => !exclude.has(String(p.code || '').toUpperCase()));
     if (mainTag) pool = pool.filter((p) => p.mainTag === mainTag);
     if (tags.length) pool = pool.filter((p) => p.tags.some((t) => tags.includes(t)));
     if (method) pool = pool.filter((p) => ((p.physicsMeta && p.physicsMeta.methods) || []).includes(method));
@@ -72,7 +76,7 @@ module.exports = function registerPracticeRoutes(router, ctx) {
         if (narrowed.length) pool = narrowed;
       }
     }
-    if (!pool.length) return send(res, 200, { ok: true, code: null, remaining: 0, focus, focusTags });
+    if (!pool.length) return send(res, 200, { ok: true, code: null, remaining: 0, focus, focusTags, mode, subject });
     pool.sort((a, b) => a.code.localeCompare(b.code));
     let pick;
     if (mode === 'random') {

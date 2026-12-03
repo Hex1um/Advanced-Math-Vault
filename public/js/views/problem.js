@@ -523,6 +523,10 @@
       const p = data.problem;
       const solved = !!(p.mySolve && p.mySolve.done);
       const revealed = !!(p.mySolve && p.mySolve.revealed);
+      /* 刷题上下文：仅当这道题就是刷题当前停留的题时才显示「跳过」，
+         避免从题库/分享链接直接打开某题时也冒出刷题按钮。 */
+      const pc = window.PracticeCtx ? window.PracticeCtx.load() : null;
+      const inPractice = !!(pc && String(pc.current || '').toUpperCase() === String(p.code || '').toUpperCase());
 
       el.innerHTML =
         '<div class="crumbs"><a href="#/problems">题库</a><span class="sep">/</span><span class="mono">' + p.code + '</span></div>'
@@ -551,6 +555,11 @@
         + '    <button class="btn" id="answerBtn">查看答案</button>'
         + '    <button class="btn btn-ok" id="askBtn">' + window.UI.icon('spark') + ' 问 AI 助教</button>'
         + '    <button class="btn" id="feedbackBtn" title="反馈题目错误，AI 审阅后转管理员">反馈题目</button>'
+        + (inPractice
+          ? '    <button class="btn btn-skip" id="skipBtn" title="跳过这道题，直接来下一道（不计入做题记录）">'
+            + window.UI.icon('refresh') + ' 跳过本题 · 下一题</button>'
+            + '    <button class="btn btn-skip-exit" id="exitPracticeBtn" title="退出刷题，回到题库">退出刷题</button>'
+          : '')
         + '  </div>'
         + '  <div id="answerSlot"></div>'
         + '  <div id="discussSlot" style="margin-top:18px"></div>'
@@ -700,6 +709,54 @@
           const done = function () { window.UI.toast('已复制链接：' + url, 'ok'); };
           if (navigator.clipboard) navigator.clipboard.writeText(url).then(done).catch(function () { prompt('复制链接', url); });
           else prompt('复制链接', url);
+        });
+      }
+
+      /* 刷题模式：跳过本题 / 退出刷题。跳题只换题，不写任何作答记录。 */
+      if (inPractice) {
+        const skipBtn = document.getElementById('skipBtn');
+        if (skipBtn) skipBtn.addEventListener('click', async function () {
+          const ctx = window.PracticeCtx.load();
+          if (!ctx) { window.UI.toast('刷题状态已失效，请从题库重新开始', 'err'); return; }
+          skipBtn.disabled = true;
+          const oldText = skipBtn.innerHTML;
+          skipBtn.textContent = '正在找下一题…';
+          try {
+            const q = new URLSearchParams(ctx.base);
+            q.set('mode', ctx.mode);
+            const visited = ctx.visited || [];
+            if (visited.indexOf(p.code) < 0) visited.push(p.code);
+            if (ctx.mode === 'random') {
+              /* 随机刷：排除已经过手的题，尽量不重复 */
+              q.set('exclude', visited.join(','));
+            } else {
+              /* 顺序刷：从编号大于当前题的下一道开始 */
+              q.set('after', p.code);
+            }
+            const d = await window.API.get('/api/practice?' + q.toString());
+            if (!d.code) {
+              window.UI.toast('这个范围里的题都刷完了', 'ok');
+              window.PracticeCtx.clear();
+              skipBtn.disabled = false;
+              skipBtn.innerHTML = oldText;
+              return;
+            }
+            visited.push(d.code);
+            ctx.visited = visited;
+            ctx.current = d.code;
+            window.PracticeCtx.save(ctx);
+            location.hash = '#/problem/' + d.code;
+          } catch (e) {
+            window.UI.toast(e.message || '跳题失败', 'err');
+            skipBtn.disabled = false;
+            skipBtn.innerHTML = oldText;
+          }
+        });
+        const exitBtn = document.getElementById('exitPracticeBtn');
+        if (exitBtn) exitBtn.addEventListener('click', function () {
+          window.PracticeCtx.clear();
+          window.UI.toast('已退出刷题', 'ok');
+          location.hash = '#/problems';
         });
       }
 

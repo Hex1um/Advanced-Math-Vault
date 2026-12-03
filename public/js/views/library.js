@@ -52,6 +52,24 @@
       + '<div class="stat"><div class="k">我的进度</div><div class="v">' + (me ? me.solvedCount : 0) + '<small>' + (me ? '题' : '登录后记录') + '</small></div></div>';
   }
 
+  /* 刷题上下文存 sessionStorage：题目页据此显示「跳过/下一题」。
+     base 是筛选参数（不含 mode/after/exclude），每次跳题只改 after/exclude。 */
+  window.PracticeCtx = {
+    KEY: 'mv_practice_ctx',
+    save: function (ctx) {
+      try { sessionStorage.setItem(this.KEY, JSON.stringify(ctx)); } catch (e) {}
+    },
+    load: function () {
+      try {
+        const raw = sessionStorage.getItem(this.KEY);
+        if (!raw) return null;
+        const ctx = JSON.parse(raw);
+        return ctx && (ctx.mode === 'seq' || ctx.mode === 'random') && ctx.base ? ctx : null;
+      } catch (e) { return null; }
+    },
+    clear: function () { try { sessionStorage.removeItem(this.KEY); } catch (e) {} }
+  };
+
   async function startPractice(mode) {
     if (!window.UI.requireLogin(null, '登录后才能刷题（要记录进度）')) return;
     const q = new URLSearchParams({ mode: mode, subject: St.subject });
@@ -67,6 +85,15 @@
     try {
       const d = await window.API.get('/api/practice?' + q.toString());
       if (!d.code) { window.UI.toast('这个范围里的题都做完了', 'ok'); return; }
+      /* 记住这次刷题：base 存筛选参数，visited 记录已经过手的题，随机刷用 exclude 跳过它们 */
+      window.PracticeCtx.save({
+        mode: mode,
+        base: q.toString(),
+        subject: St.subject,
+        current: d.code,
+        visited: [d.code],
+        startedAt: Date.now()
+      });
       location.hash = '#/problem/' + d.code;
     } catch (e) {
       window.UI.toast(e.message, 'err');
